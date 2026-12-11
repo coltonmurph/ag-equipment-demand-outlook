@@ -1,0 +1,11 @@
+# secrets
+.env
+
+#python
+.venv/
+__pycache__/
+*.pyc
+
+# project
+*.duckdb
+.DS_Store
