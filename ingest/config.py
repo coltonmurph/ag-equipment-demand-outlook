@@ -1,3 +1,5 @@
+http_headers = {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "}
 
 # FRED API configuration
 import os
@@ -8,7 +10,7 @@ fred_url = "https://api.stlouisfed.org/fred/series/observations"
 fred_series = ["A33AVS", "A33ATI", "MPRIME", "A33CNO", "U33AVS", "A33DVS", "PCU333111333111P"]
 raw_dir = "data/raw"
 
-
+# NASS API configuration
 nass_api_key = os.getenv("nass_api_key")
 nass_url = "https://quickstats.nass.usda.gov/api/api_GET"
 nass_params = {
@@ -21,3 +23,9 @@ nass_params = {
 }
 nass_crops = ["CORN", "SOYBEANS"]
 raw_dir = "data/raw"
+
+#ERS Data configuration
+ers_url = "https://ers.usda.gov/media/30472/december-2-2026-release.zip"
+ers_release_date = "2026-12-02"
+raw_dir = "data/raw"
+

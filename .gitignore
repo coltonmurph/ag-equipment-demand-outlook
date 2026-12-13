@@ -9,3 +9,6 @@ __pycache__/
 # project
 *.duckdb
 .DS_Store
+
+# data
+data/raw/ers
