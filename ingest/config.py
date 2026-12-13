@@ -29,3 +29,7 @@ ers_url = "https://ers.usda.gov/media/30472/december-2-2026-release.zip"
 ers_release_date = "2026-12-02"
 raw_dir = "data/raw"
 
+#Purdue Data configuration
+purdue_url = "https://ag.purdue.edu/commercialag/ageconomybarometer/wp-content/uploads/2026/12/AgEconomyBarometer_SurveyHistory_November_2026.xlsx"
+purdue_release_date = "2026-11"
+
