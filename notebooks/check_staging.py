@@ -2,7 +2,7 @@ import duckdb
 
 con = duckdb.connect("data/warehouse.duckdb")
 
-for table in ["stg_fred", "stg_nass", "stg_purdue"]:
+for table in ["stg_fred", "stg_nass", "stg_purdue", "stg_ers"]:
     print(f"--- {table} ---")
     con.sql(f"""
         SELECT series_id,
