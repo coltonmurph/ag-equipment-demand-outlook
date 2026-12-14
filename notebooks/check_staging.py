@@ -2,7 +2,7 @@ import duckdb
 
 con = duckdb.connect("data/warehouse.duckdb")
 
-for table in ["stg_fred", "stg_nass"]:
+for table in ["stg_fred", "stg_nass", "stg_purdue"]:
     print(f"--- {table} ---")
     con.sql(f"""
         SELECT series_id,
@@ -14,6 +14,6 @@ for table in ["stg_fred", "stg_nass"]:
         FROM {table}
         GROUP BY series_id
         ORDER BY series_id
-    """).show()
+    """).show(max_width=250)
 
 con.close()
