@@ -1,0 +1,2227 @@
+year,release_year,release_month,release_number,item,amount,item_description,unit_desc,source
+1974,1977,feb,10,cr_all,92648000,"Cash receipts value, all commodities ","$1,000",AO
+1974,1977,feb,10,nci,,Net cash income,"$1,000",
+1974,1977,feb,10,nfi,26500000,Net farm income,"$1,000",AO
+1974,1977,aug,11,cr_all,,"Cash receipts value, all commodities ","$1,000",
+1974,1977,aug,11,nci,,Net cash income,"$1,000",
+1974,1977,aug,11,nfi,,Net farm income,"$1,000",
+1974,1977,nov,12,cr_all,,"Cash receipts value, all commodities ","$1,000",
+1974,1977,nov,12,nci,,Net cash income,"$1,000",
+1974,1977,nov,12,nfi,,Net farm income,"$1,000",
+1974,1978,feb,13,cr_all,,"Cash receipts value, all commodities ","$1,000",
+1974,1978,feb,13,nci,,Net cash income,"$1,000",
+1974,1978,feb,13,nfi,,Net farm income,"$1,000",
+1974,1978,aug,14,cr_all,,"Cash receipts value, all commodities ","$1,000",
+1974,1978,aug,14,nci,,Net cash income,"$1,000",
+1974,1978,aug,14,nfi,,Net farm income,"$1,000",
+1974,1978,nov,15,cr_all,,"Cash receipts value, all commodities ","$1,000",
+1974,1978,nov,15,nci,,Net cash income,"$1,000",
+1974,1978,nov,15,nfi,,Net farm income,"$1,000",
+1975,1977,feb,7,cr_all,89563000,"Cash receipts value, all commodities ","$1,000",AO
+1975,1977,feb,7,nci,,Net cash income,"$1,000",
+1975,1977,feb,7,nfi,25600000,Net farm income,"$1,000",AO
+1975,1977,aug,8,cr_all,88075000,"Cash receipts value, all commodities ","$1,000",AO
+1975,1977,aug,8,nci,,Net cash income,"$1,000",
+1975,1977,aug,8,nfi,24275000,Net farm income,"$1,000",AO
+1975,1977,nov,9,cr_all,88100000,"Cash receipts value, all commodities ","$1,000",AO
+1975,1977,nov,9,nci,,Net cash income,"$1,000",
+1975,1977,nov,9,nfi,24300000,Net farm income,"$1,000",AO
+1975,1978,feb,10,cr_all,88100000,"Cash receipts value, all commodities ","$1,000",AO
+1975,1978,feb,10,nci,,Net cash income,"$1,000",
+1975,1978,feb,10,nfi,24300000,Net farm income,"$1,000",AO
+1975,1978,aug,11,cr_all,,"Cash receipts value, all commodities ","$1,000",
+1975,1978,aug,11,nci,,Net cash income,"$1,000",
+1975,1978,aug,11,nfi,,Net farm income,"$1,000",
+1975,1978,nov,12,cr_all,,"Cash receipts value, all commodities ","$1,000",
+1975,1978,nov,12,nci,,Net cash income,"$1,000",
+1975,1978,nov,12,nfi,,Net farm income,"$1,000",
+1975,1979,feb,13,cr_all,,"Cash receipts value, all commodities ","$1,000",
+1975,1979,feb,13,nci,,Net cash income,"$1,000",
+1975,1979,feb,13,nfi,,Net farm income,"$1,000",
+1975,1979,aug,14,cr_all,,"Cash receipts value, all commodities ","$1,000",
+1975,1979,aug,14,nci,,Net cash income,"$1,000",
+1975,1979,aug,14,nfi,,Net farm income,"$1,000",
+1975,1979,nov,15,cr_all,,"Cash receipts value, all commodities ","$1,000",
+1975,1979,nov,15,nci,,Net cash income,"$1,000",
+1975,1979,nov,15,nfi,,Net farm income,"$1,000",
+1976,1977,feb,4,cr_all,94793000,"Cash receipts value, all commodities ","$1,000",AO
+1976,1977,feb,4,nci,,Net cash income,"$1,000",
+1976,1977,feb,4,nfi,22000000,Net farm income,"$1,000",AO
+1976,1977,aug,5,cr_all,94325000,"Cash receipts value, all commodities ","$1,000",AO
+1976,1977,aug,5,nci,,Net cash income,"$1,000",
+1976,1977,aug,5,nfi,20100000,Net farm income,"$1,000",AO
+1976,1977,nov,6,cr_all,94300000,"Cash receipts value, all commodities ","$1,000",AO
+1976,1977,nov,6,nci,,Net cash income,"$1,000",
+1976,1977,nov,6,nfi,20100000,Net farm income,"$1,000",AO
+1976,1978,feb,7,cr_all,94300000,"Cash receipts value, all commodities ","$1,000",AO
+1976,1978,feb,7,nci,,Net cash income,"$1,000",
+1976,1978,feb,7,nfi,20000000,Net farm income,"$1,000",AO
+1976,1978,aug,8,cr_all,94500000,"Cash receipts value, all commodities ","$1,000",AO
+1976,1978,aug,8,nci,,Net cash income,"$1,000",
+1976,1978,aug,8,nfi,18800000,Net farm income,"$1,000",AO
+1976,1978,nov,9,cr_all,,"Cash receipts value, all commodities ","$1,000",
+1976,1978,nov,9,nci,,Net cash income,"$1,000",
+1976,1978,nov,9,nfi,,Net farm income,"$1,000",
+1976,1979,feb,10,cr_all,94500000,"Cash receipts value, all commodities ","$1,000",AO
+1976,1979,feb,10,nci,,Net cash income,"$1,000",
+1976,1979,feb,10,nfi,18800000,Net farm income,"$1,000",AO
+1976,1979,aug,11,cr_all,94800000,"Cash receipts value, all commodities ","$1,000",AO
+1976,1979,aug,11,nci,,Net cash income,"$1,000",
+1976,1979,aug,11,nfi,18700000,Net farm income,"$1,000",AO
+1976,1979,nov,12,cr_all,94800000,"Cash receipts value, all commodities ","$1,000",AO
+1976,1979,nov,12,nci,,Net cash income,"$1,000",
+1976,1979,nov,12,nfi,18700000,Net farm income,"$1,000",AO
+1976,1980,feb,13,cr_all,94800000,"Cash receipts value, all commodities ","$1,000",AO
+1976,1980,feb,13,nci,,Net cash income,"$1,000",
+1976,1980,feb,13,nfi,18700000,Net farm income,"$1,000",AO
+1976,1980,aug,14,cr_all,94800000,"Cash receipts value, all commodities ","$1,000",AO
+1976,1980,aug,14,nci,,Net cash income,"$1,000",
+1976,1980,aug,14,nfi,18700000,Net farm income,"$1,000",AO
+1976,1980,nov,15,cr_all,94800000,"Cash receipts value, all commodities ","$1,000",AO
+1976,1980,nov,15,nci,,Net cash income,"$1,000",
+1976,1980,nov,15,nfi,18700000,Net farm income,"$1,000",AO
+1977,1977,feb,1,cr_all,,"Cash receipts value, all commodities ","$1,000",
+1977,1977,feb,1,nci,,Net cash income,"$1,000",
+1977,1977,feb,1,nfi,23000000,Net farm income,"$1,000",AO
+1977,1977,aug,2,cr_all,97500000,"Cash receipts value, all commodities ","$1,000",AO
+1977,1977,aug,2,nci,,Net cash income,"$1,000",
+1977,1977,aug,2,nfi,21400000,Net farm income,"$1,000",AO
+1977,1977,nov,3,cr_all,94200000,"Cash receipts value, all commodities ","$1,000",AO
+1977,1977,nov,3,nci,,Net cash income,"$1,000",
+1977,1977,nov,3,nfi,19900000,Net farm income,"$1,000",AO
+1977,1978,feb,4,cr_all,95000000,"Cash receipts value, all commodities ","$1,000",AO
+1977,1978,feb,4,nci,,Net cash income,"$1,000",
+1977,1978,feb,4,nfi,21300000,Net farm income,"$1,000",AO
+1977,1978,aug,5,cr_all,96100000,"Cash receipts value, all commodities ","$1,000",AO
+1977,1978,aug,5,nci,,Net cash income,"$1,000",
+1977,1978,aug,5,nfi,20500000,Net farm income,"$1,000",AO
+1977,1978,nov,6,cr_all,96100000,"Cash receipts value, all commodities ","$1,000",AO
+1977,1978,nov,6,nci,,Net cash income,"$1,000",
+1977,1978,nov,6,nfi,20500000,Net farm income,"$1,000",AO
+1977,1979,feb,7,cr_all,96100000,"Cash receipts value, all commodities ","$1,000",AO
+1977,1979,feb,7,nci,,Net cash income,"$1,000",
+1977,1979,feb,7,nfi,20600000,Net farm income,"$1,000",AO
+1977,1979,aug,8,cr_all,95700000,"Cash receipts value, all commodities ","$1,000",AO
+1977,1979,aug,8,nci,,Net cash income,"$1,000",
+1977,1979,aug,8,nfi,19800000,Net farm income,"$1,000",AO
+1977,1979,nov,9,cr_all,95700000,"Cash receipts value, all commodities ","$1,000",AO
+1977,1979,nov,9,nci,,Net cash income,"$1,000",
+1977,1979,nov,9,nfi,19800000,Net farm income,"$1,000",AO
+1977,1980,feb,10,cr_all,95700000,"Cash receipts value, all commodities ","$1,000",AO
+1977,1980,feb,10,nci,,Net cash income,"$1,000",
+1977,1980,feb,10,nfi,19800000,Net farm income,"$1,000",AO
+1977,1980,aug,11,cr_all,95800000,"Cash receipts value, all commodities ","$1,000",AO
+1977,1980,aug,11,nci,,Net cash income,"$1,000",
+1977,1980,aug,11,nfi,17800000,Net farm income,"$1,000",AO
+1977,1980,nov,12,cr_all,95800000,"Cash receipts value, all commodities ","$1,000",AO
+1977,1980,nov,12,nci,,Net cash income,"$1,000",
+1977,1980,nov,12,nfi,17800000,Net farm income,"$1,000",AO
+1977,1981,feb,13,cr_all,,"Cash receipts value, all commodities ","$1,000",
+1977,1981,feb,13,nci,,Net cash income,"$1,000",
+1977,1981,feb,13,nfi,,Net farm income,"$1,000",
+1977,1981,aug,14,cr_all,,"Cash receipts value, all commodities ","$1,000",
+1977,1981,aug,14,nci,,Net cash income,"$1,000",
+1977,1981,aug,14,nfi,,Net farm income,"$1,000",
+1977,1981,nov,15,cr_all,96300000,"Cash receipts value, all commodities ","$1,000",AO
+1977,1981,nov,15,nci,25300000,Net cash income,"$1,000",AO
+1977,1981,nov,15,nfi,,Net farm income,"$1,000",
+1978,1978,feb,1,cr_all,100900000,"Cash receipts value, all commodities ","$1,000",AO
+1978,1978,feb,1,nci,,Net cash income,"$1,000",
+1978,1978,feb,1,nfi,22300000,Net farm income,"$1,000",AO
+1978,1978,aug,2,cr_all,105600000,"Cash receipts value, all commodities ","$1,000",AO
+1978,1978,aug,2,nci,,Net cash income,"$1,000",
+1978,1978,aug,2,nfi,23400000,Net farm income,"$1,000",AO
+1978,1978,nov,3,cr_all,106900000,"Cash receipts value, all commodities ","$1,000",AO
+1978,1978,nov,3,nci,,Net cash income,"$1,000",
+1978,1978,nov,3,nfi,24100000,Net farm income,"$1,000",AO
+1978,1979,feb,4,cr_all,110200000,"Cash receipts value, all commodities ","$1,000",AO
+1978,1979,feb,4,nci,,Net cash income,"$1,000",
+1978,1979,feb,4,nfi,28800000,Net farm income,"$1,000",AO
+1978,1979,aug,5,cr_all,111000000,"Cash receipts value, all commodities ","$1,000",AO
+1978,1979,aug,5,nci,,Net cash income,"$1,000",
+1978,1979,aug,5,nfi,27900000,Net farm income,"$1,000",AO
+1978,1979,nov,6,cr_all,111000000,"Cash receipts value, all commodities ","$1,000",AO
+1978,1979,nov,6,nci,,Net cash income,"$1,000",
+1978,1979,nov,6,nfi,27900000,Net farm income,"$1,000",AO
+1978,1980,feb,7,cr_all,111000000,"Cash receipts value, all commodities ","$1,000",AO
+1978,1980,feb,7,nci,,Net cash income,"$1,000",
+1978,1980,feb,7,nfi,27900000,Net farm income,"$1,000",AO
+1978,1980,aug,8,cr_all,112500000,"Cash receipts value, all commodities ","$1,000",AO
+1978,1980,aug,8,nci,,Net cash income,"$1,000",
+1978,1980,aug,8,nfi,26100000,Net farm income,"$1,000",AO
+1978,1980,nov,9,cr_all,112500000,"Cash receipts value, all commodities ","$1,000",AO
+1978,1980,nov,9,nci,,Net cash income,"$1,000",
+1978,1980,nov,9,nfi,26100000,Net farm income,"$1,000",AO
+1978,1981,feb,10,cr_all,,"Cash receipts value, all commodities ","$1,000",
+1978,1981,feb,10,nci,,Net cash income,"$1,000",
+1978,1981,feb,10,nfi,,Net farm income,"$1,000",
+1978,1981,aug,11,cr_all,,"Cash receipts value, all commodities ","$1,000",
+1978,1981,aug,11,nci,,Net cash income,"$1,000",
+1978,1981,aug,11,nfi,,Net farm income,"$1,000",
+1978,1981,nov,12,cr_all,112900000,"Cash receipts value, all commodities ","$1,000",AO
+1978,1981,nov,12,nci,34400000,Net cash income,"$1,000",AO
+1978,1981,nov,12,nfi,,Net farm income,"$1,000",
+1978,1982,feb,13,cr_all,,"Cash receipts value, all commodities ","$1,000",
+1978,1982,feb,13,nci,,Net cash income,"$1,000",
+1978,1982,feb,13,nfi,,Net farm income,"$1,000",
+1978,1982,aug,14,cr_all,,"Cash receipts value, all commodities ","$1,000",
+1978,1982,aug,14,nci,35300000,Net cash income,"$1,000",AO
+1978,1982,aug,14,nfi,26700000,Net farm income,"$1,000",AO
+1978,1982,nov,15,cr_all,,"Cash receipts value, all commodities ","$1,000",
+1978,1982,nov,15,nci,,Net cash income,"$1,000",
+1978,1982,nov,15,nfi,,Net farm income,"$1,000",
+1979,1979,feb,1,cr_all,125300000,"Cash receipts value, all commodities ","$1,000",AO
+1979,1979,feb,1,nci,,Net cash income,"$1,000",
+1979,1979,feb,1,nfi,30500000,Net farm income,"$1,000",AO
+1979,1979,aug,2,cr_all,129000000,"Cash receipts value, all commodities ","$1,000",AO
+1979,1979,aug,2,nci,,Net cash income,"$1,000",
+1979,1979,aug,2,nfi,32000000,Net farm income,"$1,000",AO
+1979,1979,nov,3,cr_all,129800000,"Cash receipts value, all commodities ","$1,000",AO
+1979,1979,nov,3,nci,,Net cash income,"$1,000",
+1979,1979,nov,3,nfi,32000000,Net farm income,"$1,000",AO
+1979,1980,feb,4,cr_all,128900000,"Cash receipts value, all commodities ","$1,000",AO
+1979,1980,feb,4,nci,,Net cash income,"$1,000",
+1979,1980,feb,4,nfi,33300000,Net farm income,"$1,000",AO
+1979,1980,aug,5,cr_all,131500000,"Cash receipts value, all commodities ","$1,000",AO
+1979,1980,aug,5,nci,,Net cash income,"$1,000",
+1979,1980,aug,5,nfi,31000000,Net farm income,"$1,000",AO
+1979,1980,nov,6,cr_all,131500000,"Cash receipts value, all commodities ","$1,000",AO
+1979,1980,nov,6,nci,,Net cash income,"$1,000",
+1979,1980,nov,6,nfi,31000000,Net farm income,"$1,000",AO
+1979,1981,feb,7,cr_all,,"Cash receipts value, all commodities ","$1,000",
+1979,1981,feb,7,nci,,Net cash income,"$1,000",
+1979,1981,feb,7,nfi,,Net farm income,"$1,000",
+1979,1981,aug,8,cr_all,,"Cash receipts value, all commodities ","$1,000",
+1979,1981,aug,8,nci,,Net cash income,"$1,000",
+1979,1981,aug,8,nfi,,Net farm income,"$1,000",
+1979,1981,nov,9,cr_all,131900000,"Cash receipts value, all commodities ","$1,000",AO
+1979,1981,nov,9,nci,36500000,Net cash income,"$1,000",AO
+1979,1981,nov,9,nfi,,Net farm income,"$1,000",
+1979,1982,feb,10,cr_all,131700000,"Cash receipts value, all commodities ","$1,000",AO
+1979,1982,feb,10,nci,37000000,Net cash income,"$1,000",AO
+1979,1982,feb,10,nfi,32300000,Net farm income,"$1,000",AO
+1979,1982,aug,11,cr_all,,"Cash receipts value, all commodities ","$1,000",
+1979,1982,aug,11,nci,38000000,Net cash income,"$1,000",AO
+1979,1982,aug,11,nfi,32300000,Net farm income,"$1,000",AO
+1979,1982,nov,12,cr_all,,"Cash receipts value, all commodities ","$1,000",
+1979,1982,nov,12,nci,37000000,Net cash income,"$1,000",AO
+1979,1982,nov,12,nfi,32300000,Net farm income,"$1,000",AO
+1979,1983,feb,13,cr_all,131700000,"Cash receipts value, all commodities ","$1,000",AO
+1979,1983,feb,13,nci,37000000,Net cash income,"$1,000",AO
+1979,1983,feb,13,nfi,32300000,Net farm income,"$1,000",AO
+1979,1983,aug,14,cr_all,131800000,"Cash receipts value, all commodities ","$1,000",AO
+1979,1983,aug,14,nci,37400000,Net cash income,"$1,000",AO
+1979,1983,aug,14,nfi,32300000,Net farm income,"$1,000",AO
+1979,1983,nov,15,cr_all,131800000,"Cash receipts value, all commodities ","$1,000",AO
+1979,1983,nov,15,nci,37400000,Net cash income,"$1,000",AO
+1979,1983,nov,15,nfi,32300000,Net farm income,"$1,000",AO
+1980,1980,feb,1,cr_all,134000000,"Cash receipts value, all commodities ","$1,000",AO
+1980,1980,feb,1,nci,,Net cash income,"$1,000",
+1980,1980,feb,1,nfi,23500000,Net farm income,"$1,000",AO
+1980,1980,aug,2,cr_all,139000000,"Cash receipts value, all commodities ","$1,000",AO
+1980,1980,aug,2,nci,,Net cash income,"$1,000",
+1980,1980,aug,2,nfi,24000000,Net farm income,"$1,000",AO
+1980,1980,nov,3,cr_all,140000000,"Cash receipts value, all commodities ","$1,000",AO
+1980,1980,nov,3,nci,,Net cash income,"$1,000",
+1980,1980,nov,3,nfi,24000000,Net farm income,"$1,000",AO
+1980,1981,feb,4,cr_all,140000000,"Cash receipts value, all commodities ","$1,000",AO
+1980,1981,feb,4,nci,33000000,Net cash income,"$1,000",AO
+1980,1981,feb,4,nfi,22000000,Net farm income,"$1,000",AO
+1980,1981,aug,5,cr_all,136000000,"Cash receipts value, all commodities ","$1,000",AO
+1980,1981,aug,5,nci,32000000,Net cash income,"$1,000",AO
+1980,1981,aug,5,nfi,20000000,Net farm income,"$1,000",AO
+1980,1981,nov,6,cr_all,136400000,"Cash receipts value, all commodities ","$1,000",AO
+1980,1981,nov,6,nci,31700000,Net cash income,"$1,000",AO
+1980,1981,nov,6,nfi,20000000,Net farm income,"$1,000",AO
+1980,1982,feb,7,cr_all,139500000,"Cash receipts value, all commodities ","$1,000",AO
+1980,1982,feb,7,nci,35800000,Net cash income,"$1,000",AO
+1980,1982,feb,7,nfi,20100000,Net farm income,"$1,000",AO
+1980,1982,aug,8,cr_all,,"Cash receipts value, all commodities ","$1,000",
+1980,1982,aug,8,nci,35300000,Net cash income,"$1,000",AO
+1980,1982,aug,8,nfi,20100000,Net farm income,"$1,000",AO
+1980,1982,nov,9,cr_all,,"Cash receipts value, all commodities ","$1,000",
+1980,1982,nov,9,nci,35800000,Net cash income,"$1,000",AO
+1980,1982,nov,9,nfi,20100000,Net farm income,"$1,000",AO
+1980,1983,feb,10,cr_all,139500000,"Cash receipts value, all commodities ","$1,000",AO
+1980,1983,feb,10,nci,35800000,Net cash income,"$1,000",AO
+1980,1983,feb,10,nfi,20100000,Net farm income,"$1,000",AO
+1980,1983,aug,11,cr_all,140500000,"Cash receipts value, all commodities ","$1,000",AO
+1980,1983,aug,11,nci,38100000,Net cash income,"$1,000",AO
+1980,1983,aug,11,nfi,21500000,Net farm income,"$1,000",AO
+1980,1983,nov,12,cr_all,140500000,"Cash receipts value, all commodities ","$1,000",AO
+1980,1983,nov,12,nci,38100000,Net cash income,"$1,000",AO
+1980,1983,nov,12,nfi,21500000,Net farm income,"$1,000",AO
+1980,1984,feb,13,cr_all,140500000,"Cash receipts value, all commodities ","$1,000",AO
+1980,1984,feb,13,nci,38100000,Net cash income,"$1,000",AO
+1980,1984,feb,13,nfi,21500000,Net farm income,"$1,000",AO
+1980,1984,aug,14,cr_all,140500000,"Cash receipts value, all commodities ","$1,000",AO
+1980,1984,aug,14,nci,38100000,Net cash income,"$1,000",AO
+1980,1984,aug,14,nfi,21500000,Net farm income,"$1,000",AO
+1980,1984,nov,15,cr_all,140500000,"Cash receipts value, all commodities ","$1,000",AO
+1980,1984,nov,15,nci,37700000,Net cash income,"$1,000",AO
+1980,1984,nov,15,nfi,21200000,Net farm income,"$1,000",AO
+1981,1981,feb,1,cr_all,148000000,"Cash receipts value, all commodities ","$1,000",AO
+1981,1981,feb,1,nci,32500000,Net cash income,"$1,000",AO
+1981,1981,feb,1,nfi,24500000,Net farm income,"$1,000",AO
+1981,1981,aug,2,cr_all,144000000,"Cash receipts value, all commodities ","$1,000",AO
+1981,1981,aug,2,nci,30000000,Net cash income,"$1,000",AO
+1981,1981,aug,2,nfi,22000000,Net farm income,"$1,000",AO
+1981,1981,nov,3,cr_all,144000000,"Cash receipts value, all commodities ","$1,000",AO
+1981,1981,nov,3,nci,29000000,Net cash income,"$1,000",AO
+1981,1981,nov,3,nfi,22000000,Net farm income,"$1,000",AO
+1981,1982,feb,4,cr_all,143500000,"Cash receipts value, all commodities ","$1,000",AO
+1981,1982,feb,4,nci,31500000,Net cash income,"$1,000",AO
+1981,1982,feb,4,nfi,25100000,Net farm income,"$1,000",AO
+1981,1982,aug,5,cr_all,143000000,"Cash receipts value, all commodities ","$1,000",AO
+1981,1982,aug,5,nci,29500000,Net cash income,"$1,000",AO
+1981,1982,aug,5,nfi,25100000,Net farm income,"$1,000",AO
+1981,1982,nov,6,cr_all,143000000,"Cash receipts value, all commodities ","$1,000",AO
+1981,1982,nov,6,nci,31500000,Net cash income,"$1,000",AO
+1981,1982,nov,6,nfi,25100000,Net farm income,"$1,000",AO
+1981,1983,feb,7,cr_all,143500000,"Cash receipts value, all commodities ","$1,000",AO
+1981,1983,feb,7,nci,31500000,Net cash income,"$1,000",AO
+1981,1983,feb,7,nfi,25100000,Net farm income,"$1,000",AO
+1981,1983,aug,8,cr_all,142300000,"Cash receipts value, all commodities ","$1,000",AO
+1981,1983,aug,8,nci,34700000,Net cash income,"$1,000",AO
+1981,1983,aug,8,nfi,30100000,Net farm income,"$1,000",AO
+1981,1983,nov,9,cr_all,142300000,"Cash receipts value, all commodities ","$1,000",AO
+1981,1983,nov,9,nci,34700000,Net cash income,"$1,000",AO
+1981,1983,nov,9,nfi,30100000,Net farm income,"$1,000",AO
+1981,1984,feb,10,cr_all,142300000,"Cash receipts value, all commodities ","$1,000",AO
+1981,1984,feb,10,nci,34700000,Net cash income,"$1,000",AO
+1981,1984,feb,10,nfi,30100000,Net farm income,"$1,000",AO
+1981,1984,aug,11,cr_all,142300000,"Cash receipts value, all commodities ","$1,000",AO
+1981,1984,aug,11,nci,34700000,Net cash income,"$1,000",AO
+1981,1984,aug,11,nfi,30100000,Net farm income,"$1,000",AO
+1981,1984,nov,12,cr_all,142600000,"Cash receipts value, all commodities ","$1,000",AO
+1981,1984,nov,12,nci,35000000,Net cash income,"$1,000",AO
+1981,1984,nov,12,nfi,31000000,Net farm income,"$1,000",AO
+1981,1985,feb,13,cr_all,142600000,"Cash receipts value, all commodities ","$1,000",AO
+1981,1985,feb,13,nci,35000000,Net cash income,"$1,000",AO
+1981,1985,feb,13,nfi,31000000,Net farm income,"$1,000",AO
+1981,1985,aug,14,cr_all,142600000,"Cash receipts value, all commodities ","$1,000",AO
+1981,1985,aug,14,nci,35000000,Net cash income,"$1,000",AO
+1981,1985,aug,14,nfi,31000000,Net farm income,"$1,000",AO
+1981,1985,nov,15,cr_all,142100000,"Cash receipts value, all commodities ","$1,000",AO
+1981,1985,nov,15,nci,35800000,Net cash income,"$1,000",AO
+1981,1985,nov,15,nfi,29800000,Net farm income,"$1,000",AO
+1982,1982,feb,1,cr_all,142000000,"Cash receipts value, all commodities ","$1,000",AO
+1982,1982,feb,1,nci,31000000,Net cash income,"$1,000",AO
+1982,1982,feb,1,nfi,19000000,Net farm income,"$1,000",AO
+1982,1982,aug,2,cr_all,142000000,"Cash receipts value, all commodities ","$1,000",AO
+1982,1982,aug,2,nci,31000000,Net cash income,"$1,000",AO
+1982,1982,aug,2,nfi,19000000,Net farm income,"$1,000",AO
+1982,1982,nov,3,cr_all,144000000,"Cash receipts value, all commodities ","$1,000",AO
+1982,1982,nov,3,nci,32200000,Net cash income,"$1,000",AO
+1982,1982,nov,3,nfi,20400000,Net farm income,"$1,000",AO
+1982,1983,feb,4,cr_all,144000000,"Cash receipts value, all commodities ","$1,000",AO
+1982,1983,feb,4,nci,32200000,Net cash income,"$1,000",AO
+1982,1983,feb,4,nfi,20400000,Net farm income,"$1,000",AO
+1982,1983,aug,5,cr_all,144600000,"Cash receipts value, all commodities ","$1,000",AO
+1982,1983,aug,5,nci,36300000,Net cash income,"$1,000",AO
+1982,1983,aug,5,nfi,22100000,Net farm income,"$1,000",AO
+1982,1983,nov,6,cr_all,144600000,"Cash receipts value, all commodities ","$1,000",AO
+1982,1983,nov,6,nci,36300000,Net cash income,"$1,000",AO
+1982,1983,nov,6,nfi,22100000,Net farm income,"$1,000",AO
+1982,1984,feb,7,cr_all,144600000,"Cash receipts value, all commodities ","$1,000",AO
+1982,1984,feb,7,nci,36300000,Net cash income,"$1,000",AO
+1982,1984,feb,7,nfi,22100000,Net farm income,"$1,000",AO
+1982,1984,aug,8,cr_all,144600000,"Cash receipts value, all commodities ","$1,000",AO
+1982,1984,aug,8,nci,36300000,Net cash income,"$1,000",AO
+1982,1984,aug,8,nfi,22100000,Net farm income,"$1,000",AO
+1982,1984,nov,9,cr_all,144800000,"Cash receipts value, all commodities ","$1,000",AO
+1982,1984,nov,9,nci,36800000,Net cash income,"$1,000",AO
+1982,1984,nov,9,nfi,22300000,Net farm income,"$1,000",AO
+1982,1985,feb,10,cr_all,144800000,"Cash receipts value, all commodities ","$1,000",AO
+1982,1985,feb,10,nci,36800000,Net cash income,"$1,000",AO
+1982,1985,feb,10,nfi,22300000,Net farm income,"$1,000",AO
+1982,1985,aug,11,cr_all,144800000,"Cash receipts value, all commodities ","$1,000",AO
+1982,1985,aug,11,nci,36800000,Net cash income,"$1,000",AO
+1982,1985,aug,11,nfi,22300000,Net farm income,"$1,000",AO
+1982,1985,nov,12,cr_all,142900000,"Cash receipts value, all commodities ","$1,000",AO
+1982,1985,nov,12,nci,38300000,Net cash income,"$1,000",AO
+1982,1985,nov,12,nfi,24600000,Net farm income,"$1,000",AO
+1982,1986,feb,13,cr_all,142900000,"Cash receipts value, all commodities ","$1,000",AO
+1982,1986,feb,13,nci,38300000,Net cash income,"$1,000",AO
+1982,1986,feb,13,nfi,24600000,Net farm income,"$1,000",AO
+1982,1986,aug,14,cr_all,142900000,"Cash receipts value, all commodities ","$1,000",AO
+1982,1986,aug,14,nci,38300000,Net cash income,"$1,000",AO
+1982,1986,aug,14,nfi,24600000,Net farm income,"$1,000",AO
+1982,1986,nov,15,cr_all,142600000,"Cash receipts value, all commodities ","$1,000",AO
+1982,1986,nov,15,nci,36800000,Net cash income,"$1,000",AO
+1982,1986,nov,15,nfi,22700000,Net farm income,"$1,000",AO
+1983,1983,feb,1,cr_all,136000000,"Cash receipts value, all commodities ","$1,000",AO
+1983,1983,feb,1,nci,34000000,Net cash income,"$1,000",AO
+1983,1983,feb,1,nfi,20000000,Net farm income,"$1,000",AO
+1983,1983,aug,2,cr_all,137000000,"Cash receipts value, all commodities ","$1,000",AO
+1983,1983,aug,2,nci,39000000,Net cash income,"$1,000",AO
+1983,1983,aug,2,nfi,27000000,Net farm income,"$1,000",AO
+1983,1983,nov,3,cr_all,142000000,"Cash receipts value, all commodities ","$1,000",AO
+1983,1983,nov,3,nci,43000000,Net cash income,"$1,000",AO
+1983,1983,nov,3,nfi,23000000,Net farm income,"$1,000",AO
+1983,1984,feb,4,cr_all,142000000,"Cash receipts value, all commodities ","$1,000",AO
+1983,1984,feb,4,nci,43000000,Net cash income,"$1,000",AO
+1983,1984,feb,4,nfi,23000000,Net farm income,"$1,000",AO
+1983,1984,aug,5,cr_all,143000000,"Cash receipts value, all commodities ","$1,000",AO
+1983,1984,aug,5,nci,42000000,Net cash income,"$1,000",AO
+1983,1984,aug,5,nfi,21000000,Net farm income,"$1,000",AO
+1983,1984,nov,6,cr_all,138700000,"Cash receipts value, all commodities ","$1,000",AO
+1983,1984,nov,6,nci,40100000,Net cash income,"$1,000",AO
+1983,1984,nov,6,nfi,16100000,Net farm income,"$1,000",AO
+1983,1985,feb,7,cr_all,138700000,"Cash receipts value, all commodities ","$1,000",AO
+1983,1985,feb,7,nci,40100000,Net cash income,"$1,000",AO
+1983,1985,feb,7,nfi,16100000,Net farm income,"$1,000",AO
+1983,1985,aug,8,cr_all,138700000,"Cash receipts value, all commodities ","$1,000",AO
+1983,1985,aug,8,nci,40100000,Net cash income,"$1,000",AO
+1983,1985,aug,8,nfi,16100000,Net farm income,"$1,000",AO
+1983,1985,nov,9,cr_all,136300000,"Cash receipts value, all commodities ","$1,000",AO
+1983,1985,nov,9,nci,38300000,Net cash income,"$1,000",AO
+1983,1985,nov,9,nfi,15000000,Net farm income,"$1,000",AO
+1983,1986,feb,10,cr_all,136300000,"Cash receipts value, all commodities ","$1,000",AO
+1983,1986,feb,10,nci,38300000,Net cash income,"$1,000",AO
+1983,1986,feb,10,nfi,15000000,Net farm income,"$1,000",AO
+1983,1986,aug,11,cr_all,136300000,"Cash receipts value, all commodities ","$1,000",AO
+1983,1986,aug,11,nci,38300000,Net cash income,"$1,000",AO
+1983,1986,aug,11,nfi,15000000,Net farm income,"$1,000",AO
+1983,1986,nov,12,cr_all,136500000,"Cash receipts value, all commodities ","$1,000",AO
+1983,1986,nov,12,nci,37100000,Net cash income,"$1,000",AO
+1983,1986,nov,12,nfi,13000000,Net farm income,"$1,000",AO
+1983,1987,feb,13,cr_all,136500000,"Cash receipts value, all commodities ","$1,000",AO
+1983,1987,feb,13,nci,37100000,Net cash income,"$1,000",AO
+1983,1987,feb,13,nfi,13000000,Net farm income,"$1,000",AO
+1983,1987,aug,14,cr_all,136600000,"Cash receipts value, all commodities ","$1,000",AO
+1983,1987,aug,14,nci,37100000,Net cash income,"$1,000",AO
+1983,1987,aug,14,nfi,12700000,Net farm income,"$1,000",AO
+1983,1987,nov,15,cr_all,136500000,"Cash receipts value, all commodities ","$1,000",AO
+1983,1987,nov,15,nci,37100000,Net cash income,"$1,000",AO
+1983,1987,nov,15,nfi,12700000,Net farm income,"$1,000",AO
+1984,1984,feb,1,cr_all,146000000,"Cash receipts value, all commodities ","$1,000",AO
+1984,1984,feb,1,nci,37000000,Net cash income,"$1,000",AO
+1984,1984,feb,1,nfi,31500000,Net farm income,"$1,000",AO
+1984,1984,aug,2,cr_all,147000000,"Cash receipts value, all commodities ","$1,000",AO
+1984,1984,aug,2,nci,39000000,Net cash income,"$1,000",AO
+1984,1984,aug,2,nfi,33500000,Net farm income,"$1,000",AO
+1984,1984,nov,3,cr_all,141000000,"Cash receipts value, all commodities ","$1,000",AO
+1984,1984,nov,3,nci,36000000,Net cash income,"$1,000",AO
+1984,1984,nov,3,nfi,31000000,Net farm income,"$1,000",AO
+1984,1985,feb,4,cr_all,141000000,"Cash receipts value, all commodities ","$1,000",AO
+1984,1985,feb,4,nci,36000000,Net cash income,"$1,000",AO
+1984,1985,feb,4,nfi,31000000,Net farm income,"$1,000",AO
+1984,1985,aug,5,cr_all,141000000,"Cash receipts value, all commodities ","$1,000",AO
+1984,1985,aug,5,nci,36000000,Net cash income,"$1,000",AO
+1984,1985,aug,5,nfi,31000000,Net farm income,"$1,000",AO
+1984,1985,nov,6,cr_all,141800000,"Cash receipts value, all commodities ","$1,000",AO
+1984,1985,nov,6,nci,39200000,Net cash income,"$1,000",AO
+1984,1985,nov,6,nfi,34500000,Net farm income,"$1,000",AO
+1984,1986,feb,7,cr_all,141800000,"Cash receipts value, all commodities ","$1,000",AO
+1984,1986,feb,7,nci,39200000,Net cash income,"$1,000",AO
+1984,1986,feb,7,nfi,34500000,Net farm income,"$1,000",AO
+1984,1986,aug,8,cr_all,141800000,"Cash receipts value, all commodities ","$1,000",AO
+1984,1986,aug,8,nci,39200000,Net cash income,"$1,000",AO
+1984,1986,aug,8,nfi,34500000,Net farm income,"$1,000",AO
+1984,1986,nov,9,cr_all,142100000,"Cash receipts value, all commodities ","$1,000",AO
+1984,1986,nov,9,nci,39300000,Net cash income,"$1,000",AO
+1984,1986,nov,9,nfi,32700000,Net farm income,"$1,000",AO
+1984,1987,feb,10,cr_all,142100000,"Cash receipts value, all commodities ","$1,000",AO
+1984,1987,feb,10,nci,39300000,Net cash income,"$1,000",AO
+1984,1987,feb,10,nfi,32700000,Net farm income,"$1,000",AO
+1984,1987,aug,11,cr_all,142400000,"Cash receipts value, all commodities ","$1,000",AO
+1984,1987,aug,11,nci,38900000,Net cash income,"$1,000",AO
+1984,1987,aug,11,nfi,32200000,Net farm income,"$1,000",AO
+1984,1987,nov,12,cr_all,142300000,"Cash receipts value, all commodities ","$1,000",AO
+1984,1987,nov,12,nci,38800000,Net cash income,"$1,000",AO
+1984,1987,nov,12,nfi,32000000,Net farm income,"$1,000",AO
+1984,1988,feb,13,cr_all,142300000,"Cash receipts value, all commodities ","$1,000",AO
+1984,1988,feb,13,nci,38800000,Net cash income,"$1,000",AO
+1984,1988,feb,13,nfi,32000000,Net farm income,"$1,000",AO
+1984,1988,aug,14,cr_all,142300000,"Cash receipts value, all commodities ","$1,000",AO
+1984,1988,aug,14,nci,38800000,Net cash income,"$1,000",AO
+1984,1988,aug,14,nfi,32000000,Net farm income,"$1,000",AO
+1984,1988,nov,15,cr_all,142500000,"Cash receipts value, all commodities ","$1,000",AO
+1984,1988,nov,15,nci,38700000,Net cash income,"$1,000",AO
+1984,1988,nov,15,nfi,32200000,Net farm income,"$1,000",AO
+1985,1985,feb,1,cr_all,144500000,"Cash receipts value, all commodities ","$1,000",AO
+1985,1985,feb,1,nci,33500000,Net cash income,"$1,000",AO
+1985,1985,feb,1,nfi,21500000,Net farm income,"$1,000",AO
+1985,1985,aug,2,cr_all,142500000,"Cash receipts value, all commodities ","$1,000",AO
+1985,1985,aug,2,nci,35000000,Net cash income,"$1,000",AO
+1985,1985,aug,2,nfi,22500000,Net farm income,"$1,000",AO
+1985,1985,nov,3,cr_all,138000000,"Cash receipts value, all commodities ","$1,000",AO
+1985,1985,nov,3,nci,39000000,Net cash income,"$1,000",AO
+1985,1985,nov,3,nfi,27000000,Net farm income,"$1,000",AO
+1985,1986,feb,4,cr_all,137000000,"Cash receipts value, all commodities ","$1,000",AO
+1985,1986,feb,4,nci,39000000,Net cash income,"$1,000",AO
+1985,1986,feb,4,nfi,27000000,Net farm income,"$1,000",AO
+1985,1986,aug,5,cr_all,141000000,"Cash receipts value, all commodities ","$1,000",AO
+1985,1986,aug,5,nci,42500000,Net cash income,"$1,000",AO
+1985,1986,aug,5,nfi,30500000,Net farm income,"$1,000",AO
+1985,1986,nov,6,cr_all,142100000,"Cash receipts value, all commodities ","$1,000",AO
+1985,1986,nov,6,nci,44000000,Net cash income,"$1,000",AO
+1985,1986,nov,6,nfi,30500000,Net farm income,"$1,000",AO
+1985,1987,feb,7,cr_all,142100000,"Cash receipts value, all commodities ","$1,000",AO
+1985,1987,feb,7,nci,44000000,Net cash income,"$1,000",AO
+1985,1987,feb,7,nfi,30500000,Net farm income,"$1,000",AO
+1985,1987,aug,8,cr_all,143700000,"Cash receipts value, all commodities ","$1,000",AO
+1985,1987,aug,8,nci,47000000,Net cash income,"$1,000",AO
+1985,1987,aug,8,nfi,32100000,Net farm income,"$1,000",AO
+1985,1987,nov,9,cr_all,144200000,"Cash receipts value, all commodities ","$1,000",AO
+1985,1987,nov,9,nci,47300000,Net cash income,"$1,000",AO
+1985,1987,nov,9,nfi,32300000,Net farm income,"$1,000",AO
+1985,1988,feb,10,cr_all,144200000,"Cash receipts value, all commodities ","$1,000",AO
+1985,1988,feb,10,nci,47300000,Net cash income,"$1,000",AO
+1985,1988,feb,10,nfi,32300000,Net farm income,"$1,000",AO
+1985,1988,aug,11,cr_all,144200000,"Cash receipts value, all commodities ","$1,000",AO
+1985,1988,aug,11,nci,47300000,Net cash income,"$1,000",AO
+1985,1988,aug,11,nfi,32300000,Net farm income,"$1,000",AO
+1985,1988,nov,12,cr_all,144000000,"Cash receipts value, all commodities ","$1,000",AO
+1985,1988,nov,12,nci,46600000,Net cash income,"$1,000",AO
+1985,1988,nov,12,nfi,32300000,Net farm income,"$1,000",AO
+1985,1989,feb,13,cr_all,144000000,"Cash receipts value, all commodities ","$1,000",AO
+1985,1989,feb,13,nci,46600000,Net cash income,"$1,000",AO
+1985,1989,feb,13,nfi,32300000,Net farm income,"$1,000",AO
+1985,1989,aug,14,cr_all,144100000,"Cash receipts value, all commodities ","$1,000",AO
+1985,1989,aug,14,nci,46700000,Net cash income,"$1,000",AO
+1985,1989,aug,14,nfi,32400000,Net farm income,"$1,000",AO
+1985,1989,nov,15,cr_all,144100000,"Cash receipts value, all commodities ","$1,000",AO
+1985,1989,nov,15,nci,46700000,Net cash income,"$1,000",AO
+1985,1989,nov,15,nfi,32400002,Net farm income,"$1,000",AO
+1986,1986,feb,1,cr_all,136000000,"Cash receipts value, all commodities ","$1,000",AO
+1986,1986,feb,1,nci,39000000,Net cash income,"$1,000",AO
+1986,1986,feb,1,nfi,24000000,Net farm income,"$1,000",AO
+1986,1986,aug,2,cr_all,132000000,"Cash receipts value, all commodities ","$1,000",AO
+1986,1986,aug,2,nci,39000000,Net cash income,"$1,000",AO
+1986,1986,aug,2,nfi,23000000,Net farm income,"$1,000",AO
+1986,1986,nov,3,cr_all,132000000,"Cash receipts value, all commodities ","$1,000",AO
+1986,1986,nov,3,nci,44000000,Net cash income,"$1,000",AO
+1986,1986,nov,3,nfi,28000000,Net farm income,"$1,000",AO
+1986,1987,feb,4,cr_all,134000000,"Cash receipts value, all commodities ","$1,000",AO
+1986,1987,feb,4,nci,49000000,Net cash income,"$1,000",AO
+1986,1987,feb,4,nfi,33000000,Net farm income,"$1,000",AO
+1986,1987,aug,5,cr_all,136400000,"Cash receipts value, all commodities ","$1,000",AO
+1986,1987,aug,5,nci,53000000,Net cash income,"$1,000",AO
+1986,1987,aug,5,nfi,38000000,Net farm income,"$1,000",AO
+1986,1987,nov,6,cr_all,135200000,"Cash receipts value, all commodities ","$1,000",AO
+1986,1987,nov,6,nci,52000000,Net cash income,"$1,000",AO
+1986,1987,nov,6,nfi,37500000,Net farm income,"$1,000",AO
+1986,1988,feb,7,cr_all,135200000,"Cash receipts value, all commodities ","$1,000",AO
+1986,1988,feb,7,nci,52000000,Net cash income,"$1,000",AO
+1986,1988,feb,7,nfi,37500000,Net farm income,"$1,000",AO
+1986,1988,aug,8,cr_all,135200000,"Cash receipts value, all commodities ","$1,000",AO
+1986,1988,aug,8,nci,52000000,Net cash income,"$1,000",AO
+1986,1988,aug,8,nfi,37500000,Net farm income,"$1,000",AO
+1986,1988,nov,9,cr_all,135100000,"Cash receipts value, all commodities ","$1,000",AO
+1986,1988,nov,9,nci,51400000,Net cash income,"$1,000",AO
+1986,1988,nov,9,nfi,37500000,Net farm income,"$1,000",AO
+1986,1989,feb,10,cr_all,135100000,"Cash receipts value, all commodities ","$1,000",AO
+1986,1989,feb,10,nci,51400000,Net cash income,"$1,000",AO
+1986,1989,feb,10,nfi,37500000,Net farm income,"$1,000",AO
+1986,1989,aug,11,cr_all,135500000,"Cash receipts value, all commodities ","$1,000",AO
+1986,1989,aug,11,nci,51800000,Net cash income,"$1,000",AO
+1986,1989,aug,11,nfi,38000000,Net farm income,"$1,000",AO
+1986,1989,nov,12,cr_all,135500000,"Cash receipts value, all commodities ","$1,000",AO
+1986,1989,nov,12,nci,51800000,Net cash income,"$1,000",AO
+1986,1989,nov,12,nfi,38000000,Net farm income,"$1,000",AO
+1986,1990,feb,13,cr_all,135500000,"Cash receipts value, all commodities ","$1,000",AO
+1986,1990,feb,13,nci,51800000,Net cash income,"$1,000",AO
+1986,1990,feb,13,nfi,38000000,Net farm income,"$1,000",AO
+1986,1990,aug,14,cr_all,135500000,"Cash receipts value, all commodities ","$1,000",AO
+1986,1990,aug,14,nci,51800000,Net cash income,"$1,000",AO
+1986,1990,aug,14,nfi,38000000,Net farm income,"$1,000",AO
+1986,1990,nov,15,cr_all,135200000,"Cash receipts value, all commodities ","$1,000",AO
+1986,1990,nov,15,nci,47200000,Net cash income,"$1,000",AO
+1986,1990,nov,15,nfi,31400000,Net farm income,"$1,000",AO
+1987,1987,feb,1,cr_all,127000000,"Cash receipts value, all commodities ","$1,000",AO
+1987,1987,feb,1,nci,50000000,Net cash income,"$1,000",AO
+1987,1987,feb,1,nfi,35000000,Net farm income,"$1,000",AO
+1987,1987,aug,2,cr_all,129000000,"Cash receipts value, all commodities ","$1,000",AO
+1987,1987,aug,2,nci,54000000,Net cash income,"$1,000",AO
+1987,1987,aug,2,nfi,42000000,Net farm income,"$1,000",AO
+1987,1987,nov,3,cr_all,131000000,"Cash receipts value, all commodities ","$1,000",AO
+1987,1987,nov,3,nci,55000000,Net cash income,"$1,000",AO
+1987,1987,nov,3,nfi,43000000,Net farm income,"$1,000",AO
+1987,1988,feb,4,cr_all,133000000,"Cash receipts value, all commodities ","$1,000",AO
+1987,1988,feb,4,nci,57000000,Net cash income,"$1,000",AO
+1987,1988,feb,4,nfi,45000000,Net farm income,"$1,000",AO
+1987,1988,aug,5,cr_all,136000000,"Cash receipts value, all commodities ","$1,000",AO
+1987,1988,aug,5,nci,56000000,Net cash income,"$1,000",AO
+1987,1988,aug,5,nfi,46000000,Net farm income,"$1,000",AO
+1987,1988,nov,6,cr_all,138100000,"Cash receipts value, all commodities ","$1,000",AO
+1987,1988,nov,6,nci,57100000,Net cash income,"$1,000",AO
+1987,1988,nov,6,nfi,46300000,Net farm income,"$1,000",AO
+1987,1989,feb,7,cr_all,138100000,"Cash receipts value, all commodities ","$1,000",AO
+1987,1989,feb,7,nci,57100000,Net cash income,"$1,000",AO
+1987,1989,feb,7,nfi,46300000,Net farm income,"$1,000",AO
+1987,1989,aug,8,cr_all,139500000,"Cash receipts value, all commodities ","$1,000",AI
+1987,1989,aug,8,nci,57700000,Net cash income,"$1,000",AI
+1987,1989,aug,8,nfi,47100000,Net farm income,"$1,000",AI
+1987,1989,nov,9,cr_all,139500000,"Cash receipts value, all commodities ","$1,000",AO
+1987,1989,nov,9,nci,57700000,Net cash income,"$1,000",AO
+1987,1989,nov,9,nfi,47100000,Net farm income,"$1,000",AO
+1987,1990,feb,10,cr_all,139500000,"Cash receipts value, all commodities ","$1,000",AO
+1987,1990,feb,10,nci,54500000,Net cash income,"$1,000",AO
+1987,1990,feb,10,nfi,43600000,Net farm income,"$1,000",AO
+1987,1990,aug,11,cr_all,139500000,"Cash receipts value, all commodities ","$1,000",AO
+1987,1990,aug,11,nci,54500000,Net cash income,"$1,000",AO
+1987,1990,aug,11,nfi,43600000,Net farm income,"$1,000",AO
+1987,1990,nov,12,cr_all,143600000,"Cash receipts value, all commodities ","$1,000",AO
+1987,1990,nov,12,nci,56100000,Net cash income,"$1,000",AO
+1987,1990,nov,12,nfi,41200000,Net farm income,"$1,000",AO
+1987,1991,feb,13,cr_all,141600000,"Cash receipts value, all commodities ","$1,000",AO
+1987,1991,feb,13,nci,56100000,Net cash income,"$1,000",AO
+1987,1991,feb,13,nfi,41300000,Net farm income,"$1,000",AO
+1987,1991,aug,14,cr_all,141600000,"Cash receipts value, all commodities ","$1,000",AO
+1987,1991,aug,14,nci,56100000,Net cash income,"$1,000",AO
+1987,1991,aug,14,nfi,41300000,Net farm income,"$1,000",AO
+1987,1991,nov,15,cr_all,141800000,"Cash receipts value, all commodities ","$1,000",AO
+1987,1991,nov,15,nci,55300000,Net cash income,"$1,000",AO
+1987,1991,nov,15,nfi,39700000,Net farm income,"$1,000",AO
+1988,1988,feb,1,cr_all,136500000,"Cash receipts value, all commodities ","$1,000",AO
+1988,1988,feb,1,nci,52500000,Net cash income,"$1,000",AO
+1988,1988,feb,1,nfi,42500000,Net farm income,"$1,000",AO
+1988,1988,aug,2,cr_all,141000000,"Cash receipts value, all commodities ","$1,000",AO
+1988,1988,aug,2,nci,56000000,Net cash income,"$1,000",AO
+1988,1988,aug,2,nfi,45000000,Net farm income,"$1,000",AO
+1988,1988,nov,3,cr_all,145000000,"Cash receipts value, all commodities ","$1,000",AO
+1988,1988,nov,3,nci,57500000,Net cash income,"$1,000",AO
+1988,1988,nov,3,nfi,40500000,Net farm income,"$1,000",AO
+1988,1989,feb,4,cr_all,149000000,"Cash receipts value, all commodities ","$1,000",AO
+1988,1989,feb,4,nci,57000000,Net cash income,"$1,000",AO
+1988,1989,feb,4,nfi,39000000,Net farm income,"$1,000",AO
+1988,1989,aug,5,cr_all,152000000,"Cash receipts value, all commodities ","$1,000",AI
+1988,1989,aug,5,nci,60000000,Net cash income,"$1,000",AI
+1988,1989,aug,5,nfi,46000000,Net farm income,"$1,000",AI
+1988,1989,nov,6,cr_all,151500000,"Cash receipts value, all commodities ","$1,000",AO
+1988,1989,nov,6,nci,59900000,Net cash income,"$1,000",AO
+1988,1989,nov,6,nfi,45700000,Net farm income,"$1,000",AO
+1988,1990,feb,7,cr_all,151500000,"Cash receipts value, all commodities ","$1,000",AO
+1988,1990,feb,7,nci,57200000,Net cash income,"$1,000",AO
+1988,1990,feb,7,nfi,42700000,Net farm income,"$1,000",AO
+1988,1990,aug,8,cr_all,151700000,"Cash receipts value, all commodities ","$1,000",AO
+1988,1990,aug,8,nci,57200000,Net cash income,"$1,000",AO
+1988,1990,aug,8,nfi,42700000,Net farm income,"$1,000",AO
+1988,1990,nov,9,cr_all,150200000,"Cash receipts value, all commodities ","$1,000",AO
+1988,1990,nov,9,nci,58400000,Net cash income,"$1,000",AO
+1988,1990,nov,9,nfi,42000000,Net farm income,"$1,000",AO
+1988,1991,feb,10,cr_all,150200000,"Cash receipts value, all commodities ","$1,000",AO
+1988,1991,feb,10,nci,58100000,Net cash income,"$1,000",AO
+1988,1991,feb,10,nfi,41800000,Net farm income,"$1,000",AO
+1988,1991,aug,11,cr_all,150200000,"Cash receipts value, all commodities ","$1,000",AO
+1988,1991,aug,11,nci,58100000,Net cash income,"$1,000",AO
+1988,1991,aug,11,nfi,41800000,Net farm income,"$1,000",AO
+1988,1991,nov,12,cr_all,151000000,"Cash receipts value, all commodities ","$1,000",AO
+1988,1991,nov,12,nci,57400000,Net cash income,"$1,000",AO
+1988,1991,nov,12,nfi,40600000,Net farm income,"$1,000",AO
+1988,1992,feb,13,cr_all,151000000,"Cash receipts value, all commodities ","$1,000",AO
+1988,1992,feb,13,nci,57400000,Net cash income,"$1,000",AO
+1988,1992,feb,13,nfi,40600000,Net farm income,"$1,000",AO
+1988,1992,aug,14,cr_all,151000000,"Cash receipts value, all commodities ","$1,000",AO
+1988,1992,aug,14,nci,57400000,Net cash income,"$1,000",AO
+1988,1992,aug,14,nfi,40600000,Net farm income,"$1,000",AO
+1988,1992,nov,15,cr_all,151000000,"Cash receipts value, all commodities ","$1,000",AO
+1988,1992,nov,15,nci,58100000,Net cash income,"$1,000",AO
+1988,1992,nov,15,nfi,41100000,Net farm income,"$1,000",AO
+1989,1989,feb,1,cr_all,151000000,"Cash receipts value, all commodities ","$1,000",AO
+1989,1989,feb,1,nci,50000000,Net cash income,"$1,000",AO
+1989,1989,feb,1,nfi,46000000,Net farm income,"$1,000",AO
+1989,1989,aug,2,cr_all,157000000,"Cash receipts value, all commodities ","$1,000",AI
+1989,1989,aug,2,nci,54500000,Net cash income,"$1,000",AI
+1989,1989,aug,2,nfi,49500000,Net farm income,"$1,000",AI
+1989,1989,nov,3,cr_all,157000000,"Cash receipts value, all commodities ","$1,000",AO
+1989,1989,nov,3,nci,54500000,Net cash income,"$1,000",AO
+1989,1989,nov,3,nfi,50500000,Net farm income,"$1,000",AO
+1989,1990,feb,4,cr_all,158000000,"Cash receipts value, all commodities ","$1,000",AO
+1989,1990,feb,4,nci,53000000,Net cash income,"$1,000",AO
+1989,1990,feb,4,nfi,48000000,Net farm income,"$1,000",AO
+1989,1990,aug,5,cr_all,158000000,"Cash receipts value, all commodities ","$1,000",AO
+1989,1990,aug,5,nci,54000000,Net cash income,"$1,000",AO
+1989,1990,aug,5,nfi,49000000,Net farm income,"$1,000",AO
+1989,1990,nov,6,cr_all,159000000,"Cash receipts value, all commodities ","$1,000",AO
+1989,1990,nov,6,nci,55000000,Net cash income,"$1,000",AO
+1989,1990,nov,6,nfi,47000000,Net farm income,"$1,000",AO
+1989,1991,feb,7,cr_all,159100000,"Cash receipts value, all commodities ","$1,000",AO
+1989,1991,feb,7,nci,54600000,Net cash income,"$1,000",AO
+1989,1991,feb,7,nfi,46700000,Net farm income,"$1,000",AO
+1989,1991,aug,8,cr_all,159100000,"Cash receipts value, all commodities ","$1,000",AO
+1989,1991,aug,8,nci,54600000,Net cash income,"$1,000",AO
+1989,1991,aug,8,nfi,46700000,Net farm income,"$1,000",AO
+1989,1991,nov,9,cr_all,160900000,"Cash receipts value, all commodities ","$1,000",AO
+1989,1991,nov,9,nci,59400000,Net cash income,"$1,000",AO
+1989,1991,nov,9,nfi,50100000,Net farm income,"$1,000",AO
+1989,1992,feb,10,cr_all,160900000,"Cash receipts value, all commodities ","$1,000",AO
+1989,1992,feb,10,nci,59400000,Net cash income,"$1,000",AO
+1989,1992,feb,10,nfi,50100000,Net farm income,"$1,000",AO
+1989,1992,aug,11,cr_all,160900000,"Cash receipts value, all commodities ","$1,000",AO
+1989,1992,aug,11,nci,59400000,Net cash income,"$1,000",AO
+1989,1992,aug,11,nfi,50100000,Net farm income,"$1,000",AO
+1989,1992,nov,12,cr_all,161000000,"Cash receipts value, all commodities ","$1,000",AO
+1989,1992,nov,12,nci,58900000,Net cash income,"$1,000",AO
+1989,1992,nov,12,nfi,49900000,Net farm income,"$1,000",AO
+1989,1993,feb,13,cr_all,161000000,"Cash receipts value, all commodities ","$1,000",AO
+1989,1993,feb,13,nci,58900000,Net cash income,"$1,000",AO
+1989,1993,feb,13,nfi,49900000,Net farm income,"$1,000",AO
+1989,1993,aug,14,cr_all,161000000,"Cash receipts value, all commodities ","$1,000",AO
+1989,1993,aug,14,nci,58900000,Net cash income,"$1,000",AO
+1989,1993,aug,14,nfi,49900000,Net farm income,"$1,000",AO
+1989,1993,nov,15,cr_all,161100000,"Cash receipts value, all commodities ","$1,000",AO
+1989,1993,nov,15,nci,54700000,Net cash income,"$1,000",AO
+1989,1993,nov,15,nfi,46900000,Net farm income,"$1,000",AO
+1990,1990,feb,1,cr_all,160000000,"Cash receipts value, all commodities ","$1,000",AO
+1990,1990,feb,1,nci,54500000,Net cash income,"$1,000",AO
+1990,1990,feb,1,nfi,46500000,Net farm income,"$1,000",AO
+1990,1990,aug,2,cr_all,164500000,"Cash receipts value, all commodities ","$1,000",AO
+1990,1990,aug,2,nci,57000000,Net cash income,"$1,000",AO
+1990,1990,aug,2,nfi,49000000,Net farm income,"$1,000",AO
+1990,1990,nov,3,cr_all,170000000,"Cash receipts value, all commodities ","$1,000",AO
+1990,1990,nov,3,nci,61000000,Net cash income,"$1,000",AO
+1990,1990,nov,3,nfi,49500000,Net farm income,"$1,000",AO
+1990,1991,feb,4,cr_all,168000000,"Cash receipts value, all commodities ","$1,000",AO
+1990,1991,feb,4,nci,59000000,Net cash income,"$1,000",AO
+1990,1991,feb,4,nfi,49000000,Net farm income,"$1,000",AO
+1990,1991,aug,5,cr_all,167000000,"Cash receipts value, all commodities ","$1,000",AO
+1990,1991,aug,5,nci,58000000,Net cash income,"$1,000",AO
+1990,1991,aug,5,nfi,47000000,Net farm income,"$1,000",AO
+1990,1991,nov,6,cr_all,170000000,"Cash receipts value, all commodities ","$1,000",AO
+1990,1991,nov,6,nci,61800000,Net cash income,"$1,000",AO
+1990,1991,nov,6,nfi,50800000,Net farm income,"$1,000",AO
+1990,1992,feb,7,cr_all,170000000,"Cash receipts value, all commodities ","$1,000",AO
+1990,1992,feb,7,nci,61800000,Net cash income,"$1,000",AO
+1990,1992,feb,7,nfi,50800000,Net farm income,"$1,000",AO
+1990,1992,aug,8,cr_all,170000000,"Cash receipts value, all commodities ","$1,000",AO
+1990,1992,aug,8,nci,61800000,Net cash income,"$1,000",AO
+1990,1992,aug,8,nfi,50800000,Net farm income,"$1,000",AO
+1990,1992,nov,9,cr_all,169900000,"Cash receipts value, all commodities ","$1,000",AO
+1990,1992,nov,9,nci,61300000,Net cash income,"$1,000",AO
+1990,1992,nov,9,nfi,51000000,Net farm income,"$1,000",AO
+1990,1993,feb,10,cr_all,169900000,"Cash receipts value, all commodities ","$1,000",AO
+1990,1993,feb,10,nci,61300000,Net cash income,"$1,000",AO
+1990,1993,feb,10,nfi,51000000,Net farm income,"$1,000",AO
+1990,1993,aug,11,cr_all,169900000,"Cash receipts value, all commodities ","$1,000",AO
+1990,1993,aug,11,nci,61300000,Net cash income,"$1,000",AO
+1990,1993,aug,11,nfi,51000000,Net farm income,"$1,000",AO
+1990,1993,nov,12,cr_all,169900000,"Cash receipts value, all commodities ","$1,000",AO
+1990,1993,nov,12,nci,55900000,Net cash income,"$1,000",AO
+1990,1993,nov,12,nfi,46500000,Net farm income,"$1,000",AO
+1990,1994,feb,13,cr_all,169900000,"Cash receipts value, all commodities ","$1,000",AO
+1990,1994,feb,13,nci,55900000,Net cash income,"$1,000",AO
+1990,1994,feb,13,nfi,46500000,Net farm income,"$1,000",AO
+1990,1994,aug,14,cr_all,169900000,"Cash receipts value, all commodities ","$1,000",AO
+1990,1994,aug,14,nci,55900000,Net cash income,"$1,000",AO
+1990,1994,aug,14,nfi,46500000,Net farm income,"$1,000",AO
+1990,1994,nov,15,cr_all,169900000,"Cash receipts value, all commodities ","$1,000",AO
+1990,1994,nov,15,nci,55100000,Net cash income,"$1,000",AO
+1990,1994,nov,15,nfi,46900000,Net farm income,"$1,000",AO
+1991,1991,feb,1,cr_all,171000000,"Cash receipts value, all commodities ","$1,000",AO
+1991,1991,feb,1,nci,57500000,Net cash income,"$1,000",AO
+1991,1991,feb,1,nfi,46500000,Net farm income,"$1,000",AO
+1991,1991,aug,2,cr_all,166000000,"Cash receipts value, all commodities ","$1,000",AO
+1991,1991,aug,2,nci,54500000,Net cash income,"$1,000",AO
+1991,1991,aug,2,nfi,42500000,Net farm income,"$1,000",AO
+1991,1991,nov,3,cr_all,168000000,"Cash receipts value, all commodities ","$1,000",AO
+1991,1991,nov,3,nci,56500000,Net cash income,"$1,000",AO
+1991,1991,nov,3,nfi,44500000,Net farm income,"$1,000",AO
+1991,1992,feb,4,cr_all,168000000,"Cash receipts value, all commodities ","$1,000",AO
+1991,1992,feb,4,nci,58000000,Net cash income,"$1,000",AO
+1991,1992,feb,4,nfi,44000000,Net farm income,"$1,000",AO
+1991,1992,aug,5,cr_all,168000000,"Cash receipts value, all commodities ","$1,000",AO
+1991,1992,aug,5,nci,58000000,Net cash income,"$1,000",AO
+1991,1992,aug,5,nfi,42000000,Net farm income,"$1,000",AO
+1991,1992,nov,6,cr_all,168000000,"Cash receipts value, all commodities ","$1,000",AO
+1991,1992,nov,6,nci,58000000,Net cash income,"$1,000",AO
+1991,1992,nov,6,nfi,45000000,Net farm income,"$1,000",AO
+1991,1993,feb,7,cr_all,167200000,"Cash receipts value, all commodities ","$1,000",AO
+1991,1993,feb,7,nci,58000000,Net cash income,"$1,000",AO
+1991,1993,feb,7,nfi,44600000,Net farm income,"$1,000",AO
+1991,1993,aug,8,cr_all,167200000,"Cash receipts value, all commodities ","$1,000",AO
+1991,1993,aug,8,nci,58000000,Net cash income,"$1,000",AO
+1991,1993,aug,8,nfi,44600000,Net farm income,"$1,000",AO
+1991,1993,nov,9,cr_all,168700000,"Cash receipts value, all commodities ","$1,000",AO
+1991,1993,nov,9,nci,53300000,Net cash income,"$1,000",AO
+1991,1993,nov,9,nfi,40000000,Net farm income,"$1,000",AO
+1991,1994,feb,10,cr_all,168700000,"Cash receipts value, all commodities ","$1,000",AO
+1991,1994,feb,10,nci,53300000,Net cash income,"$1,000",AO
+1991,1994,feb,10,nfi,40000000,Net farm income,"$1,000",AO
+1991,1994,aug,11,cr_all,168700000,"Cash receipts value, all commodities ","$1,000",AO
+1991,1994,aug,11,nci,53300000,Net cash income,"$1,000",AO
+1991,1994,aug,11,nfi,40000000,Net farm income,"$1,000",AO
+1991,1994,nov,12,cr_all,168800000,"Cash receipts value, all commodities ","$1,000",AO
+1991,1994,nov,12,nci,53200000,Net cash income,"$1,000",AO
+1991,1994,nov,12,nfi,41100000,Net farm income,"$1,000",AO
+1991,1995,feb,13,cr_all,168800000,"Cash receipts value, all commodities ","$1,000",AO
+1991,1995,feb,13,nci,53200000,Net cash income,"$1,000",AO
+1991,1995,feb,13,nfi,41100000,Net farm income,"$1,000",AO
+1991,1995,aug,14,cr_all,168800000,"Cash receipts value, all commodities ","$1,000",AO
+1991,1995,aug,14,nci,53200000,Net cash income,"$1,000",AO
+1991,1995,aug,14,nfi,41100000,Net farm income,"$1,000",AO
+1991,1995,nov,15,cr_all,167700000,"Cash receipts value, all commodities ","$1,000",AO
+1991,1995,nov,15,nci,50400000,Net cash income,"$1,000",AO
+1991,1995,nov,15,nfi,38400000,Net farm income,"$1,000",AO
+1992,1992,feb,1,cr_all,167000000,"Cash receipts value, all commodities ","$1,000",AO
+1992,1992,feb,1,nci,54500000,Net cash income,"$1,000",AO
+1992,1992,feb,1,nfi,43000000,Net farm income,"$1,000",AO
+1992,1992,aug,2,cr_all,166500000,"Cash receipts value, all commodities ","$1,000",AO
+1992,1992,aug,2,nci,54500000,Net cash income,"$1,000",AO
+1992,1992,aug,2,nfi,41000000,Net farm income,"$1,000",AO
+1992,1992,nov,3,cr_all,166000000,"Cash receipts value, all commodities ","$1,000",AO
+1992,1992,nov,3,nci,55500000,Net cash income,"$1,000",AO
+1992,1992,nov,3,nfi,44500000,Net farm income,"$1,000",AO
+1992,1993,feb,4,cr_all,170000000,"Cash receipts value, all commodities ","$1,000",AO
+1992,1993,feb,4,nci,60000000,Net cash income,"$1,000",AO
+1992,1993,feb,4,nfi,51000000,Net farm income,"$1,000",AO
+1992,1993,aug,5,cr_all,169000000,"Cash receipts value, all commodities ","$1,000",AO
+1992,1993,aug,5,nci,60000000,Net cash income,"$1,000",AO
+1992,1993,aug,5,nfi,50000000,Net farm income,"$1,000",AO
+1992,1993,nov,6,cr_all,171000000,"Cash receipts value, all commodities ","$1,000",AO
+1992,1993,nov,6,nci,57000000,Net cash income,"$1,000",AO
+1992,1993,nov,6,nfi,48000000,Net farm income,"$1,000",AO
+1992,1994,feb,7,cr_all,171200000,"Cash receipts value, all commodities ","$1,000",AO
+1992,1994,feb,7,nci,57700000,Net cash income,"$1,000",AO
+1992,1994,feb,7,nfi,48600000,Net farm income,"$1,000",AO
+1992,1994,aug,8,cr_all,171200000,"Cash receipts value, all commodities ","$1,000",AO
+1992,1994,aug,8,nci,57700000,Net cash income,"$1,000",AO
+1992,1994,aug,8,nfi,48600000,Net farm income,"$1,000",AO
+1992,1994,nov,9,cr_all,171200000,"Cash receipts value, all commodities ","$1,000",AO
+1992,1994,nov,9,nci,57400000,Net cash income,"$1,000",AO
+1992,1994,nov,9,nfi,50100000,Net farm income,"$1,000",AO
+1992,1995,feb,10,cr_all,171200000,"Cash receipts value, all commodities ","$1,000",AO
+1992,1995,feb,10,nci,57400000,Net cash income,"$1,000",AO
+1992,1995,feb,10,nfi,50100000,Net farm income,"$1,000",AO
+1992,1995,aug,11,cr_all,171200000,"Cash receipts value, all commodities ","$1,000",AO
+1992,1995,aug,11,nci,57400000,Net cash income,"$1,000",AO
+1992,1995,aug,11,nfi,50100000,Net farm income,"$1,000",AO
+1992,1995,nov,12,cr_all,171300000,"Cash receipts value, all commodities ","$1,000",AO
+1992,1995,nov,12,nci,55400000,Net cash income,"$1,000",AO
+1992,1995,nov,12,nfi,48000000,Net farm income,"$1,000",AO
+1992,1996,feb,13,cr_all,171300000,"Cash receipts value, all commodities ","$1,000",AO
+1992,1996,feb,13,nci,55400000,Net cash income,"$1,000",AO
+1992,1996,feb,13,nfi,47900000,Net farm income,"$1,000",AO
+1992,1996,aug,14,cr_all,171300000,"Cash receipts value, all commodities ","$1,000",AO
+1992,1996,aug,14,nci,55400000,Net cash income,"$1,000",AO
+1992,1996,aug,14,nfi,47900000,Net farm income,"$1,000",AO
+1992,1996,nov,15,cr_all,171300000,"Cash receipts value, all commodities ","$1,000",AO
+1992,1996,nov,15,nci,55500000,Net cash income,"$1,000",AO
+1992,1996,nov,15,nfi,48000000,Net farm income,"$1,000",AO
+1993,1993,feb,1,cr_all,168500000,"Cash receipts value, all commodities ","$1,000",AO
+1993,1993,feb,1,nci,61000000,Net cash income,"$1,000",AO
+1993,1993,feb,1,nfi,45000000,Net farm income,"$1,000",AO
+1993,1993,aug,2,cr_all,171500000,"Cash receipts value, all commodities ","$1,000",AO
+1993,1993,aug,2,nci,62000000,Net cash income,"$1,000",AO
+1993,1993,aug,2,nfi,47500000,Net farm income,"$1,000",AO
+1993,1993,nov,3,cr_all,173500000,"Cash receipts value, all commodities ","$1,000",AO
+1993,1993,nov,3,nci,62500000,Net cash income,"$1,000",AO
+1993,1993,nov,3,nfi,46500000,Net farm income,"$1,000",AO
+1993,1994,feb,4,cr_all,173000000,"Cash receipts value, all commodities ","$1,000",AO
+1993,1994,feb,4,nci,59000000,Net cash income,"$1,000",AO
+1993,1994,feb,4,nfi,44000000,Net farm income,"$1,000",AO
+1993,1994,aug,5,cr_all,174400000,"Cash receipts value, all commodities ","$1,000",AO
+1993,1994,aug,5,nci,62500000,Net cash income,"$1,000",AO
+1993,1994,aug,5,nfi,45500000,Net farm income,"$1,000",AO
+1993,1994,nov,6,cr_all,175100000,"Cash receipts value, all commodities ","$1,000",AO
+1993,1994,nov,6,nci,58500000,Net cash income,"$1,000",AO
+1993,1994,nov,6,nfi,43400000,Net farm income,"$1,000",AO
+1993,1995,feb,7,cr_all,175100000,"Cash receipts value, all commodities ","$1,000",AO
+1993,1995,feb,7,nci,58500000,Net cash income,"$1,000",AO
+1993,1995,feb,7,nfi,43400000,Net farm income,"$1,000",AO
+1993,1995,aug,8,cr_all,175100000,"Cash receipts value, all commodities ","$1,000",AO
+1993,1995,aug,8,nci,58500000,Net cash income,"$1,000",AO
+1993,1995,aug,8,nfi,43400000,Net farm income,"$1,000",AO
+1993,1995,nov,9,cr_all,177100000,"Cash receipts value, all commodities ","$1,000",AO
+1993,1995,nov,9,nci,58100000,Net cash income,"$1,000",AO
+1993,1995,nov,9,nfi,42100000,Net farm income,"$1,000",AO
+1993,1996,feb,10,cr_all,177100000,"Cash receipts value, all commodities ","$1,000",AO
+1993,1996,feb,10,nci,58100000,Net cash income,"$1,000",AO
+1993,1996,feb,10,nfi,42100000,Net farm income,"$1,000",AO
+1993,1996,aug,11,cr_all,177100000,"Cash receipts value, all commodities ","$1,000",AO
+1993,1996,aug,11,nci,58100000,Net cash income,"$1,000",AO
+1993,1996,aug,11,nfi,42100000,Net farm income,"$1,000",AO
+1993,1996,nov,12,cr_all,177700000,"Cash receipts value, all commodities ","$1,000",AO
+1993,1996,nov,12,nci,58900000,Net cash income,"$1,000",AO
+1993,1996,nov,12,nfi,43600000,Net farm income,"$1,000",AO
+1993,1997,feb,13,cr_all,177600000,"Cash receipts value, all commodities ","$1,000",AI
+1993,1997,feb,13,nci,58900000,Net cash income,"$1,000",AI
+1993,1997,feb,13,nfi,43600000,Net farm income,"$1,000",AI
+1993,1997,aug,14,cr_all,177700000,"Cash receipts value, all commodities ","$1,000",AI
+1993,1997,aug,14,nci,58800000,Net cash income,"$1,000",AI
+1993,1997,aug,14,nfi,43100000,Net farm income,"$1,000",AI
+1993,1997,nov,15,cr_all,177700000,"Cash receipts value, all commodities ","$1,000",AI
+1993,1997,nov,15,nci,58800000,Net cash income,"$1,000",AI
+1993,1997,nov,15,nfi,43100000,Net farm income,"$1,000",AI
+1994,1994,feb,1,cr_all,176000000,"Cash receipts value, all commodities ","$1,000",AO
+1994,1994,feb,1,nci,58500000,Net cash income,"$1,000",AO
+1994,1994,feb,1,nfi,50500000,Net farm income,"$1,000",AO
+1994,1994,aug,2,cr_all,178500000,"Cash receipts value, all commodities ","$1,000",AO
+1994,1994,aug,2,nci,58000000,Net cash income,"$1,000",AO
+1994,1994,aug,2,nfi,50000000,Net farm income,"$1,000",AO
+1994,1994,nov,3,cr_all,181000000,"Cash receipts value, all commodities ","$1,000",AO
+1994,1994,nov,3,nci,55000000,Net cash income,"$1,000",AO
+1994,1994,nov,3,nfi,49000000,Net farm income,"$1,000",AO
+1994,1995,feb,4,cr_all,178300000,"Cash receipts value, all commodities ","$1,000",AO
+1994,1995,feb,4,nci,50800000,Net cash income,"$1,000",AO
+1994,1995,feb,4,nfi,44600000,Net farm income,"$1,000",AO
+1994,1995,aug,5,cr_all,179900000,"Cash receipts value, all commodities ","$1,000",AO
+1994,1995,aug,5,nci,53900000,Net cash income,"$1,000",AO
+1994,1995,aug,5,nfi,49700000,Net farm income,"$1,000",AO
+1994,1995,nov,6,cr_all,179700000,"Cash receipts value, all commodities ","$1,000",AO
+1994,1995,nov,6,nci,49800000,Net cash income,"$1,000",AO
+1994,1995,nov,6,nfi,46700000,Net farm income,"$1,000",AO
+1994,1996,feb,7,cr_all,179700000,"Cash receipts value, all commodities ","$1,000",AO
+1994,1996,feb,7,nci,49800000,Net cash income,"$1,000",AO
+1994,1996,feb,7,nfi,46700000,Net farm income,"$1,000",AO
+1994,1996,aug,8,cr_all,179700000,"Cash receipts value, all commodities ","$1,000",AO
+1994,1996,aug,8,nci,49800000,Net cash income,"$1,000",AO
+1994,1996,aug,8,nfi,46700000,Net farm income,"$1,000",AO
+1994,1996,nov,9,cr_all,180700000,"Cash receipts value, all commodities ","$1,000",AO
+1994,1996,nov,9,nci,50500000,Net cash income,"$1,000",AO
+1994,1996,nov,9,nfi,48400000,Net farm income,"$1,000",AO
+1994,1997,feb,10,cr_all,180800000,"Cash receipts value, all commodities ","$1,000",AI
+1994,1997,feb,10,nci,50500000,Net cash income,"$1,000",AI
+1994,1997,feb,10,nfi,48400000,Net farm income,"$1,000",AI
+1994,1997,aug,11,cr_all,181200000,"Cash receipts value, all commodities ","$1,000",AI
+1994,1997,aug,11,nci,50700000,Net cash income,"$1,000",AI
+1994,1997,aug,11,nfi,48300000,Net farm income,"$1,000",AI
+1994,1997,nov,12,cr_all,181200000,"Cash receipts value, all commodities ","$1,000",AI
+1994,1997,nov,12,nci,50700000,Net cash income,"$1,000",AI
+1994,1997,nov,12,nfi,48300000,Net farm income,"$1,000",AI
+1994,1998,feb,13,cr_all,181300000,"Cash receipts value, all commodities ","$1,000",AO
+1994,1998,feb,13,nci,50700000,Net cash income,"$1,000",AO
+1994,1998,feb,13,nfi,48300000,Net farm income,"$1,000",AO
+1994,1998,aug,14,cr_all,181200000,"Cash receipts value, all commodities ","$1,000",AO
+1994,1998,aug,14,nci,50700000,Net cash income,"$1,000",AO
+1994,1998,aug,14,nfi,48300000,Net farm income,"$1,000",AO
+1994,1998,nov,15,cr_all,181200000,"Cash receipts value, all commodities ","$1,000",AO
+1994,1998,nov,15,nci,50700000,Net cash income,"$1,000",AO
+1994,1998,nov,15,nfi,48300000,Net farm income,"$1,000",AO
+1995,1995,feb,1,cr_all,176000000,"Cash receipts value, all commodities ","$1,000",AO
+1995,1995,feb,1,nci,51000000,Net cash income,"$1,000",AO
+1995,1995,feb,1,nfi,38000000,Net farm income,"$1,000",AO
+1995,1995,aug,2,cr_all,180000000,"Cash receipts value, all commodities ","$1,000",AO
+1995,1995,aug,2,nci,53000000,Net cash income,"$1,000",AO
+1995,1995,aug,2,nfi,43000000,Net farm income,"$1,000",AO
+1995,1995,nov,3,cr_all,181500000,"Cash receipts value, all commodities ","$1,000",AO
+1995,1995,nov,3,nci,50000000,Net cash income,"$1,000",AO
+1995,1995,nov,3,nfi,39000000,Net farm income,"$1,000",AO
+1995,1996,feb,4,cr_all,184200000,"Cash receipts value, all commodities ","$1,000",AO
+1995,1996,feb,4,nci,51200000,Net cash income,"$1,000",AO
+1995,1996,feb,4,nfi,38600000,Net farm income,"$1,000",AO
+1995,1996,aug,5,cr_all,185600000,"Cash receipts value, all commodities ","$1,000",AO
+1995,1996,aug,5,nci,50100000,Net cash income,"$1,000",AO
+1995,1996,aug,5,nfi,35300000,Net farm income,"$1,000",AO
+1995,1996,nov,6,cr_all,185700000,"Cash receipts value, all commodities ","$1,000",AO
+1995,1996,nov,6,nci,48800000,Net cash income,"$1,000",AO
+1995,1996,nov,6,nfi,34800000,Net farm income,"$1,000",AO
+1995,1997,feb,7,cr_all,185800000,"Cash receipts value, all commodities ","$1,000",AI
+1995,1997,feb,7,nci,48800000,Net cash income,"$1,000",AI
+1995,1997,feb,7,nfi,34800000,Net farm income,"$1,000",AI
+1995,1997,aug,8,cr_all,187700000,"Cash receipts value, all commodities ","$1,000",AI
+1995,1997,aug,8,nci,51200000,Net cash income,"$1,000",AI
+1995,1997,aug,8,nfi,36700000,Net farm income,"$1,000",AI
+1995,1997,nov,9,cr_all,187700000,"Cash receipts value, all commodities ","$1,000",AI
+1995,1997,nov,9,nci,51200000,Net cash income,"$1,000",AI
+1995,1997,nov,9,nfi,36700000,Net farm income,"$1,000",AI
+1995,1998,feb,10,cr_all,187700000,"Cash receipts value, all commodities ","$1,000",AO
+1995,1998,feb,10,nci,51200000,Net cash income,"$1,000",AO
+1995,1998,feb,10,nfi,36700000,Net farm income,"$1,000",AO
+1995,1998,aug,11,cr_all,188100000,"Cash receipts value, all commodities ","$1,000",AO
+1995,1998,aug,11,nci,51800000,Net cash income,"$1,000",AO
+1995,1998,aug,11,nfi,36000000,Net farm income,"$1,000",AO
+1995,1998,nov,12,cr_all,188100000,"Cash receipts value, all commodities ","$1,000",AO
+1995,1998,nov,12,nci,51800000,Net cash income,"$1,000",AO
+1995,1998,nov,12,nfi,36000000,Net farm income,"$1,000",AO
+1995,1999,feb,13,cr_all,188100000,"Cash receipts value, all commodities ","$1,000",AO
+1995,1999,feb,13,nci,51800000,Net cash income,"$1,000",AO
+1995,1999,feb,13,nfi,36000000,Net farm income,"$1,000",AO
+1995,1999,aug,14,cr_all,188100000,"Cash receipts value, all commodities ","$1,000",AO
+1995,1999,aug,14,nci,52600000,Net cash income,"$1,000",AO
+1995,1999,aug,14,nfi,37200000,Net farm income,"$1,000",AO
+1995,1999,nov,15,cr_all,188100000,"Cash receipts value, all commodities ","$1,000",AO
+1995,1999,nov,15,nci,52600000,Net cash income,"$1,000",AO
+1995,1999,nov,15,nfi,37200000,Net farm income,"$1,000",AO
+1996,1996,feb,1,cr_all,187500000,"Cash receipts value, all commodities ","$1,000",AO
+1996,1996,feb,1,nci,48000000,Net cash income,"$1,000",AO
+1996,1996,feb,1,nfi,42000000,Net farm income,"$1,000",AO
+1996,1996,aug,2,cr_all,198000000,"Cash receipts value, all commodities ","$1,000",AO
+1996,1996,aug,2,nci,56000000,Net cash income,"$1,000",AO
+1996,1996,aug,2,nfi,50000000,Net farm income,"$1,000",AO
+1996,1996,nov,3,cr_all,200200000,"Cash receipts value, all commodities ","$1,000",AO
+1996,1996,nov,3,nci,58000000,Net cash income,"$1,000",AO
+1996,1996,nov,3,nfi,50800000,Net farm income,"$1,000",AO
+1996,1997,feb,4,cr_all,201900000,"Cash receipts value, all commodities ","$1,000",AI
+1996,1997,feb,4,nci,57100000,Net cash income,"$1,000",AI
+1996,1997,feb,4,nfi,49300000,Net farm income,"$1,000",AI
+1996,1997,aug,5,cr_all,202300000,"Cash receipts value, all commodities ","$1,000",AI
+1996,1997,aug,5,nci,59900000,Net cash income,"$1,000",AI
+1996,1997,aug,5,nfi,52200000,Net farm income,"$1,000",AI
+1996,1997,nov,6,cr_all,202300000,"Cash receipts value, all commodities ","$1,000",AI
+1996,1997,nov,6,nci,59900000,Net cash income,"$1,000",AI
+1996,1997,nov,6,nfi,52200000,Net farm income,"$1,000",AI
+1996,1998,feb,7,cr_all,202300000,"Cash receipts value, all commodities ","$1,000",AO
+1996,1998,feb,7,nci,59900000,Net cash income,"$1,000",AO
+1996,1998,feb,7,nfi,52200000,Net farm income,"$1,000",AO
+1996,1998,aug,8,cr_all,199600000,"Cash receipts value, all commodities ","$1,000",AO
+1996,1998,aug,8,nci,56400000,Net cash income,"$1,000",AO
+1996,1998,aug,8,nfi,53400000,Net farm income,"$1,000",AO
+1996,1998,nov,9,cr_all,199600000,"Cash receipts value, all commodities ","$1,000",AO
+1996,1998,nov,9,nci,56400000,Net cash income,"$1,000",AO
+1996,1998,nov,9,nfi,53400000,Net farm income,"$1,000",AO
+1996,1999,feb,10,cr_all,199600000,"Cash receipts value, all commodities ","$1,000",AO
+1996,1999,feb,10,nci,56400000,Net cash income,"$1,000",AO
+1996,1999,feb,10,nfi,53400000,Net farm income,"$1,000",AO
+1996,1999,aug,11,cr_all,199100000,"Cash receipts value, all commodities ","$1,000",AO
+1996,1999,aug,11,nci,57500000,Net cash income,"$1,000",AO
+1996,1999,aug,11,nfi,54900000,Net farm income,"$1,000",AO
+1996,1999,nov,12,cr_all,199100000,"Cash receipts value, all commodities ","$1,000",AO
+1996,1999,nov,12,nci,57500000,Net cash income,"$1,000",AO
+1996,1999,nov,12,nfi,54900000,Net farm income,"$1,000",AO
+1996,2000,feb,13,cr_all,199100000,"Cash receipts value, all commodities ","$1,000",AO
+1996,2000,feb,13,nci,57500000,Net cash income,"$1,000",AO
+1996,2000,feb,13,nfi,54900000,Net farm income,"$1,000",AO
+1996,2000,aug,14,cr_all,199100000,"Cash receipts value, all commodities ","$1,000",AO
+1996,2000,aug,14,nci,57500000,Net cash income,"$1,000",AO
+1996,2000,aug,14,nfi,54900000,Net farm income,"$1,000",AO
+1996,2000,nov,15,cr_all,199100000,"Cash receipts value, all commodities ","$1,000",AO
+1996,2000,nov,15,nci,57600000,Net cash income,"$1,000",AO
+1996,2000,nov,15,nfi,54900000,Net farm income,"$1,000",AO
+1997,1997,feb,1,cr_all,201100000,"Cash receipts value, all commodities ","$1,000",AI
+1997,1997,feb,1,nci,54100000,Net cash income,"$1,000",AI
+1997,1997,feb,1,nfi,44900000,Net farm income,"$1,000",AI
+1997,1997,aug,2,cr_all,199500000,"Cash receipts value, all commodities ","$1,000",AI
+1997,1997,aug,2,nci,54700000,Net cash income,"$1,000",AI
+1997,1997,aug,2,nfi,45900000,Net farm income,"$1,000",AI
+1997,1997,nov,3,cr_all,200700000,"Cash receipts value, all commodities ","$1,000",AI
+1997,1997,nov,3,nci,54500000,Net cash income,"$1,000",AI
+1997,1997,nov,3,nfi,46000000,Net farm income,"$1,000",AI
+1997,1998,feb,4,cr_all,201500000,"Cash receipts value, all commodities ","$1,000",AO
+1997,1998,feb,4,nci,55000000,Net cash income,"$1,000",AO
+1997,1998,feb,4,nfi,46600000,Net farm income,"$1,000",AO
+1997,1998,aug,5,cr_all,208700000,"Cash receipts value, all commodities ","$1,000",AO
+1997,1998,aug,5,nci,60800000,Net cash income,"$1,000",AO
+1997,1998,aug,5,nfi,49800000,Net farm income,"$1,000",AO
+1997,1998,nov,6,cr_all,208700000,"Cash receipts value, all commodities ","$1,000",AO
+1997,1998,nov,6,nci,60800000,Net cash income,"$1,000",AO
+1997,1998,nov,6,nfi,49800000,Net farm income,"$1,000",AO
+1997,1999,feb,7,cr_all,208700000,"Cash receipts value, all commodities ","$1,000",AO
+1997,1999,feb,7,nci,60800000,Net cash income,"$1,000",AO
+1997,1999,feb,7,nfi,49800000,Net farm income,"$1,000",AO
+1997,1999,aug,8,cr_all,207600000,"Cash receipts value, all commodities ","$1,000",AO
+1997,1999,aug,8,nci,58500000,Net cash income,"$1,000",AO
+1997,1999,aug,8,nfi,48600000,Net farm income,"$1,000",AO
+1997,1999,nov,9,cr_all,207600000,"Cash receipts value, all commodities ","$1,000",AO
+1997,1999,nov,9,nci,58500000,Net cash income,"$1,000",AO
+1997,1999,nov,9,nfi,48600000,Net farm income,"$1,000",AO
+1997,2000,feb,10,cr_all,207600000,"Cash receipts value, all commodities ","$1,000",AO
+1997,2000,feb,10,nci,58500000,Net cash income,"$1,000",AO
+1997,2000,feb,10,nfi,48600000,Net farm income,"$1,000",AO
+1997,2000,aug,11,cr_all,207600000,"Cash receipts value, all commodities ","$1,000",AO
+1997,2000,aug,11,nci,58500000,Net cash income,"$1,000",AO
+1997,2000,aug,11,nfi,48600000,Net farm income,"$1,000",AO
+1997,2000,nov,12,cr_all,207600000,"Cash receipts value, all commodities ","$1,000",AO
+1997,2000,nov,12,nci,58500000,Net cash income,"$1,000",AO
+1997,2000,nov,12,nfi,48600000,Net farm income,"$1,000",AO
+1997,2001,feb,13,cr_all,207600000,"Cash receipts value, all commodities ","$1,000",AO
+1997,2001,feb,13,nci,58500000,Net cash income,"$1,000",AO
+1997,2001,feb,13,nfi,48600000,Net farm income,"$1,000",AO
+1997,2001,aug,14,cr_all,207600000,"Cash receipts value, all commodities ","$1,000",AO
+1997,2001,aug,14,nci,58500000,Net cash income,"$1,000",AO
+1997,2001,aug,14,nfi,48500000,Net farm income,"$1,000",AO
+1997,2001,nov,15,cr_all,207600000,"Cash receipts value, all commodities ","$1,000",AO
+1997,2001,nov,15,nci,58500000,Net cash income,"$1,000",AO
+1997,2001,nov,15,nfi,48500000,Net farm income,"$1,000",AO
+1998,1998,feb,1,cr_all,198000000,"Cash receipts value, all commodities ","$1,000",AO
+1998,1998,feb,1,nci,52000000,Net cash income,"$1,000",AO
+1998,1998,feb,1,nfi,43000000,Net farm income,"$1,000",AO
+1998,1998,aug,2,cr_all,199100000,"Cash receipts value, all commodities ","$1,000",AO
+1998,1998,aug,2,nci,53000000,Net cash income,"$1,000",AO
+1998,1998,aug,2,nfi,42000000,Net farm income,"$1,000",AO
+1998,1998,nov,3,cr_all,198000000,"Cash receipts value, all commodities ","$1,000",AO
+1998,1998,nov,3,nci,59100000,Net cash income,"$1,000",AO
+1998,1998,nov,3,nfi,48000000,Net farm income,"$1,000",AO
+1998,1999,feb,4,cr_all,198000000,"Cash receipts value, all commodities ","$1,000",AO
+1998,1999,feb,4,nci,59100000,Net cash income,"$1,000",AO
+1998,1999,feb,4,nfi,48000000,Net farm income,"$1,000",AO
+1998,1999,aug,5,cr_all,196800000,"Cash receipts value, all commodities ","$1,000",AO
+1998,1999,aug,5,nci,54900000,Net cash income,"$1,000",AO
+1998,1999,aug,5,nfi,44100000,Net farm income,"$1,000",AO
+1998,1999,nov,6,cr_all,196800000,"Cash receipts value, all commodities ","$1,000",AO
+1998,1999,nov,6,nci,54900000,Net cash income,"$1,000",AO
+1998,1999,nov,6,nfi,44100000,Net farm income,"$1,000",AO
+1998,2000,feb,7,cr_all,196800000,"Cash receipts value, all commodities ","$1,000",AO
+1998,2000,feb,7,nci,54900000,Net cash income,"$1,000",AO
+1998,2000,feb,7,nfi,44100000,Net farm income,"$1,000",AO
+1998,2000,aug,8,cr_all,196800000,"Cash receipts value, all commodities ","$1,000",AO
+1998,2000,aug,8,nci,54900000,Net cash income,"$1,000",AO
+1998,2000,aug,8,nfi,44100000,Net farm income,"$1,000",AO
+1998,2000,nov,9,cr_all,196600000,"Cash receipts value, all commodities ","$1,000",AO
+1998,2000,nov,9,nci,55400000,Net cash income,"$1,000",AO
+1998,2000,nov,9,nfi,44600000,Net farm income,"$1,000",AO
+1998,2001,feb,10,cr_all,196600000,"Cash receipts value, all commodities ","$1,000",AO
+1998,2001,feb,10,nci,55400000,Net cash income,"$1,000",AO
+1998,2001,feb,10,nfi,44600000,Net farm income,"$1,000",AO
+1998,2001,aug,11,cr_all,195800000,"Cash receipts value, all commodities ","$1,000",AO
+1998,2001,aug,11,nci,54800000,Net cash income,"$1,000",AO
+1998,2001,aug,11,nfi,42900000,Net farm income,"$1,000",AO
+1998,2001,nov,12,cr_all,195800000,"Cash receipts value, all commodities ","$1,000",AO
+1998,2001,nov,12,nci,54800000,Net cash income,"$1,000",AO
+1998,2001,nov,12,nfi,42900000,Net farm income,"$1,000",AO
+1998,2002,feb,13,cr_all,195800000,"Cash receipts value, all commodities ","$1,000",AO
+1998,2002,feb,13,nci,54800000,Net cash income,"$1,000",AO
+1998,2002,feb,13,nfi,42900000,Net farm income,"$1,000",AO
+1998,2002,aug,14,cr_all,195800000,"Cash receipts value, all commodities ","$1,000",AO
+1998,2002,aug,14,nci,54800000,Net cash income,"$1,000",AO
+1998,2002,aug,14,nfi,42900000,Net farm income,"$1,000",AO
+1998,2002,nov,15,cr_all,196000000,"Cash receipts value, all commodities ","$1,000",AO
+1998,2002,nov,15,nci,56800000,Net cash income,"$1,000",AO
+1998,2002,nov,15,nfi,45600000,Net farm income,"$1,000",AO
+1999,1999,feb,1,cr_all,198000000,"Cash receipts value, all commodities ","$1,000",AO
+1999,1999,feb,1,nci,55500000,Net cash income,"$1,000",AO
+1999,1999,feb,1,nfi,44600000,Net farm income,"$1,000",AO
+1999,1999,aug,2,cr_all,192500000,"Cash receipts value, all commodities ","$1,000",AO
+1999,1999,aug,2,nci,53300000,Net cash income,"$1,000",AO
+1999,1999,aug,2,nfi,43500000,Net farm income,"$1,000",AO
+1999,1999,nov,3,cr_all,191700000,"Cash receipts value, all commodities ","$1,000",AO
+1999,1999,nov,3,nci,57900000,Net cash income,"$1,000",AO
+1999,1999,nov,3,nfi,48000000,Net farm income,"$1,000",AO
+1999,2000,feb,4,cr_all,191900000,"Cash receipts value, all commodities ","$1,000",AO
+1999,2000,feb,4,nci,59100000,Net cash income,"$1,000",AO
+1999,2000,feb,4,nfi,48100000,Net farm income,"$1,000",AO
+1999,2000,aug,5,cr_all,188600000,"Cash receipts value, all commodities ","$1,000",AO
+1999,2000,aug,5,nci,54700000,Net cash income,"$1,000",AO
+1999,2000,aug,5,nfi,43500000,Net farm income,"$1,000",AO
+1999,2000,nov,6,cr_all,188600000,"Cash receipts value, all commodities ","$1,000",AO
+1999,2000,nov,6,nci,54600000,Net cash income,"$1,000",AO
+1999,2000,nov,6,nfi,43400000,Net farm income,"$1,000",AO
+1999,2001,feb,7,cr_all,188600000,"Cash receipts value, all commodities ","$1,000",AO
+1999,2001,feb,7,nci,54600000,Net cash income,"$1,000",AO
+1999,2001,feb,7,nfi,43400000,Net farm income,"$1,000",AO
+1999,2001,aug,8,cr_all,188100000,"Cash receipts value, all commodities ","$1,000",AO
+1999,2001,aug,8,nci,55700000,Net cash income,"$1,000",AO
+1999,2001,aug,8,nfi,44300000,Net farm income,"$1,000",AO
+1999,2001,nov,9,cr_all,188100000,"Cash receipts value, all commodities ","$1,000",AO
+1999,2001,nov,9,nci,55700000,Net cash income,"$1,000",AO
+1999,2001,nov,9,nfi,44300000,Net farm income,"$1,000",AO
+1999,2002,feb,10,cr_all,188100000,"Cash receipts value, all commodities ","$1,000",AO
+1999,2002,feb,10,nci,55700000,Net cash income,"$1,000",AO
+1999,2002,feb,10,nfi,44300000,Net farm income,"$1,000",AO
+1999,2002,aug,11,cr_all,188100000,"Cash receipts value, all commodities ","$1,000",AO
+1999,2002,aug,11,nci,55700000,Net cash income,"$1,000",AO
+1999,2002,aug,11,nfi,44300000,Net farm income,"$1,000",AO
+1999,2002,nov,12,cr_all,187500000,"Cash receipts value, all commodities ","$1,000",AO
+1999,2002,nov,12,nci,57100000,Net cash income,"$1,000",AO
+1999,2002,nov,12,nfi,46200000,Net farm income,"$1,000",AO
+1999,2003,feb,13,cr_all,187500000,"Cash receipts value, all commodities ","$1,000",WB
+1999,2003,feb,13,nci,57100000,Net cash income,"$1,000",WB
+1999,2003,feb,13,nfi,46200000,Net farm income,"$1,000",WB
+1999,2003,aug,14,cr_all,187600000,"Cash receipts value, all commodities ","$1,000",WB
+1999,2003,aug,14,nci,57500000,Net cash income,"$1,000",WB
+1999,2003,aug,14,nfi,46800000,Net farm income,"$1,000",WB
+1999,2003,nov,15,cr_all,187600000,"Cash receipts value, all commodities ","$1,000",WB
+1999,2003,nov,15,nci,57500000,Net cash income,"$1,000",WB
+1999,2003,nov,15,nfi,46800000,Net farm income,"$1,000",WB
+2000,2000,feb,1,cr_all,189900000,"Cash receipts value, all commodities ","$1,000",AO
+2000,2000,feb,1,nci,49700000,Net cash income,"$1,000",AO
+2000,2000,feb,1,nfi,40400000,Net farm income,"$1,000",AO
+2000,2000,aug,2,cr_all,194600000,"Cash receipts value, all commodities ","$1,000",AO
+2000,2000,aug,2,nci,56200000,Net cash income,"$1,000",AO
+2000,2000,aug,2,nfi,46100000,Net farm income,"$1,000",AO
+2000,2000,nov,3,cr_all,194500000,"Cash receipts value, all commodities ","$1,000",AO
+2000,2000,nov,3,nci,55400000,Net cash income,"$1,000",AO
+2000,2000,nov,3,nfi,45600000,Net farm income,"$1,000",AO
+2000,2001,feb,4,cr_all,196000000,"Cash receipts value, all commodities ","$1,000",AO
+2000,2001,feb,4,nci,56400000,Net cash income,"$1,000",AO
+2000,2001,feb,4,nfi,45400000,Net farm income,"$1,000",AO
+2000,2001,aug,5,cr_all,193600000,"Cash receipts value, all commodities ","$1,000",AO
+2000,2001,aug,5,nci,57500000,Net cash income,"$1,000",AO
+2000,2001,aug,5,nfi,46400000,Net farm income,"$1,000",AO
+2000,2001,nov,6,cr_all,193600000,"Cash receipts value, all commodities ","$1,000",AO
+2000,2001,nov,6,nci,57500000,Net cash income,"$1,000",AO
+2000,2001,nov,6,nfi,46400000,Net farm income,"$1,000",AO
+2000,2002,feb,7,cr_all,193600000,"Cash receipts value, all commodities ","$1,000",AO
+2000,2002,feb,7,nci,57500000,Net cash income,"$1,000",AO
+2000,2002,feb,7,nfi,46400000,Net farm income,"$1,000",AO
+2000,2002,aug,8,cr_all,193600000,"Cash receipts value, all commodities ","$1,000",AO
+2000,2002,aug,8,nci,57500000,Net cash income,"$1,000",AO
+2000,2002,aug,8,nfi,46400000,Net farm income,"$1,000",AO
+2000,2002,nov,9,cr_all,193700000,"Cash receipts value, all commodities ","$1,000",AO
+2000,2002,nov,9,nci,58400000,Net cash income,"$1,000",AO
+2000,2002,nov,9,nfi,48000000,Net farm income,"$1,000",AO
+2000,2003,feb,10,cr_all,193700000,"Cash receipts value, all commodities ","$1,000",WB
+2000,2003,feb,10,nci,58400000,Net cash income,"$1,000",WB
+2000,2003,feb,10,nfi,48000000,Net farm income,"$1,000",WB
+2000,2003,aug,11,cr_all,192000000,"Cash receipts value, all commodities ","$1,000",WB
+2000,2003,aug,11,nci,56500000,Net cash income,"$1,000",WB
+2000,2003,aug,11,nfi,47800000,Net farm income,"$1,000",WB
+2000,2003,nov,12,cr_all,192000000,"Cash receipts value, all commodities ","$1,000",WB
+2000,2003,nov,12,nci,56500000,Net cash income,"$1,000",WB
+2000,2003,nov,12,nfi,47800000,Net farm income,"$1,000",WB
+2000,2004,feb,13,cr_all,192000000,"Cash receipts value, all commodities ","$1,000",WB
+2000,2004,feb,13,nci,56500000,Net cash income,"$1,000",WB
+2000,2004,feb,13,nfi,47800000,Net farm income,"$1,000",WB
+2000,2004,aug,14,cr_all,192100000,"Cash receipts value, all commodities ","$1,000",WB
+2000,2004,aug,14,nci,,Net cash income,"$1,000",
+2000,2004,aug,14,nfi,47897000,Net farm income,"$1,000",WB
+2000,2004,nov,15,cr_all,192100000,"Cash receipts value, all commodities ","$1,000",WB
+2000,2004,nov,15,nci,56700000,Net cash income,"$1,000",WB
+2000,2004,nov,15,nfi,47900000,Net farm income,"$1,000",WB
+2001,2001,feb,1,cr_all,200000000,"Cash receipts value, all commodities ","$1,000",AO
+2001,2001,feb,1,nci,50700000,Net cash income,"$1,000",AO
+2001,2001,feb,1,nfi,41300000,Net farm income,"$1,000",AO
+2001,2001,aug,2,cr_all,204900000,"Cash receipts value, all commodities ","$1,000",AO
+2001,2001,aug,2,nci,61000000,Net cash income,"$1,000",AO
+2001,2001,aug,2,nfi,50400000,Net farm income,"$1,000",AO
+2001,2001,nov,3,cr_all,205500000,"Cash receipts value, all commodities ","$1,000",AO
+2001,2001,nov,3,nci,60800000,Net cash income,"$1,000",AO
+2001,2001,nov,3,nfi,49400000,Net farm income,"$1,000",AO
+2001,2002,feb,4,cr_all,201900000,"Cash receipts value, all commodities ","$1,000",AO
+2001,2002,feb,4,nci,59500000,Net cash income,"$1,000",AO
+2001,2002,feb,4,nfi,49300000,Net farm income,"$1,000",AO
+2001,2002,aug,5,cr_all,201700000,"Cash receipts value, all commodities ","$1,000",AO
+2001,2002,aug,5,nci,59000000,Net cash income,"$1,000",AO
+2001,2002,aug,5,nfi,47900000,Net farm income,"$1,000",AO
+2001,2002,nov,6,cr_all,202800000,"Cash receipts value, all commodities ","$1,000",AO
+2001,2002,nov,6,nci,59700000,Net cash income,"$1,000",AO
+2001,2002,nov,6,nfi,45700000,Net farm income,"$1,000",AO
+2001,2003,feb,7,cr_all,202800000,"Cash receipts value, all commodities ","$1,000",WB
+2001,2003,feb,7,nci,59700000,Net cash income,"$1,000",WB
+2001,2003,feb,7,nfi,45700000,Net farm income,"$1,000",WB
+2001,2003,aug,8,cr_all,199800000,"Cash receipts value, all commodities ","$1,000",WB
+2001,2003,aug,8,nci,59200000,Net cash income,"$1,000",WB
+2001,2003,aug,8,nfi,50600000,Net farm income,"$1,000",WB
+2001,2003,nov,9,cr_all,199800000,"Cash receipts value, all commodities ","$1,000",WB
+2001,2003,nov,9,nci,59200000,Net cash income,"$1,000",WB
+2001,2003,nov,9,nfi,50600000,Net farm income,"$1,000",WB
+2001,2004,feb,10,cr_all,199800000,"Cash receipts value, all commodities ","$1,000",WB
+2001,2004,feb,10,nci,59200000,Net cash income,"$1,000",WB
+2001,2004,feb,10,nfi,50600000,Net farm income,"$1,000",WB
+2001,2004,aug,11,cr_all,200100000,"Cash receipts value, all commodities ","$1,000",WB
+2001,2004,aug,11,nci,,Net cash income,"$1,000",
+2001,2004,aug,11,nfi,50617000,Net farm income,"$1,000",WB
+2001,2004,nov,12,cr_all,200100000,"Cash receipts value, all commodities ","$1,000",WB
+2001,2004,nov,12,nci,59500000,Net cash income,"$1,000",WB
+2001,2004,nov,12,nfi,50600000,Net farm income,"$1,000",WB
+2001,2005,feb,13,cr_all,200100000,"Cash receipts value, all commodities ","$1,000",WB
+2001,2005,feb,13,nci,59500000,Net cash income,"$1,000",WB
+2001,2005,feb,13,nfi,50600000,Net farm income,"$1,000",WB
+2001,2005,aug,14,cr_all,200058000,"Cash receipts value, all commodities ","$1,000",Internal
+2001,2005,aug,14,nci,60055000,Net cash income,"$1,000",Internal
+2001,2005,aug,14,nfi,51548000,Net farm income,"$1,000",Internal
+2001,2005,nov,15,cr_all,200058000,"Cash receipts value, all commodities ","$1,000",Internal
+2001,2005,nov,15,nci,60055000,Net cash income,"$1,000",Internal
+2001,2005,nov,15,nfi,51548000,Net farm income,"$1,000",Internal
+2002,2002,feb,1,cr_all,204300000,"Cash receipts value, all commodities ","$1,000",AO
+2002,2002,feb,1,nci,50900000,Net cash income,"$1,000",AO
+2002,2002,feb,1,nfi,40600000,Net farm income,"$1,000",AO
+2002,2002,aug,2,cr_all,194200000,"Cash receipts value, all commodities ","$1,000",AO
+2002,2002,aug,2,nci,51100000,Net cash income,"$1,000",AO
+2002,2002,aug,2,nfi,40500000,Net farm income,"$1,000",AO
+2002,2002,nov,3,cr_all,196500000,"Cash receipts value, all commodities ","$1,000",AO
+2002,2002,nov,3,nci,50800000,Net cash income,"$1,000",AO
+2002,2002,nov,3,nfi,36200000,Net farm income,"$1,000",AO
+2002,2003,feb,4,cr_all,193500000,"Cash receipts value, all commodities ","$1,000",WB
+2002,2003,feb,4,nci,46300000,Net cash income,"$1,000",WB
+2002,2003,feb,4,nfi,32400002,Net farm income,"$1,000",WB
+2002,2003,aug,5,cr_all,192900000,"Cash receipts value, all commodities ","$1,000",WB
+2002,2003,aug,5,nci,49100000,Net cash income,"$1,000",WB
+2002,2003,aug,5,nfi,35300000,Net farm income,"$1,000",WB
+2002,2003,nov,6,cr_all,192900000,"Cash receipts value, all commodities ","$1,000",WB
+2002,2003,nov,6,nci,49100000,Net cash income,"$1,000",WB
+2002,2003,nov,6,nfi,35300000,Net farm income,"$1,000",WB
+2002,2004,feb,7,cr_all,192900000,"Cash receipts value, all commodities ","$1,000",WB
+2002,2004,feb,7,nci,49100000,Net cash income,"$1,000",WB
+2002,2004,feb,7,nfi,35300000,Net farm income,"$1,000",WB
+2002,2004,aug,8,cr_all,195100000,"Cash receipts value, all commodities ","$1,000",WB
+2002,2004,aug,8,nci,50800000,Net cash income,"$1,000",WB
+2002,2004,aug,8,nfi,37300000,Net farm income,"$1,000",WB
+2002,2004,nov,9,cr_all,195100000,"Cash receipts value, all commodities ","$1,000",WB
+2002,2004,nov,9,nci,50700000,Net cash income,"$1,000",WB
+2002,2004,nov,9,nfi,37300000,Net farm income,"$1,000",WB
+2002,2005,feb,10,cr_all,195100000,"Cash receipts value, all commodities ","$1,000",WB
+2002,2005,feb,10,nci,50700000,Net cash income,"$1,000",WB
+2002,2005,feb,10,nfi,37300000,Net farm income,"$1,000",WB
+2002,2005,aug,11,cr_all,194984000,"Cash receipts value, all commodities ","$1,000",Internal
+2002,2005,aug,11,nci,49488000,Net cash income,"$1,000",Internal
+2002,2005,aug,11,nfi,36576000,Net farm income,"$1,000",Internal
+2002,2005,nov,12,cr_all,194984000,"Cash receipts value, all commodities ","$1,000",Internal
+2002,2005,nov,12,nci,49488000,Net cash income,"$1,000",Internal
+2002,2005,nov,12,nfi,36576000,Net farm income,"$1,000",Internal
+2002,2006,feb,13,cr_all,,"Cash receipts value, all commodities ","$1,000",
+2002,2006,feb,13,nci,,Net cash income,"$1,000",
+2002,2006,feb,13,nfi,,Net farm income,"$1,000",
+2002,2006,aug,14,cr_all,195001000,"Cash receipts value, all commodities ","$1,000",Internal
+2002,2006,aug,14,nci,50684000,Net cash income,"$1,000",Internal
+2002,2006,aug,14,nfi,40227000,Net farm income,"$1,000",Internal
+2002,2006,nov,15,cr_all,195001000,"Cash receipts value, all commodities ","$1,000",Internal
+2002,2006,nov,15,nci,50684000,Net cash income,"$1,000",Internal
+2002,2006,nov,15,nfi,40227000,Net farm income,"$1,000",Internal
+2003,2003,feb,1,cr_all,200500000,"Cash receipts value, all commodities ","$1,000",WB
+2003,2003,feb,1,nci,51300000,Net cash income,"$1,000",WB
+2003,2003,feb,1,nfi,44900000,Net farm income,"$1,000",WB
+2003,2003,aug,2,cr_all,205500000,"Cash receipts value, all commodities ","$1,000",WB
+2003,2003,aug,2,nci,60200000,Net cash income,"$1,000",WB
+2003,2003,aug,2,nfi,52600000,Net farm income,"$1,000",WB
+2003,2003,nov,3,cr_all,209900000,"Cash receipts value, all commodities ","$1,000",WB
+2003,2003,nov,3,nci,65100000,Net cash income,"$1,000",WB
+2003,2003,nov,3,nfi,55800000,Net farm income,"$1,000",WB
+2003,2004,feb,4,cr_all,212400000,"Cash receipts value, all commodities ","$1,000",WB
+2003,2004,feb,4,nci,63000000,Net cash income,"$1,000",WB
+2003,2004,feb,4,nfi,54900000,Net farm income,"$1,000",WB
+2003,2004,aug,5,cr_all,,"Cash receipts value, all commodities ","$1,000",
+2003,2004,aug,5,nci,62000000,Net cash income,"$1,000",Internal
+2003,2004,aug,5,nfi,59200000,Net farm income,"$1,000",Internal
+2003,2004,nov,6,cr_all,211600000,"Cash receipts value, all commodities ","$1,000",WB
+2003,2004,nov,6,nci,68600000,Net cash income,"$1,000",WB
+2003,2004,nov,6,nfi,59200000,Net farm income,"$1,000",WB
+2003,2005,feb,7,cr_all,211600000,"Cash receipts value, all commodities ","$1,000",WB
+2003,2005,feb,7,nci,68600000,Net cash income,"$1,000",WB
+2003,2005,feb,7,nfi,59200000,Net farm income,"$1,000",WB
+2003,2005,aug,8,cr_all,216592000,"Cash receipts value, all commodities ","$1,000",Internal
+2003,2005,aug,8,nci,71569000,Net cash income,"$1,000",Internal
+2003,2005,aug,8,nfi,59500000,Net farm income,"$1,000",Internal
+2003,2005,nov,9,cr_all,216592000,"Cash receipts value, all commodities ","$1,000",Internal
+2003,2005,nov,9,nci,71569000,Net cash income,"$1,000",Internal
+2003,2005,nov,9,nfi,59500000,Net farm income,"$1,000",Internal
+2003,2006,feb,10,cr_all,,"Cash receipts value, all commodities ","$1,000",
+2003,2006,feb,10,nci,,Net cash income,"$1,000",
+2003,2006,feb,10,nfi,,Net farm income,"$1,000",
+2003,2006,aug,11,cr_all,215503008,"Cash receipts value, all commodities ","$1,000",Internal
+2003,2006,aug,11,nci,69984000,Net cash income,"$1,000",Internal
+2003,2006,aug,11,nfi,60447000,Net farm income,"$1,000",Internal
+2003,2006,nov,12,cr_all,215503008,"Cash receipts value, all commodities ","$1,000",Internal
+2003,2006,nov,12,nci,69984000,Net cash income,"$1,000",Internal
+2003,2006,nov,12,nfi,60447000,Net farm income,"$1,000",Internal
+2003,2007,feb,13,cr_all,215500000,"Cash receipts value, all commodities ","$1,000",WB
+2003,2007,feb,13,nci,,Net cash income,"$1,000",
+2003,2007,feb,13,nfi,60400000,Net farm income,"$1,000",WB
+2003,2007,aug,14,cr_all,215568000,"Cash receipts value, all commodities ","$1,000",Internal
+2003,2007,aug,14,nci,70186000,Net cash income,"$1,000",Internal
+2003,2007,aug,14,nfi,59005000,Net farm income,"$1,000",Internal
+2003,2007,nov,15,cr_all,215568000,"Cash receipts value, all commodities ","$1,000",Internal
+2003,2007,nov,15,nci,70186000,Net cash income,"$1,000",Internal
+2003,2007,nov,15,nfi,59656000,Net farm income,"$1,000",Internal
+2004,2004,feb,1,cr_all,215000000,"Cash receipts value, all commodities ","$1,000",WB
+2004,2004,feb,1,nci,55900000,Net cash income,"$1,000",WB
+2004,2004,feb,1,nfi,47600000,Net farm income,"$1,000",WB
+2004,2004,aug,2,cr_all,,"Cash receipts value, all commodities ","$1,000",
+2004,2004,aug,2,nci,,Net cash income,"$1,000",
+2004,2004,aug,2,nfi,,Net farm income,"$1,000",
+2004,2004,nov,3,cr_all,233400000,"Cash receipts value, all commodities ","$1,000",WB
+2004,2004,nov,3,nci,77500000,Net cash income,"$1,000",WB
+2004,2004,nov,3,nfi,73700000,Net farm income,"$1,000",WB
+2004,2005,feb,4,cr_all,235400000,"Cash receipts value, all commodities ","$1,000",WB
+2004,2005,feb,4,nci,77800000,Net cash income,"$1,000",WB
+2004,2005,feb,4,nfi,73600000,Net farm income,"$1,000",WB
+2004,2005,aug,5,cr_all,241241000,"Cash receipts value, all commodities ","$1,000",Internal
+2004,2005,aug,5,nci,85547000,Net cash income,"$1,000",Internal
+2004,2005,aug,5,nfi,82540000,Net farm income,"$1,000",Internal
+2004,2005,nov,6,cr_all,241241000,"Cash receipts value, all commodities ","$1,000",Internal
+2004,2005,nov,6,nci,85547000,Net cash income,"$1,000",Internal
+2004,2005,nov,6,nfi,82540000,Net farm income,"$1,000",Internal
+2004,2006,feb,7,cr_all,241200000,"Cash receipts value, all commodities ","$1,000",WB
+2004,2006,feb,7,nci,85500000,Net cash income,"$1,000",WB
+2004,2006,feb,7,nfi,82500000,Net farm income,"$1,000",WB
+2004,2006,aug,8,cr_all,237878000,"Cash receipts value, all commodities ","$1,000",Internal
+2004,2006,aug,8,nci,81467000,Net cash income,"$1,000",Internal
+2004,2006,aug,8,nfi,85400000,Net farm income,"$1,000",Internal
+2004,2006,nov,9,cr_all,237878000,"Cash receipts value, all commodities ","$1,000",Internal
+2004,2006,nov,9,nci,81467000,Net cash income,"$1,000",Internal
+2004,2006,nov,9,nfi,85400000,Net farm income,"$1,000",Internal
+2004,2007,feb,10,cr_all,237900000,"Cash receipts value, all commodities ","$1,000",WB
+2004,2007,feb,10,nci,,Net cash income,"$1,000",
+2004,2007,feb,10,nfi,85400000,Net farm income,"$1,000",WB
+2004,2007,aug,11,cr_all,237350000,"Cash receipts value, all commodities ","$1,000",Internal
+2004,2007,aug,11,nci,82207000,Net cash income,"$1,000",Internal
+2004,2007,aug,11,nfi,85944000,Net farm income,"$1,000",Internal
+2004,2007,nov,12,cr_all,237350000,"Cash receipts value, all commodities ","$1,000",Internal
+2004,2007,nov,12,nci,82207000,Net cash income,"$1,000",Internal
+2004,2007,nov,12,nfi,85944000,Net farm income,"$1,000",Internal
+2004,2008,feb,13,cr_all,237300000,"Cash receipts value, all commodities ","$1,000",WB
+2004,2008,feb,13,nci,82200000,Net cash income,"$1,000",WB
+2004,2008,feb,13,nfi,85900000,Net farm income,"$1,000",WB
+2004,2008,aug,14,cr_all,237204000,"Cash receipts value, all commodities ","$1,000",Internal
+2004,2008,aug,14,nci,82257000,Net cash income,"$1,000",Internal
+2004,2008,aug,14,nfi,85801000,Net farm income,"$1,000",Internal
+2004,2008,nov,15,cr_all,237204000,"Cash receipts value, all commodities ","$1,000",Internal
+2004,2008,nov,15,nci,82257000,Net cash income,"$1,000",Internal
+2004,2008,nov,15,nfi,85801000,Net farm income,"$1,000",Internal
+2005,2005,feb,1,cr_all,222400000,"Cash receipts value, all commodities ","$1,000",WB
+2005,2005,feb,1,nci,78100000,Net cash income,"$1,000",WB
+2005,2005,feb,1,nfi,64400000,Net farm income,"$1,000",WB
+2005,2005,aug,2,cr_all,239616000,"Cash receipts value, all commodities ","$1,000",Internal
+2005,2005,aug,2,nci,85216000,Net cash income,"$1,000",Internal
+2005,2005,aug,2,nfi,71806000,Net farm income,"$1,000",Internal
+2005,2005,nov,3,cr_all,239646000,"Cash receipts value, all commodities ","$1,000",Internal
+2005,2005,nov,3,nci,83195000,Net cash income,"$1,000",Internal
+2005,2005,nov,3,nfi,71469000,Net farm income,"$1,000",Internal
+2005,2006,feb,4,cr_all,239000000,"Cash receipts value, all commodities ","$1,000",WB
+2005,2006,feb,4,nci,82800000,Net cash income,"$1,000",WB
+2005,2006,feb,4,nfi,72600000,Net farm income,"$1,000",WB
+2005,2006,aug,5,cr_all,238941000,"Cash receipts value, all commodities ","$1,000",Internal
+2005,2006,aug,5,nci,81236000,Net cash income,"$1,000",Internal
+2005,2006,aug,5,nfi,73834000,Net farm income,"$1,000",Internal
+2005,2006,nov,6,cr_all,238941000,"Cash receipts value, all commodities ","$1,000",Internal
+2005,2006,nov,6,nci,81236000,Net cash income,"$1,000",Internal
+2005,2006,nov,6,nfi,73834000,Net farm income,"$1,000",Internal
+2005,2007,feb,7,cr_all,238900000,"Cash receipts value, all commodities ","$1,000",WB
+2005,2007,feb,7,nci,,Net cash income,"$1,000",
+2005,2007,feb,7,nfi,73800000,Net farm income,"$1,000",WB
+2005,2007,aug,8,cr_all,240729000,"Cash receipts value, all commodities ","$1,000",Internal
+2005,2007,aug,8,nci,85797000,Net cash income,"$1,000",Internal
+2005,2007,aug,8,nfi,77128000,Net farm income,"$1,000",Internal
+2005,2007,nov,9,cr_all,240729000,"Cash receipts value, all commodities ","$1,000",Internal
+2005,2007,nov,9,nci,85797000,Net cash income,"$1,000",Internal
+2005,2007,nov,9,nfi,77128000,Net farm income,"$1,000",Internal
+2005,2008,feb,10,cr_all,240700000,"Cash receipts value, all commodities ","$1,000",WB
+2005,2008,feb,10,nci,85800000,Net cash income,"$1,000",WB
+2005,2008,feb,10,nfi,77100000,Net farm income,"$1,000",WB
+2005,2008,aug,11,cr_all,240891000,"Cash receipts value, all commodities ","$1,000",Internal
+2005,2008,aug,11,nci,86635000,Net cash income,"$1,000",Internal
+2005,2008,aug,11,nfi,79335000,Net farm income,"$1,000",Internal
+2005,2008,nov,12,cr_all,240891000,"Cash receipts value, all commodities ","$1,000",Internal
+2005,2008,nov,12,nci,86635000,Net cash income,"$1,000",Internal
+2005,2008,nov,12,nfi,79335000,Net farm income,"$1,000",Internal
+2005,2009,feb,13,cr_all,240891000,"Cash receipts value, all commodities ","$1,000",Internal
+2005,2009,feb,13,nci,86635000,Net cash income,"$1,000",Internal
+2005,2009,feb,13,nfi,79335000,Net farm income,"$1,000",Internal
+2005,2009,aug,14,cr_all,236972000,"Cash receipts value, all commodities ","$1,000",Internal
+2005,2009,aug,14,nci,84733000,Net cash income,"$1,000",Internal
+2005,2009,aug,14,nfi,74640000,Net farm income,"$1,000",Internal
+2005,2009,nov,15,cr_all,241019000,"Cash receipts value, all commodities ","$1,000",Internal
+2005,2009,nov,15,nci,86780000,Net cash income,"$1,000",Internal
+2005,2009,nov,15,nfi,78687000,Net farm income,"$1,000",Internal
+2006,2006,feb,1,cr_all,231700000,"Cash receipts value, all commodities ","$1,000",WB
+2006,2006,feb,1,nci,64800004,Net cash income,"$1,000",WB
+2006,2006,feb,1,nfi,56200000,Net farm income,"$1,000",WB
+2006,2006,aug,2,cr_all,235278000,"Cash receipts value, all commodities ","$1,000",Internal
+2006,2006,aug,2,nci,63157000,Net cash income,"$1,000",Internal
+2006,2006,aug,2,nfi,54405000,Net farm income,"$1,000",Internal
+2006,2006,nov,3,cr_all,241955000,"Cash receipts value, all commodities ","$1,000",Internal
+2006,2006,nov,3,nci,66583000,Net cash income,"$1,000",Internal
+2006,2006,nov,3,nfi,58930000,Net farm income,"$1,000",Internal
+2006,2007,feb,4,cr_all,242700000,"Cash receipts value, all commodities ","$1,000",WB
+2006,2007,feb,4,nci,66700000,Net cash income,"$1,000",Internal
+2006,2007,feb,4,nfi,60600000,Net farm income,"$1,000",WB
+2006,2007,aug,5,cr_all,239272000,"Cash receipts value, all commodities ","$1,000",Internal
+2006,2007,aug,5,nci,67871000,Net cash income,"$1,000",Internal
+2006,2007,aug,5,nfi,59005000,Net farm income,"$1,000",Internal
+2006,2007,nov,6,cr_all,239272000,"Cash receipts value, all commodities ","$1,000",Internal
+2006,2007,nov,6,nci,67871000,Net cash income,"$1,000",Internal
+2006,2007,nov,6,nfi,59005000,Net farm income,"$1,000",Internal
+2006,2008,feb,7,cr_all,239300000,"Cash receipts value, all commodities ","$1,000",WB
+2006,2008,feb,7,nci,67900000,Net cash income,"$1,000",WB
+2006,2008,feb,7,nfi,59000000,Net farm income,"$1,000",WB
+2006,2008,aug,8,cr_all,240828000,"Cash receipts value, all commodities ","$1,000",Internal
+2006,2008,aug,8,nci,68048000,Net cash income,"$1,000",Internal
+2006,2008,aug,8,nfi,58509000,Net farm income,"$1,000",Internal
+2006,2008,nov,9,cr_all,240828000,"Cash receipts value, all commodities ","$1,000",Internal
+2006,2008,nov,9,nci,68048000,Net cash income,"$1,000",Internal
+2006,2008,nov,9,nfi,58509000,Net farm income,"$1,000",Internal
+2006,2009,feb,10,cr_all,240828000,"Cash receipts value, all commodities ","$1,000",Internal
+2006,2009,feb,10,nci,68048000,Net cash income,"$1,000",Internal
+2006,2009,feb,10,nfi,58509000,Net farm income,"$1,000",Internal
+2006,2009,aug,11,cr_all,241165000,"Cash receipts value, all commodities ","$1,000",Internal
+2006,2009,aug,11,nci,69028000,Net cash income,"$1,000",Internal
+2006,2009,aug,11,nfi,58779000,Net farm income,"$1,000",Internal
+2006,2009,nov,12,cr_all,240910000,"Cash receipts value, all commodities ","$1,000",Internal
+2006,2009,nov,12,nci,68773000,Net cash income,"$1,000",Internal
+2006,2009,nov,12,nfi,58524000,Net farm income,"$1,000",Internal
+2006,2010,feb,13,cr_all,,"Cash receipts value, all commodities ","$1,000",
+2006,2010,feb,13,nci,,Net cash income,"$1,000",
+2006,2010,feb,13,nfi,,Net farm income,"$1,000",
+2006,2010,aug,14,cr_all,240624000,"Cash receipts value, all commodities ","$1,000",Internal
+2006,2010,aug,14,nci,68441000,Net cash income,"$1,000",Internal
+2006,2010,aug,14,nfi,57436000,Net farm income,"$1,000",Internal
+2006,2010,nov,15,cr_all,240624000,"Cash receipts value, all commodities ","$1,000",Internal
+2006,2010,nov,15,nci,68441000,Net cash income,"$1,000",Internal
+2006,2010,nov,15,nfi,57436000,Net farm income,"$1,000",Internal
+2007,2007,feb,1,cr_all,258700000,"Cash receipts value, all commodities ","$1,000",WB
+2007,2007,feb,1,nci,67200000,Net cash income,"$1,000",WB
+2007,2007,feb,1,nfi,66600000,Net farm income,"$1,000",WB
+2007,2007,aug,2,cr_all,276424000,"Cash receipts value, all commodities ","$1,000",Internal
+2007,2007,aug,2,nci,85889000,Net cash income,"$1,000",Internal
+2007,2007,aug,2,nfi,87097000,Net farm income,"$1,000",Internal
+2007,2007,nov,3,cr_all,282180000,"Cash receipts value, all commodities ","$1,000",Internal
+2007,2007,nov,3,nci,85665000,Net cash income,"$1,000",Internal
+2007,2007,nov,3,nfi,87534000,Net farm income,"$1,000",Internal
+2007,2008,feb,4,cr_all,285400000,"Cash receipts value, all commodities ","$1,000",WB
+2007,2008,feb,4,nci,87600000,Net cash income,"$1,000",WB
+2007,2008,feb,4,nfi,88700000,Net farm income,"$1,000",WB
+2007,2008,aug,5,cr_all,284844000,"Cash receipts value, all commodities ","$1,000",Internal
+2007,2008,aug,5,nci,87418000,Net cash income,"$1,000",Internal
+2007,2008,aug,5,nfi,86778000,Net farm income,"$1,000",Internal
+2007,2008,nov,6,cr_all,284844000,"Cash receipts value, all commodities ","$1,000",Internal
+2007,2008,nov,6,nci,87418000,Net cash income,"$1,000",Internal
+2007,2008,nov,6,nfi,86778000,Net farm income,"$1,000",Internal
+2007,2009,feb,7,cr_all,284844000,"Cash receipts value, all commodities ","$1,000",Internal
+2007,2009,feb,7,nci,87422000,Net cash income,"$1,000",Internal
+2007,2009,feb,7,nfi,86778000,Net farm income,"$1,000",Internal
+2007,2009,aug,8,cr_all,288711000,"Cash receipts value, all commodities ","$1,000",Internal
+2007,2009,aug,8,nci,78420000,Net cash income,"$1,000",Internal
+2007,2009,aug,8,nfi,71131000,Net farm income,"$1,000",Internal
+2007,2009,nov,9,cr_all,288488000,"Cash receipts value, all commodities ","$1,000",Internal
+2007,2009,nov,9,nci,78185000,Net cash income,"$1,000",Internal
+2007,2009,nov,9,nfi,70896000,Net farm income,"$1,000",Internal
+2007,2010,feb,10,cr_all,,"Cash receipts value, all commodities ","$1,000",
+2007,2010,feb,10,nci,,Net cash income,"$1,000",
+2007,2010,feb,10,nfi,,Net farm income,"$1,000",
+2007,2010,aug,11,cr_all,288546000,"Cash receipts value, all commodities ","$1,000",Internal
+2007,2010,aug,11,nci,77680000,Net cash income,"$1,000",Internal
+2007,2010,aug,11,nfi,70323000,Net farm income,"$1,000",Internal
+2007,2010,nov,12,cr_all,288546000,"Cash receipts value, all commodities ","$1,000",Internal
+2007,2010,nov,12,nci,77680000,Net cash income,"$1,000",Internal
+2007,2010,nov,12,nfi,70322976,Net farm income,"$1,000",Internal
+2007,2011,feb,13,cr_all,288545938,"Cash receipts value, all commodities ","$1,000",Internal
+2007,2011,feb,13,nci,77680000,Net cash income,"$1,000",Internal
+2007,2011,feb,13,nfi,70322976,Net farm income,"$1,000",Internal
+2007,2011,aug,14,cr_all,288545938,"Cash receipts value, all commodities ","$1,000",Internal
+2007,2011,aug,14,nci,77389000,Net cash income,"$1,000",Internal
+2007,2011,aug,14,nfi,70013000,Net farm income,"$1,000",Internal
+2007,2011,nov,15,cr_all,288545938,"Cash receipts value, all commodities ","$1,000",Internal
+2007,2011,nov,15,nci,77389000,Net cash income,"$1,000",Internal
+2007,2011,nov,15,nfi,70013000,Net farm income,"$1,000",Internal
+2008,2008,feb,1,cr_all,313200000,"Cash receipts value, all commodities ","$1,000",WB
+2008,2008,feb,1,nci,96600000,Net cash income,"$1,000",WB
+2008,2008,feb,1,nfi,92300000,Net farm income,"$1,000",WB
+2008,2008,aug,2,cr_all,335784000,"Cash receipts value, all commodities ","$1,000",Internal
+2008,2008,aug,2,nci,101296000,Net cash income,"$1,000",Internal
+2008,2008,aug,2,nfi,95698000,Net farm income,"$1,000",Internal
+2008,2008,nov,3,cr_all,323450000,"Cash receipts value, all commodities ","$1,000",Internal
+2008,2008,nov,3,nci,90750000,Net cash income,"$1,000",Internal
+2008,2008,nov,3,nfi,86872000,Net farm income,"$1,000",Internal
+2008,2009,feb,4,cr_all,324248000,"Cash receipts value, all commodities ","$1,000",Internal
+2008,2009,feb,4,nci,93420000,Net cash income,"$1,000",Internal
+2008,2009,feb,4,nfi,89320000,Net farm income,"$1,000",Internal
+2008,2009,aug,5,cr_all,324300000,"Cash receipts value, all commodities ","$1,000",Internal
+2008,2009,aug,5,nci,97736000,Net cash income,"$1,000",Internal
+2008,2009,aug,5,nfi,87187000,Net farm income,"$1,000",Internal
+2008,2009,nov,6,cr_all,324187000,"Cash receipts value, all commodities ","$1,000",Internal
+2008,2009,nov,6,nci,97495000,Net cash income,"$1,000",Internal
+2008,2009,nov,6,nfi,87074000,Net farm income,"$1,000",Internal
+2008,2010,feb,7,cr_all,324200000,"Cash receipts value, all commodities ","$1,000",Internal
+2008,2010,feb,7,nci,97497000,Net cash income,"$1,000",Internal
+2008,2010,feb,7,nfi,87100000,Net farm income,"$1,000",Internal
+2008,2010,aug,8,cr_all,318330000,"Cash receipts value, all commodities ","$1,000",Internal
+2008,2010,aug,8,nci,90407000,Net cash income,"$1,000",Internal
+2008,2010,aug,8,nfi,86598000,Net farm income,"$1,000",Internal
+2008,2010,nov,9,cr_all,318330000,"Cash receipts value, all commodities ","$1,000",Internal
+2008,2010,nov,9,nci,90407000,Net cash income,"$1,000",Internal
+2008,2010,nov,9,nfi,86597560,Net farm income,"$1,000",Internal
+2008,2011,feb,10,cr_all,318329988,"Cash receipts value, all commodities ","$1,000",Internal
+2008,2011,feb,10,nci,90407000,Net cash income,"$1,000",Internal
+2008,2011,feb,10,nfi,86597560,Net farm income,"$1,000",Internal
+2008,2011,aug,11,cr_all,316665147,"Cash receipts value, all commodities ","$1,000",Internal
+2008,2011,aug,11,nci,88619000,Net cash income,"$1,000",Internal
+2008,2011,aug,11,nfi,84708000,Net farm income,"$1,000",Internal
+2008,2011,nov,12,cr_all,316665147,"Cash receipts value, all commodities ","$1,000",Internal
+2008,2011,nov,12,nci,88619000,Net cash income,"$1,000",Internal
+2008,2011,nov,12,nfi,84708000,Net farm income,"$1,000",Internal
+2008,2012,feb,13,cr_all,316665000,"Cash receipts value, all commodities ","$1,000",Internal
+2008,2012,feb,13,nci,88619000,Net cash income,"$1,000",Internal
+2008,2012,feb,13,nfi,84708000,Net farm income,"$1,000",Internal
+2008,2012,aug,14,cr_all,316395209,"Cash receipts value, all commodities ","$1,000",Internal
+2008,2012,aug,14,nci,89003000,Net cash income,"$1,000",Internal
+2008,2012,aug,14,nfi,85093000,Net farm income,"$1,000",Internal
+2008,2012,nov,15,cr_all,316395209,"Cash receipts value, all commodities ","$1,000",Internal
+2008,2012,nov,15,nci,89003000,Net cash income,"$1,000",Internal
+2008,2012,nov,15,nfi,85093000,Net farm income,"$1,000",Internal
+2009,2009,feb,1,cr_all,294642000,"Cash receipts value, all commodities ","$1,000",Internal
+2009,2009,feb,1,nci,77279000,Net cash income,"$1,000",Internal
+2009,2009,feb,1,nfi,71219000,Net farm income,"$1,000",Internal
+2009,2009,aug,2,cr_all,283990000,"Cash receipts value, all commodities ","$1,000",Internal
+2009,2009,aug,2,nci,68307000,Net cash income,"$1,000",Internal
+2009,2009,aug,2,nfi,53980000,Net farm income,"$1,000",Internal
+2009,2009,nov,3,cr_all,282086000,"Cash receipts value, all commodities ","$1,000",Internal
+2009,2009,nov,3,nci,69815000,Net cash income,"$1,000",Internal
+2009,2009,nov,3,nfi,57036000,Net farm income,"$1,000",Internal
+2009,2010,feb,4,cr_all,285000000,"Cash receipts value, all commodities ","$1,000",Internal
+2009,2010,feb,4,nci,70817000,Net cash income,"$1,000",Internal
+2009,2010,feb,4,nfi,56402000,Net farm income,"$1,000",Internal
+2009,2010,aug,5,cr_all,283406000,"Cash receipts value, all commodities ","$1,000",Internal
+2009,2010,aug,5,nci,69128000,Net cash income,"$1,000",Internal
+2009,2010,aug,5,nfi,62187000,Net farm income,"$1,000",Internal
+2009,2010,nov,6,cr_all,283406000,"Cash receipts value, all commodities ","$1,000",Internal
+2009,2010,nov,6,nci,69128000,Net cash income,"$1,000",Internal
+2009,2010,nov,6,nfi,62187072,Net farm income,"$1,000",Internal
+2009,2011,feb,7,cr_all,283406173,"Cash receipts value, all commodities ","$1,000",Internal
+2009,2011,feb,7,nci,69128000,Net cash income,"$1,000",Internal
+2009,2011,feb,7,nfi,62187072,Net farm income,"$1,000",Internal
+2009,2011,aug,8,cr_all,288598193,"Cash receipts value, all commodities ","$1,000",Internal
+2009,2011,aug,8,nci,74352000,Net cash income,"$1,000",Internal
+2009,2011,aug,8,nfi,61643000,Net farm income,"$1,000",Internal
+2009,2011,nov,9,cr_all,288598193,"Cash receipts value, all commodities ","$1,000",Internal
+2009,2011,nov,9,nci,74352000,Net cash income,"$1,000",Internal
+2009,2011,nov,9,nfi,61643000,Net farm income,"$1,000",Internal
+2009,2012,feb,10,cr_all,288598000,"Cash receipts value, all commodities ","$1,000",Internal
+2009,2012,feb,10,nci,74352000,Net cash income,"$1,000",Internal
+2009,2012,feb,10,nfi,61643000,Net farm income,"$1,000",Internal
+2009,2012,aug,11,cr_all,289082160,"Cash receipts value, all commodities ","$1,000",Internal
+2009,2012,aug,11,nci,75603000,Net cash income,"$1,000",Internal
+2009,2012,aug,11,nfi,62986000,Net farm income,"$1,000",Internal
+2009,2012,nov,12,cr_all,289117268,"Cash receipts value, all commodities ","$1,000",Internal
+2009,2012,nov,12,nci,75638000,Net cash income,"$1,000",Internal
+2009,2012,nov,12,nfi,63021000,Net farm income,"$1,000",Internal
+2009,2013,feb,13,cr_all,289100000,"Cash receipts value, all commodities ","$1,000",WB
+2009,2013,feb,13,nci,75600000,Net cash income,"$1,000",WB
+2009,2013,feb,13,nfi,63000000,Net farm income,"$1,000",WB
+2009,2013,aug,14,cr_all,289100000,"Cash receipts value, all commodities ","$1,000",Internal
+2009,2013,aug,14,nci,73900000,Net cash income,"$1,000",Internal
+2009,2013,aug,14,nfi,60400000,Net farm income,"$1,000",Internal
+2009,2013,nov,15,cr_all,289117264,"Cash receipts value, all commodities ","$1,000",WB
+2009,2013,nov,15,nci,73874299,Net cash income,"$1,000",WB
+2009,2013,nov,15,nfi,60380863,Net farm income,"$1,000",WB
+2010,2010,feb,1,cr_all,290500000,"Cash receipts value, all commodities ","$1,000",Internal
+2010,2010,feb,1,nci,76300000,Net cash income,"$1,000",Internal
+2010,2010,feb,1,nfi,63000000,Net farm income,"$1,000",Internal
+2010,2010,aug,2,cr_all,301768000,"Cash receipts value, all commodities ","$1,000",Internal
+2010,2010,aug,2,nci,85256000,Net cash income,"$1,000",Internal
+2010,2010,aug,2,nfi,77092000,Net farm income,"$1,000",Internal
+2010,2010,nov,3,cr_all,312901274,"Cash receipts value, all commodities ","$1,000",Internal
+2010,2010,nov,3,nci,92500000,Net cash income,"$1,000",Internal
+2010,2010,nov,3,nfi,81565904,Net farm income,"$1,000",Internal
+2010,2011,feb,4,cr_all,312332905,"Cash receipts value, all commodities ","$1,000",Internal
+2010,2011,feb,4,nci,91343000,Net cash income,"$1,000",Internal
+2010,2011,feb,4,nfi,79002840,Net farm income,"$1,000",Internal
+2010,2011,aug,5,cr_all,314352697,"Cash receipts value, all commodities ","$1,000",Internal
+2010,2011,aug,5,nci,92301000,Net cash income,"$1,000",Internal
+2010,2011,aug,5,nfi,79063000,Net farm income,"$1,000",Internal
+2010,2011,nov,6,cr_all,314352697,"Cash receipts value, all commodities ","$1,000",Internal
+2010,2011,nov,6,nci,92301000,Net cash income,"$1,000",Internal
+2010,2011,nov,6,nfi,79063000,Net farm income,"$1,000",Internal
+2010,2012,feb,7,cr_all,314353000,"Cash receipts value, all commodities ","$1,000",Internal
+2010,2012,feb,7,nci,92301000,Net cash income,"$1,000",Internal
+2010,2012,feb,7,nfi,79063000,Net farm income,"$1,000",Internal
+2010,2012,aug,8,cr_all,321097693,"Cash receipts value, all commodities ","$1,000",Internal
+2010,2012,aug,8,nci,99390000,Net cash income,"$1,000",Internal
+2010,2012,aug,8,nfi,80353000,Net farm income,"$1,000",Internal
+2010,2012,nov,9,cr_all,321149221,"Cash receipts value, all commodities ","$1,000",Internal
+2010,2012,nov,9,nci,99442000,Net cash income,"$1,000",Internal
+2010,2012,nov,9,nfi,80404000,Net farm income,"$1,000",Internal
+2010,2013,feb,10,cr_all,321100000,"Cash receipts value, all commodities ","$1,000",WB
+2010,2013,feb,10,nci,99400000,Net cash income,"$1,000",WB
+2010,2013,feb,10,nfi,80400000,Net farm income,"$1,000",WB
+2010,2013,aug,11,cr_all,320900000,"Cash receipts value, all commodities ","$1,000",WB
+2010,2013,aug,11,nci,97716060,Net cash income,"$1,000",WB
+2010,2013,aug,11,nfi,78000000,Net farm income,"$1,000",Internal
+2010,2013,nov,12,cr_all,320987816,"Cash receipts value, all commodities ","$1,000",WB
+2010,2013,nov,12,nci,97716060,Net cash income,"$1,000",WB
+2010,2013,nov,12,nfi,78029252,Net farm income,"$1,000",WB
+2010,2014,feb,13,cr_all,320987816,"Cash receipts value, all commodities ","$1,000",Internal
+2010,2014,feb,13,nci,97716060,Net cash income,"$1,000",Internal
+2010,2014,feb,13,nfi,78029252,Net farm income,"$1,000",Internal
+2010,2014,aug,14,cr_all,320987808,"Cash receipts value, all commodities ","$1,000",CSV
+2010,2014,aug,14,nci,97716060,Net cash income,"$1,000",CSV
+2010,2014,aug,14,nfi,78029252,Net farm income,"$1,000",CSV
+2010,2014,nov,15,cr_all,322174464,"Cash receipts value, all commodities ","$1,000",CSV
+2010,2014,nov,15,nci,98901224,Net cash income,"$1,000",CSV
+2010,2014,nov,15,nfi,75226755,Net farm income,"$1,000",CSV
+2011,2011,feb,1,cr_all,340686476,"Cash receipts value, all commodities ","$1,000",Internal
+2011,2011,feb,1,nci,98643000,Net cash income,"$1,000",Internal
+2011,2011,feb,1,nfi,94658952,Net farm income,"$1,000",Internal
+2011,2011,aug,2,cr_all,370355510,"Cash receipts value, all commodities ","$1,000",Internal
+2011,2011,aug,2,nci,114789000,Net cash income,"$1,000",Internal
+2011,2011,aug,2,nfi,103584000,Net farm income,"$1,000",Internal
+2011,2011,nov,3,cr_all,365911567,"Cash receipts value, all commodities ","$1,000",Internal
+2011,2011,nov,3,nci,109816000,Net cash income,"$1,000",Internal
+2011,2011,nov,3,nfi,100856000,Net farm income,"$1,000",Internal
+2011,2012,feb,4,cr_all,362890000,"Cash receipts value, all commodities ","$1,000",Internal
+2011,2012,feb,4,nci,108718000,Net cash income,"$1,000",Internal
+2011,2012,feb,4,nfi,98088000,Net farm income,"$1,000",Internal
+2011,2012,aug,5,cr_all,374251708,"Cash receipts value, all commodities ","$1,000",Internal
+2011,2012,aug,5,nci,134698000,Net cash income,"$1,000",Internal
+2011,2012,aug,5,nfi,117908000,Net farm income,"$1,000",Internal
+2011,2012,nov,6,cr_all,374251708,"Cash receipts value, all commodities ","$1,000",Internal
+2011,2012,nov,6,nci,134698000,Net cash income,"$1,000",Internal
+2011,2012,nov,6,nfi,117908000,Net farm income,"$1,000",Internal
+2011,2013,feb,7,cr_all,374300000,"Cash receipts value, all commodities ","$1,000",WB
+2011,2013,feb,7,nci,134700000,Net cash income,"$1,000",WB
+2011,2013,feb,7,nfi,117900000,Net farm income,"$1,000",WB
+2011,2013,aug,8,cr_all,367900000,"Cash receipts value, all commodities ","$1,000",BB
+2011,2013,aug,8,nci,126763827,Net cash income,"$1,000",BB
+2011,2013,aug,8,nfi,118000000,Net farm income,"$1,000",Internal
+2011,2013,nov,9,cr_all,367939792,"Cash receipts value, all commodities ","$1,000",WB
+2011,2013,nov,9,nci,126763827,Net cash income,"$1,000",WB
+2011,2013,nov,9,nfi,117955787,Net farm income,"$1,000",WB
+2011,2014,feb,10,cr_all,367939792,"Cash receipts value, all commodities ","$1,000",Internal
+2011,2014,feb,10,nci,126763827,Net cash income,"$1,000",Internal
+2011,2014,feb,10,nfi,117955787,Net farm income,"$1,000",Internal
+2011,2014,aug,11,cr_all,367939776,"Cash receipts value, all commodities ","$1,000",CSV
+2011,2014,aug,11,nci,126763827,Net cash income,"$1,000",CSV
+2011,2014,aug,11,nfi,117955787,Net farm income,"$1,000",CSV
+2011,2014,nov,12,cr_all,368667936,"Cash receipts value, all commodities ","$1,000",CSV
+2011,2014,nov,12,nci,127498834,Net cash income,"$1,000",CSV
+2011,2014,nov,12,nfi,113764069,Net farm income,"$1,000",CSV
+2011,2015,feb,13,cr_all,368667936,"Cash receipts value, all commodities ","$1,000",CSV
+2011,2015,feb,13,nci,127498834,Net cash income,"$1,000",CSV
+2011,2015,feb,13,nfi,113764069,Net farm income,"$1,000",CSV
+2011,2015,aug,14,cr_all,363710368,"Cash receipts value, all commodities ","$1,000",CSV
+2011,2015,aug,14,nci,121296906,Net cash income,"$1,000",CSV
+2011,2015,aug,14,nfi,111858177,Net farm income,"$1,000",CSV
+2011,2015,nov,15,cr_all,365849632,"Cash receipts value, all commodities ","$1,000",CSV
+2011,2015,nov,15,nci,123436170,Net cash income,"$1,000",CSV
+2011,2015,nov,15,nfi,113912859,Net farm income,"$1,000",CSV
+2012,2012,feb,1,cr_all,364075000,"Cash receipts value, all commodities ","$1,000",Internal
+2012,2012,feb,1,nci,96254000,Net cash income,"$1,000",Internal
+2012,2012,feb,1,nfi,91749000,Net farm income,"$1,000",Internal
+2012,2012,aug,2,cr_all,387949594,"Cash receipts value, all commodities ","$1,000",Internal
+2012,2012,aug,2,nci,139328992,Net cash income,"$1,000",Internal
+2012,2012,aug,2,nfi,122232000,Net farm income,"$1,000",Internal
+2012,2012,nov,3,cr_all,385536535,"Cash receipts value, all commodities ","$1,000",Internal
+2012,2012,nov,3,nci,132785000,Net cash income,"$1,000",Internal
+2012,2012,nov,3,nfi,114001000,Net farm income,"$1,000",Internal
+2012,2013,feb,4,cr_all,391200000,"Cash receipts value, all commodities ","$1,000",WB
+2012,2013,feb,4,nci,135600000,Net cash income,"$1,000",WB
+2012,2013,feb,4,nfi,112800000,Net farm income,"$1,000",Internal
+2012,2013,aug,5,cr_all,395100000,"Cash receipts value, all commodities ","$1,000",BB
+2012,2013,aug,5,nci,134400000,Net cash income,"$1,000",Internal
+2012,2013,aug,5,nfi,113800000,Net farm income,"$1,000",Internal
+2012,2013,nov,6,cr_all,395068677,"Cash receipts value, all commodities ","$1,000",WB
+2012,2013,nov,6,nci,134355390,Net cash income,"$1,000",WB
+2012,2013,nov,6,nfi,113813381,Net farm income,"$1,000",WB
+2012,2014,feb,7,cr_all,395068677,"Cash receipts value, all commodities ","$1,000",Internal
+2012,2014,feb,7,nci,134355390,Net cash income,"$1,000",Internal
+2012,2014,feb,7,nfi,113813381,Net farm income,"$1,000",Internal
+2012,2014,aug,8,cr_all,395068672,"Cash receipts value, all commodities ","$1,000",CSV
+2012,2014,aug,8,nci,134355390,Net cash income,"$1,000",CSV
+2012,2014,aug,8,nfi,113813381,Net farm income,"$1,000",CSV
+2012,2014,nov,9,cr_all,404824000,"Cash receipts value, all commodities ","$1,000",CSV
+2012,2014,nov,9,nci,137137327,Net cash income,"$1,000",CSV
+2012,2014,nov,9,nfi,102548618,Net farm income,"$1,000",CSV
+2012,2015,feb,10,cr_all,404824000,"Cash receipts value, all commodities ","$1,000",CSV
+2012,2015,feb,10,nci,137137327,Net cash income,"$1,000",CSV
+2012,2015,feb,10,nfi,102548618,Net farm income,"$1,000",CSV
+2012,2015,aug,11,cr_all,399325472,"Cash receipts value, all commodities ","$1,000",CSV
+2012,2015,aug,11,nci,133147039,Net cash income,"$1,000",CSV
+2012,2015,aug,11,nfi,91429250,Net farm income,"$1,000",CSV
+2012,2015,nov,12,cr_all,401434656,"Cash receipts value, all commodities ","$1,000",CSV
+2012,2015,nov,12,nci,135255880,Net cash income,"$1,000",CSV
+2012,2015,nov,12,nfi,93605454,Net farm income,"$1,000",CSV
+2012,2016,may,13,cr_all,401437408,"Cash receipts value, all commodities ","$1,000",CSV
+2012,2016,may,13,nci,135258726,Net cash income,"$1,000",CSV
+2012,2016,may,13,nfi,96493566,Net farm income,"$1,000",CSV
+2012,2016,aug,14,cr_all,401436768,"Cash receipts value, all commodities ","$1,000",CSV
+2012,2016,aug,14,nci,135258062,Net cash income,"$1,000",CSV
+2012,2016,aug,14,nfi,96495376,Net farm income,"$1,000",CSV
+2012,2016,nov,15,cr_all,401433056,"Cash receipts value, all commodities ","$1,000",CSV
+2012,2016,nov,15,nci,135276964,Net cash income,"$1,000",CSV
+2012,2016,nov,15,nfi,96455951,Net farm income,"$1,000",CSV
+2013,2013,feb,1,cr_all,392900000,"Cash receipts value, all commodities ","$1,000",WB
+2013,2013,feb,1,nci,123500000,Net cash income,"$1,000",Internal
+2013,2013,feb,1,nfi,128200000,Net farm income,"$1,000",Internal
+2013,2013,aug,2,cr_all,391200000,"Cash receipts value, all commodities ","$1,000",BB
+2013,2013,aug,2,nci,120800000,Net cash income,"$1,000",Internal
+2013,2013,aug,2,nfi,120600000,Net farm income,"$1,000",Internal
+2013,2013,nov,3,cr_all,398704888,"Cash receipts value, all commodities ","$1,000",WB
+2013,2013,nov,3,nci,129724279,Net cash income,"$1,000",WB
+2013,2013,nov,3,nfi,131029931,Net farm income,"$1,000",WB
+2013,2014,feb,4,cr_all,398304207,"Cash receipts value, all commodities ","$1,000",Internal
+2013,2014,feb,4,nci,130108611,Net cash income,"$1,000",Internal
+2013,2014,feb,4,nfi,130496365,Net farm income,"$1,000",Internal
+2013,2014,aug,5,cr_all,397911008,"Cash receipts value, all commodities ","$1,000",CSV
+2013,2014,aug,5,nci,130790942,Net cash income,"$1,000",CSV
+2013,2014,aug,5,nfi,131337544,Net farm income,"$1,000",CSV
+2013,2014,nov,6,cr_all,401313888,"Cash receipts value, all commodities ","$1,000",CSV
+2013,2014,nov,6,nci,131126636,Net cash income,"$1,000",CSV
+2013,2014,nov,6,nfi,128988143,Net farm income,"$1,000",CSV
+2013,2015,feb,7,cr_all,401313888,"Cash receipts value, all commodities ","$1,000",CSV
+2013,2015,feb,7,nci,131126636,Net cash income,"$1,000",CSV
+2013,2015,feb,7,nfi,128988143,Net farm income,"$1,000",CSV
+2013,2015,aug,8,cr_all,403017792,"Cash receipts value, all commodities ","$1,000",CSV
+2013,2015,aug,8,nci,135203482,Net cash income,"$1,000",CSV
+2013,2015,aug,8,nfi,123749777,Net farm income,"$1,000",CSV
+2013,2015,nov,9,cr_all,403023936,"Cash receipts value, all commodities ","$1,000",CSV
+2013,2015,nov,9,nci,135060325,Net cash income,"$1,000",CSV
+2013,2015,nov,9,nfi,123289391,Net farm income,"$1,000",CSV
+2013,2016,may,10,cr_all,403034496,"Cash receipts value, all commodities ","$1,000",CSV
+2013,2016,may,10,nci,135066567,Net cash income,"$1,000",CSV
+2013,2016,may,10,nfi,123291480,Net farm income,"$1,000",CSV
+2013,2016,aug,11,cr_all,403565920,"Cash receipts value, all commodities ","$1,000",CSV
+2013,2016,aug,11,nci,135581328,Net cash income,"$1,000",CSV
+2013,2016,aug,11,nfi,123757687,Net farm income,"$1,000",CSV
+2013,2016,nov,12,cr_all,403552896,"Cash receipts value, all commodities ","$1,000",CSV
+2013,2016,nov,12,nci,135558298,Net cash income,"$1,000",CSV
+2013,2016,nov,12,nfi,123725700,Net farm income,"$1,000",CSV
+2013,2017,feb,13,cr_all,403552896,"Cash receipts value, all commodities ","$1,000",CSV
+2013,2017,feb,13,nci,135558298,Net cash income,"$1,000",CSV
+2013,2017,feb,13,nfi,123725700,Net farm income,"$1,000",CSV
+2013,2017,aug,14,cr_all,403552896,"Cash receipts value, all commodities ","$1,000",CSV
+2013,2017,aug,14,nci,135558434,Net cash income,"$1,000",CSV
+2013,2017,aug,14,nfi,123752836,Net farm income,"$1,000",CSV
+2013,2017,nov,15,cr_all,403552896,"Cash receipts value, all commodities ","$1,000",CSV
+2013,2017,nov,15,nci,135558434,Net cash income,"$1,000",CSV
+2013,2017,nov,15,nfi,123752836,Net farm income,"$1,000",CSV
+2014,2014,feb,1,cr_all,372809913,"Cash receipts value, all commodities ","$1,000",Internal
+2014,2014,feb,1,nci,101938473,Net cash income,"$1,000",Internal
+2014,2014,feb,1,nfi,95791942,Net farm income,"$1,000",Internal
+2014,2014,aug,2,cr_all,410514880,"Cash receipts value, all commodities ","$1,000",CSV
+2014,2014,aug,2,nci,123022581,Net cash income,"$1,000",CSV
+2014,2014,aug,2,nfi,113236650,Net farm income,"$1,000",CSV
+2014,2014,nov,3,cr_all,402152672,"Cash receipts value, all commodities ","$1,000",CSV
+2014,2014,nov,3,nci,108226732,Net cash income,"$1,000",CSV
+2014,2014,nov,3,nfi,97316336,Net farm income,"$1,000",CSV
+2014,2015,feb,4,cr_all,407392608,"Cash receipts value, all commodities ","$1,000",CSV
+2014,2015,feb,4,nci,115132910,Net cash income,"$1,000",CSV
+2014,2015,feb,4,nfi,107962372,Net farm income,"$1,000",CSV
+2014,2015,aug,5,cr_all,420145632,"Cash receipts value, all commodities ","$1,000",CSV
+2014,2015,aug,5,nci,126691596,Net cash income,"$1,000",CSV
+2014,2015,aug,5,nfi,91088961,Net farm income,"$1,000",CSV
+2014,2015,nov,6,cr_all,421940512,"Cash receipts value, all commodities ","$1,000",CSV
+2014,2015,nov,6,nci,128557322,Net cash income,"$1,000",CSV
+2014,2015,nov,6,nfi,90361197,Net farm income,"$1,000",CSV
+2014,2016,may,7,cr_all,421505056,"Cash receipts value, all commodities ","$1,000",CSV
+2014,2016,may,7,nci,128121861,Net cash income,"$1,000",CSV
+2014,2016,may,7,nfi,90535645,Net farm income,"$1,000",CSV
+2014,2016,aug,8,cr_all,424142272,"Cash receipts value, all commodities ","$1,000",CSV
+2014,2016,aug,8,nci,131544970,Net cash income,"$1,000",CSV
+2014,2016,aug,8,nfi,92648783,Net farm income,"$1,000",CSV
+2014,2016,nov,9,cr_all,424155424,"Cash receipts value, all commodities ","$1,000",CSV
+2014,2016,nov,9,nci,131495417,Net cash income,"$1,000",CSV
+2014,2016,nov,9,nfi,92593944,Net farm income,"$1,000",CSV
+2014,2017,feb,10,cr_all,424155424,"Cash receipts value, all commodities ","$1,000",CSV
+2014,2017,feb,10,nci,131495417,Net cash income,"$1,000",CSV
+2014,2017,feb,10,nfi,92593944,Net farm income,"$1,000",CSV
+2014,2017,aug,11,cr_all,424216928,"Cash receipts value, all commodities ","$1,000",CSV
+2014,2017,aug,11,nci,131554910,Net cash income,"$1,000",CSV
+2014,2017,aug,11,nfi,92430936,Net farm income,"$1,000",CSV
+2014,2017,nov,12,cr_all,424216000,"Cash receipts value, all commodities ","$1,000",CSV
+2014,2017,nov,12,nci,131553993,Net cash income,"$1,000",CSV
+2014,2017,nov,12,nfi,92429956,Net farm income,"$1,000",CSV
+2014,2018,feb,13,cr_all,424216000,"Cash receipts value, all commodities ","$1,000",CSV
+2014,2018,feb,13,nci,131553993,Net cash income,"$1,000",CSV
+2014,2018,feb,13,nfi,92429956,Net farm income,"$1,000",CSV
+2014,2018,aug,14,cr_all,424216000,"Cash receipts value, all commodities ","$1,000",CSV
+2014,2018,aug,14,nci,131553993,Net cash income,"$1,000",CSV
+2014,2018,aug,14,nfi,92429956,Net farm income,"$1,000",CSV
+2014,2018,nov,15,cr_all,424216000,"Cash receipts value, all commodities ","$1,000",CSV
+2014,2018,nov,15,nci,131553993,Net cash income,"$1,000",CSV
+2014,2018,nov,15,nfi,92429956,Net farm income,"$1,000",CSV
+2015,2015,feb,1,cr_all,381628864,"Cash receipts value, all commodities ","$1,000",CSV
+2015,2015,feb,1,nci,89355497,Net cash income,"$1,000",CSV
+2015,2015,feb,1,nfi,73580173,Net farm income,"$1,000",CSV
+2015,2015,aug,2,cr_all,387841568,"Cash receipts value, all commodities ","$1,000",CSV
+2015,2015,aug,2,nci,100283275,Net cash income,"$1,000",CSV
+2015,2015,aug,2,nfi,58329355,Net farm income,"$1,000",CSV
+2015,2015,nov,3,cr_all,378259200,"Cash receipts value, all commodities ","$1,000",CSV
+2015,2015,nov,3,nci,93003084,Net cash income,"$1,000",CSV
+2015,2015,nov,3,nfi,55866564,Net farm income,"$1,000",CSV
+2015,2016,may,4,cr_all,377018016,"Cash receipts value, all commodities ","$1,000",CSV
+2015,2016,may,4,nci,93159878,Net cash income,"$1,000",CSV
+2015,2016,may,4,nfi,56434979,Net farm income,"$1,000",CSV
+2015,2016,aug,5,cr_all,379168928,"Cash receipts value, all commodities ","$1,000",CSV
+2015,2016,aug,5,nci,108469184,Net cash income,"$1,000",CSV
+2015,2016,aug,5,nfi,80741315,Net farm income,"$1,000",CSV
+2015,2016,nov,6,cr_all,376250400,"Cash receipts value, all commodities ","$1,000",CSV
+2015,2016,nov,6,nci,105510061,Net cash income,"$1,000",CSV
+2015,2016,nov,6,nfi,80878549,Net farm income,"$1,000",CSV
+2015,2017,feb,7,cr_all,375419776,"Cash receipts value, all commodities ","$1,000",CSV
+2015,2017,feb,7,nci,104658778,Net cash income,"$1,000",CSV
+2015,2017,feb,7,nfi,80875497,Net farm income,"$1,000",CSV
+2015,2017,aug,8,cr_all,376949312,"Cash receipts value, all commodities ","$1,000",CSV
+2015,2017,aug,8,nci,106207066,Net cash income,"$1,000",CSV
+2015,2017,aug,8,nfi,81372956,Net farm income,"$1,000",CSV
+2015,2017,nov,9,cr_all,376939936,"Cash receipts value, all commodities ","$1,000",CSV
+2015,2017,nov,9,nci,106197675,Net cash income,"$1,000",CSV
+2015,2017,nov,9,nfi,81364081,Net farm income,"$1,000",CSV
+2015,2018,feb,10,cr_all,377000256,"Cash receipts value, all commodities ","$1,000",CSV
+2015,2018,feb,10,nci,106258010,Net cash income,"$1,000",CSV
+2015,2018,feb,10,nfi,81434747,Net farm income,"$1,000",CSV
+2015,2018,aug,11,cr_all,377072448,"Cash receipts value, all commodities ","$1,000",CSV
+2015,2018,aug,11,nci,106330011,Net cash income,"$1,000",CSV
+2015,2018,aug,11,nfi,81485627,Net farm income,"$1,000",CSV
+2015,2018,nov,12,cr_all,377072448,"Cash receipts value, all commodities ","$1,000",CSV
+2015,2018,nov,12,nci,106326166,Net cash income,"$1,000",CSV
+2015,2018,nov,12,nfi,81053320,Net farm income,"$1,000",CSV
+2015,2019,mar,13,cr_all,377088896,"Cash receipts value, all commodities ","$1,000",CSV
+2015,2019,mar,13,nci,106342597,Net cash income,"$1,000",CSV
+2015,2019,mar,13,nfi,81061342,Net farm income,"$1,000",CSV
+2015,2019,aug,14,cr_all,377431264,"Cash receipts value, all commodities ","$1,000",CSV
+2015,2019,aug,14,nci,106781918,Net cash income,"$1,000",CSV
+2015,2019,aug,14,nfi,81449313,Net farm income,"$1,000",CSV
+2015,2019,nov,15,cr_all,377431136,"Cash receipts value, all commodities ","$1,000",CSV
+2015,2019,nov,15,nci,106782758,Net cash income,"$1,000",CSV
+2015,2019,nov,15,nfi,81556697,Net farm income,"$1,000",CSV
+2016,2016,may,1,cr_all,367460704,"Cash receipts value, all commodities ","$1,000",CSV
+2016,2016,may,1,nci,90854725,Net cash income,"$1,000",CSV
+2016,2016,may,1,nfi,54762673,Net farm income,"$1,000",CSV
+2016,2016,aug,2,cr_all,353423616,"Cash receipts value, all commodities ","$1,000",CSV
+2016,2016,aug,2,nci,94065168,Net cash income,"$1,000",CSV
+2016,2016,aug,2,nfi,71477069,Net farm income,"$1,000",CSV
+2016,2016,nov,3,cr_all,352871136,"Cash receipts value, all commodities ","$1,000",CSV
+2016,2016,nov,3,nci,90089523,Net cash income,"$1,000",CSV
+2016,2016,nov,3,nfi,66934420,Net farm income,"$1,000",CSV
+2016,2017,feb,4,cr_all,355857856,"Cash receipts value, all commodities ","$1,000",CSV
+2016,2017,feb,4,nci,91904926,Net cash income,"$1,000",CSV
+2016,2017,feb,4,nfi,68288551,Net farm income,"$1,000",CSV
+2016,2017,aug,5,cr_all,352437408,"Cash receipts value, all commodities ","$1,000",CSV
+2016,2017,aug,5,nci,89172490,Net cash income,"$1,000",CSV
+2016,2017,aug,5,nfi,61513298,Net farm income,"$1,000",CSV
+2016,2017,nov,6,cr_all,356534368,"Cash receipts value, all commodities ","$1,000",CSV
+2016,2017,nov,6,nci,93261268,Net cash income,"$1,000",CSV
+2016,2017,nov,6,nfi,61525439,Net farm income,"$1,000",CSV
+2016,2018,feb,7,cr_all,357405216,"Cash receipts value, all commodities ","$1,000",CSV
+2016,2018,feb,7,nci,94132122,Net cash income,"$1,000",CSV
+2016,2018,feb,7,nfi,61643513,Net farm income,"$1,000",CSV
+2016,2018,aug,8,cr_all,357855264,"Cash receipts value, all commodities ","$1,000",CSV
+2016,2018,aug,8,nci,94937713,Net cash income,"$1,000",CSV
+2016,2018,aug,8,nfi,61623482,Net farm income,"$1,000",CSV
+2016,2018,nov,9,cr_all,357855040,"Cash receipts value, all commodities ","$1,000",CSV
+2016,2018,nov,9,nci,94936747,Net cash income,"$1,000",CSV
+2016,2018,nov,9,nfi,61542248,Net farm income,"$1,000",CSV
+2016,2019,mar,10,cr_all,357831456,"Cash receipts value, all commodities ","$1,000",CSV
+2016,2019,mar,10,nci,94913182,Net cash income,"$1,000",CSV
+2016,2019,mar,10,nfi,61481181,Net farm income,"$1,000",CSV
+2016,2019,aug,11,cr_all,358482016,"Cash receipts value, all commodities ","$1,000",CSV
+2016,2019,aug,11,nci,95567232,Net cash income,"$1,000",CSV
+2016,2019,aug,11,nfi,62033329,Net farm income,"$1,000",CSV
+2016,2019,nov,12,cr_all,358481888,"Cash receipts value, all commodities ","$1,000",CSV
+2016,2019,nov,12,nci,95568923,Net cash income,"$1,000",CSV
+2016,2019,nov,12,nfi,62238791,Net farm income,"$1,000",CSV
+2016,2020,feb,13,cr_all,358481888,"Cash receipts value, all commodities ","$1,000",CSV
+2016,2020,feb,13,nci,95569141,Net cash income,"$1,000",CSV
+2016,2020,feb,13,nfi,62263032,Net farm income,"$1,000",CSV
+2016,2020,sep,14,cr_all,358481888,"Cash receipts value, all commodities ","$1,000",CSV
+2016,2020,sep,14,nci,95569613,Net cash income,"$1,000",CSV
+2016,2020,sep,14,nfi,62316114,Net farm income,"$1,000",CSV
+2016,2020,dec,15,cr_all,358481920,"Cash receipts value, all commodities ","$1,000",CSV
+2016,2020,dec,15,nci,95569630,Net cash income,"$1,000",CSV
+2016,2020,dec,15,nfi,62314520,Net farm income,"$1,000",CSV
+2017,2017,feb,1,cr_all,354906720,"Cash receipts value, all commodities ","$1,000",CSV
+2017,2017,feb,1,nci,93527578,Net cash income,"$1,000",CSV
+2017,2017,feb,1,nfi,62346175,Net farm income,"$1,000",CSV
+2017,2017,aug,2,cr_all,366551168,"Cash receipts value, all commodities ","$1,000",CSV
+2017,2017,aug,2,nci,100365971,Net cash income,"$1,000",CSV
+2017,2017,aug,2,nfi,63403236,Net farm income,"$1,000",CSV
+2017,2017,nov,3,cr_all,365132992,"Cash receipts value, all commodities ","$1,000",CSV
+2017,2017,nov,3,nci,96925811,Net cash income,"$1,000",CSV
+2017,2017,nov,3,nfi,63176548,Net farm income,"$1,000",CSV
+2017,2018,feb,4,cr_all,365094624,"Cash receipts value, all commodities ","$1,000",CSV
+2017,2018,feb,4,nci,96905693,Net cash income,"$1,000",CSV
+2017,2018,feb,4,nfi,63763302,Net farm income,"$1,000",CSV
+2017,2018,aug,5,cr_all,374341088,"Cash receipts value, all commodities ","$1,000",CSV
+2017,2018,aug,5,nci,103956470,Net cash income,"$1,000",CSV
+2017,2018,aug,5,nfi,75477001,Net farm income,"$1,000",CSV
+2017,2018,nov,6,cr_all,372301952,"Cash receipts value, all commodities ","$1,000",CSV
+2017,2018,nov,6,nci,101910462,Net cash income,"$1,000",CSV
+2017,2018,nov,6,nfi,75381252,Net farm income,"$1,000",CSV
+2017,2019,mar,7,cr_all,371431232,"Cash receipts value, all commodities ","$1,000",CSV
+2017,2019,mar,7,nci,101039710,Net cash income,"$1,000",CSV
+2017,2019,mar,7,nfi,75174534,Net farm income,"$1,000",CSV
+2017,2019,aug,8,cr_all,370423360,"Cash receipts value, all commodities ","$1,000",CSV
+2017,2019,aug,8,nci,102517993,Net cash income,"$1,000",CSV
+2017,2019,aug,8,nfi,77683422,Net farm income,"$1,000",CSV
+2017,2019,nov,9,cr_all,370427392,"Cash receipts value, all commodities ","$1,000",CSV
+2017,2019,nov,9,nci,101272956,Net cash income,"$1,000",CSV
+2017,2019,nov,9,nfi,75060012,Net farm income,"$1,000",CSV
+2017,2020,feb,10,cr_all,370427392,"Cash receipts value, all commodities ","$1,000",CSV
+2017,2020,feb,10,nci,101272955,Net cash income,"$1,000",CSV
+2017,2020,feb,10,nfi,75059885,Net farm income,"$1,000",CSV
+2017,2020,sep,11,cr_all,370427296,"Cash receipts value, all commodities ","$1,000",CSV
+2017,2020,sep,11,nci,101273414,Net cash income,"$1,000",CSV
+2017,2020,sep,11,nfi,75112985,Net farm income,"$1,000",CSV
+2017,2020,dec,12,cr_all,370427296,"Cash receipts value, all commodities ","$1,000",CSV
+2017,2020,dec,12,nci,101273423,Net cash income,"$1,000",CSV
+2017,2020,dec,12,nfi,75114063,Net farm income,"$1,000",CSV
+2017,2021,feb,13,cr_all,370427296,"Cash receipts value, all commodities ","$1,000",CSV
+2017,2021,feb,13,nci,101273424,Net cash income,"$1,000",CSV
+2017,2021,feb,13,nfi,75114179,Net farm income,"$1,000",CSV
+2017,2021,sep,14,cr_all,370427296,"Cash receipts value, all commodities ","$1,000",CSV
+2017,2021,sep,14,nci,101273429,Net cash income,"$1,000",CSV
+2017,2021,sep,14,nfi,75114678,Net farm income,"$1,000",CSV
+2017,2021,dec,15,cr_all,370427296,"Cash receipts value, all commodities ","$1,000",CSV
+2017,2021,dec,15,nci,101273429,Net cash income,"$1,000",CSV
+2017,2021,dec,15,nfi,75114678,Net farm income,"$1,000",CSV
+2018,2018,feb,1,cr_all,363125632,"Cash receipts value, all commodities ","$1,000",CSV
+2018,2018,feb,1,nci,91930943,Net cash income,"$1,000",CSV
+2018,2018,feb,1,nfi,59500544,Net farm income,"$1,000",CSV
+2018,2018,aug,2,cr_all,374003776,"Cash receipts value, all commodities ","$1,000",CSV
+2018,2018,aug,2,nci,91518719,Net cash income,"$1,000",CSV
+2018,2018,aug,2,nfi,65659965,Net farm income,"$1,000",CSV
+2018,2018,nov,3,cr_all,374851392,"Cash receipts value, all commodities ","$1,000",CSV
+2018,2018,nov,3,nci,93374125,Net cash income,"$1,000",CSV
+2018,2018,nov,3,nfi,66294863,Net farm income,"$1,000",CSV
+2018,2019,mar,4,cr_all,372899808,"Cash receipts value, all commodities ","$1,000",CSV
+2018,2019,mar,4,nci,91354447,Net cash income,"$1,000",CSV
+2018,2019,mar,4,nfi,63131783,Net farm income,"$1,000",CSV
+2018,2019,aug,5,cr_all,373498848,"Cash receipts value, all commodities ","$1,000",CSV
+2018,2019,aug,5,nci,104991853,Net cash income,"$1,000",CSV
+2018,2019,aug,5,nfi,84011628,Net farm income,"$1,000",CSV
+2018,2019,nov,6,cr_all,372016352,"Cash receipts value, all commodities ","$1,000",CSV
+2018,2019,nov,6,nci,103500669,Net cash income,"$1,000",CSV
+2018,2019,nov,6,nfi,83995681,Net farm income,"$1,000",CSV
+2018,2020,feb,7,cr_all,372741088,"Cash receipts value, all commodities ","$1,000",CSV
+2018,2020,feb,7,nci,104225375,Net cash income,"$1,000",CSV
+2018,2020,feb,7,nfi,83776593,Net farm income,"$1,000",CSV
+2018,2020,sep,8,cr_all,371424896,"Cash receipts value, all commodities ","$1,000",CSV
+2018,2020,sep,8,nci,102824784,Net cash income,"$1,000",CSV
+2018,2020,sep,8,nfi,81308773,Net farm income,"$1,000",CSV
+2018,2020,dec,9,cr_all,371426368,"Cash receipts value, all commodities ","$1,000",CSV
+2018,2020,dec,9,nci,102822854,Net cash income,"$1,000",CSV
+2018,2020,dec,9,nfi,81307400,Net farm income,"$1,000",CSV
+2018,2021,feb,10,cr_all,371424704,"Cash receipts value, all commodities ","$1,000",CSV
+2018,2021,feb,10,nci,102821181,Net cash income,"$1,000",CSV
+2018,2021,feb,10,nfi,81306765,Net farm income,"$1,000",CSV
+2018,2021,sep,11,cr_all,371182112,"Cash receipts value, all commodities ","$1,000",CSV
+2018,2021,sep,11,nci,102578589,Net cash income,"$1,000",CSV
+2018,2021,sep,11,nfi,81064798,Net farm income,"$1,000",CSV
+2018,2021,dec,12,cr_all,371182112,"Cash receipts value, all commodities ","$1,000",CSV
+2018,2021,dec,12,nci,102578468,Net cash income,"$1,000",CSV
+2018,2021,dec,12,nfi,81051159,Net farm income,"$1,000",CSV
+2018,2022,feb,13,cr_all,371182097,"Cash receipts value, all commodities ","$1,000",CSV
+2018,2022,feb,13,nci,102578487,Net cash income,"$1,000",CSV
+2018,2022,feb,13,nfi,81053291,Net farm income,"$1,000",CSV
+2018,2022,sep,14,cr_all,371182097,"Cash receipts value, all commodities ","$1,000",CSV
+2018,2022,sep,14,nci,102582197,Net cash income,"$1,000",CSV
+2018,2022,sep,14,nfi,81052851,Net farm income,"$1,000",CSV
+2018,2022,dec,15,cr_all,371182097,"Cash receipts value, all commodities ","$1,000",CSV
+2018,2022,dec,15,nci,102581947,Net cash income,"$1,000",CSV
+2018,2022,dec,15,nfi,81024535,Net farm income,"$1,000",CSV
+2019,2019,mar,1,cr_all,381521152,"Cash receipts value, all commodities ","$1,000",CSV
+2019,2019,mar,1,nci,95657274,Net cash income,"$1,000",CSV
+2019,2019,mar,1,nfi,69433204,Net farm income,"$1,000",CSV
+2019,2019,aug,2,cr_all,371087552,"Cash receipts value, all commodities ","$1,000",CSV
+2019,2019,aug,2,nci,112604275,Net cash income,"$1,000",CSV
+2019,2019,aug,2,nfi,88020745,Net farm income,"$1,000",CSV
+2019,2019,nov,3,cr_all,374188768,"Cash receipts value, all commodities ","$1,000",CSV
+2019,2019,nov,3,nci,118979804,Net cash income,"$1,000",CSV
+2019,2019,nov,3,nfi,92539805,Net farm income,"$1,000",CSV
+2019,2020,feb,4,cr_all,374301856,"Cash receipts value, all commodities ","$1,000",CSV
+2019,2020,feb,4,nci,120442458,Net cash income,"$1,000",CSV
+2019,2020,feb,4,nfi,93557757,Net farm income,"$1,000",CSV
+2019,2020,sep,5,cr_all,370636416,"Cash receipts value, all commodities ","$1,000",CSV
+2019,2020,sep,5,nci,110316920,Net cash income,"$1,000",CSV
+2019,2020,sep,5,nfi,83720875,Net farm income,"$1,000",CSV
+2019,2020,dec,6,cr_all,369723104,"Cash receipts value, all commodities ","$1,000",CSV
+2019,2020,dec,6,nci,109382934,Net cash income,"$1,000",CSV
+2019,2020,dec,6,nfi,83600147,Net farm income,"$1,000",CSV
+2019,2021,feb,7,cr_all,369321152,"Cash receipts value, all commodities ","$1,000",CSV
+2019,2021,feb,7,nci,108980986,Net cash income,"$1,000",CSV
+2019,2021,feb,7,nfi,83127953,Net farm income,"$1,000",CSV
+2019,2021,sep,8,cr_all,367079648,"Cash receipts value, all commodities ","$1,000",CSV
+2019,2021,sep,8,nci,106893518,Net cash income,"$1,000",CSV
+2019,2021,sep,8,nfi,79052280,Net farm income,"$1,000",CSV
+2019,2021,dec,9,cr_all,367043072,"Cash receipts value, all commodities ","$1,000",CSV
+2019,2021,dec,9,nci,106857632,Net cash income,"$1,000",CSV
+2019,2021,dec,9,nfi,79098352,Net farm income,"$1,000",CSV
+2019,2022,feb,10,cr_all,367043076,"Cash receipts value, all commodities ","$1,000",CSV
+2019,2022,feb,10,nci,106857621,Net cash income,"$1,000",CSV
+2019,2022,feb,10,nfi,78957670,Net farm income,"$1,000",CSV
+2019,2022,sep,11,cr_all,367271607,"Cash receipts value, all commodities ","$1,000",CSV
+2019,2022,sep,11,nci,107108628,Net cash income,"$1,000",CSV
+2019,2022,sep,11,nfi,79209423,Net farm income,"$1,000",CSV
+2019,2022,dec,12,cr_all,367275546,"Cash receipts value, all commodities ","$1,000",CSV
+2019,2022,dec,12,nci,107112268,Net cash income,"$1,000",CSV
+2019,2022,dec,12,nfi,79175272,Net farm income,"$1,000",CSV
+2019,2023,feb,13,cr_all,367275546,"Cash receipts value, all commodities ","$1,000",CSV
+2019,2023,feb,13,nci,107112253,Net cash income,"$1,000",CSV
+2019,2023,feb,13,nfi,79173513,Net farm income,"$1,000",CSV
+2019,2023,aug,14,cr_all,367275320,"Cash receipts value, all commodities ","$1,000",CSV
+2019,2023,aug,14,nci,107112026,Net cash income,"$1,000",CSV
+2019,2023,aug,14,nfi,79174305,Net farm income,"$1,000",CSV
+2019,2023,nov,15,cr_all,367275320,"Cash receipts value, all commodities ","$1,000",CSV
+2019,2023,nov,15,nci,107118120,Net cash income,"$1,000",CSV
+2019,2023,nov,15,nfi,79864248,Net farm income,"$1,000",CSV
+2020,2020,feb,1,cr_all,384429280,"Cash receipts value, all commodities ","$1,000",CSV
+2020,2020,feb,1,nci,109585442,Net cash income,"$1,000",CSV
+2020,2020,feb,1,nfi,96665699,Net farm income,"$1,000",CSV
+2020,2020,sep,2,cr_all,358300096,"Cash receipts value, all commodities ","$1,000",CSV
+2020,2020,sep,2,nci,115226726,Net cash income,"$1,000",CSV
+2020,2020,sep,2,nfi,102694051,Net farm income,"$1,000",CSV
+2020,2020,dec,3,cr_all,366506240,"Cash receipts value, all commodities ","$1,000",CSV
+2020,2020,dec,3,nci,134122332,Net cash income,"$1,000",CSV
+2020,2020,dec,3,nfi,119620718,Net farm income,"$1,000",CSV
+2020,2021,feb,4,cr_all,370376736,"Cash receipts value, all commodities ","$1,000",CSV
+2020,2021,feb,4,nci,136237128,Net cash income,"$1,000",CSV
+2020,2021,feb,4,nfi,121125450,Net farm income,"$1,000",CSV
+2020,2021,sep,5,cr_all,357160640,"Cash receipts value, all commodities ","$1,000",CSV
+2020,2021,sep,5,nci,110889070,Net cash income,"$1,000",CSV
+2020,2021,sep,5,nfi,94577988,Net farm income,"$1,000",CSV
+2020,2021,dec,6,cr_all,362574688,"Cash receipts value, all commodities ","$1,000",CSV
+2020,2021,dec,6,nci,116015365,Net cash income,"$1,000",CSV
+2020,2021,dec,6,nfi,94846592,Net farm income,"$1,000",CSV
+2020,2022,feb,7,cr_all,363779221,"Cash receipts value, all commodities ","$1,000",CSV
+2020,2022,feb,7,nci,117219900,Net cash income,"$1,000",CSV
+2020,2022,feb,7,nfi,95240011,Net farm income,"$1,000",CSV
+2020,2022,sep,8,cr_all,363464239,"Cash receipts value, all commodities ","$1,000",CSV
+2020,2022,sep,8,nci,116792254,Net cash income,"$1,000",CSV
+2020,2022,sep,8,nfi,94503104,Net farm income,"$1,000",CSV
+2020,2022,dec,9,cr_all,363458109,"Cash receipts value, all commodities ","$1,000",CSV
+2020,2022,dec,9,nci,116797250,Net cash income,"$1,000",CSV
+2020,2022,dec,9,nfi,94408346,Net farm income,"$1,000",CSV
+2020,2023,feb,10,cr_all,363458109,"Cash receipts value, all commodities ","$1,000",CSV
+2020,2023,feb,10,nci,116797829,Net cash income,"$1,000",CSV
+2020,2023,feb,10,nfi,94407399,Net farm income,"$1,000",CSV
+2020,2023,aug,11,cr_all,363127580,"Cash receipts value, all commodities ","$1,000",CSV
+2020,2023,aug,11,nci,116467300,Net cash income,"$1,000",CSV
+2020,2023,aug,11,nfi,94033718,Net farm income,"$1,000",CSV
+2020,2023,nov,12,cr_all,363127580,"Cash receipts value, all commodities ","$1,000",CSV
+2020,2023,nov,12,nci,116504517,Net cash income,"$1,000",CSV
+2020,2023,nov,12,nfi,94623510,Net farm income,"$1,000",CSV
+2020,2024,feb,13,cr_all,364547247,"Cash receipts value, all commodities ","$1,000",CSV
+2020,2024,feb,13,nci,117924204,Net cash income,"$1,000",CSV
+2020,2024,feb,13,nfi,96046857,Net farm income,"$1,000",CSV
+2020,2024,sep,14,cr_all,367498927,"Cash receipts value, all commodities ","$1,000",CSV
+2020,2024,sep,14,nci,120875873,Net cash income,"$1,000",CSV
+2020,2024,sep,14,nfi,98822413,Net farm income,"$1,000",CSV
+2020,2024,dec,15,cr_all,367498927,"Cash receipts value, all commodities ","$1,000",CSV
+2020,2024,dec,15,nci,120877432,Net cash income,"$1,000",CSV
+2020,2024,dec,15,nfi,98865292,Net farm income,"$1,000",CSV
+2021,2021,feb,1,cr_all,390784384,"Cash receipts value, all commodities ","$1,000",CSV
+2021,2021,feb,1,nci,128345532,Net cash income,"$1,000",CSV
+2021,2021,feb,1,nfi,111353116,Net farm income,"$1,000",CSV
+2021,2021,sep,2,cr_all,421508096,"Cash receipts value, all commodities ","$1,000",CSV
+2021,2021,sep,2,nci,134734665,Net cash income,"$1,000",CSV
+2021,2021,sep,2,nfi,113028149,Net farm income,"$1,000",CSV
+2021,2021,dec,3,cr_all,427279616,"Cash receipts value, all commodities ","$1,000",CSV
+2021,2021,dec,3,nci,133012027,Net cash income,"$1,000",CSV
+2021,2021,dec,3,nfi,116818577,Net farm income,"$1,000",CSV
+2021,2022,feb,4,cr_all,432586185,"Cash receipts value, all commodities ","$1,000",CSV
+2021,2022,feb,4,nci,134186289,Net cash income,"$1,000",CSV
+2021,2022,feb,4,nfi,119107548,Net farm income,"$1,000",CSV
+2021,2022,sep,5,cr_all,433569038,"Cash receipts value, all commodities ","$1,000",CSV
+2021,2022,sep,5,nci,146401824,Net cash income,"$1,000",CSV
+2021,2022,sep,5,nfi,140370527,Net farm income,"$1,000",CSV
+2021,2022,dec,6,cr_all,435797834,"Cash receipts value, all commodities ","$1,000",CSV
+2021,2022,dec,6,nci,148536863,Net cash income,"$1,000",CSV
+2021,2022,dec,6,nfi,140980917,Net farm income,"$1,000",CSV
+2021,2023,feb,7,cr_all,436761766,"Cash receipts value, all commodities ","$1,000",CSV
+2021,2023,feb,7,nci,149518225,Net cash income,"$1,000",CSV
+2021,2023,feb,7,nfi,140863475,Net farm income,"$1,000",CSV
+2021,2023,aug,8,cr_all,436538398,"Cash receipts value, all commodities ","$1,000",CSV
+2021,2023,aug,8,nci,149319746,Net cash income,"$1,000",CSV
+2021,2023,aug,8,nfi,140083061,Net farm income,"$1,000",CSV
+2021,2023,nov,9,cr_all,436538398,"Cash receipts value, all commodities ","$1,000",CSV
+2021,2023,nov,9,nci,149334361,Net cash income,"$1,000",CSV
+2021,2023,nov,9,nfi,140476178,Net farm income,"$1,000",CSV
+2021,2024,feb,10,cr_all,438436220,"Cash receipts value, all commodities ","$1,000",CSV
+2021,2024,feb,10,nci,151232189,Net cash income,"$1,000",CSV
+2021,2024,feb,10,nfi,142360411,Net farm income,"$1,000",CSV
+2021,2024,sep,11,cr_all,442416992,"Cash receipts value, all commodities ","$1,000",CSV
+2021,2024,sep,11,nci,155212962,Net cash income,"$1,000",CSV
+2021,2024,sep,11,nfi,146257097,Net farm income,"$1,000",CSV
+2021,2024,dec,12,cr_all,442416992,"Cash receipts value, all commodities ","$1,000",CSV
+2021,2024,dec,12,nci,155215091,Net cash income,"$1,000",CSV
+2021,2024,dec,12,nfi,146331839,Net farm income,"$1,000",CSV
+2021,2025,feb,13,cr_all,442416992,"Cash receipts value, all commodities ","$1,000",CSV
+2021,2025,feb,13,nci,155215108,Net cash income,"$1,000",CSV
+2021,2025,feb,13,nfi,146333697,Net farm income,"$1,000",CSV
+2021,2025,sep,14,cr_all,442399165,"Cash receipts value, all commodities ","$1,000",CSV
+2021,2025,sep,14,nci,155197289,Net cash income,"$1,000",CSV
+2021,2025,sep,14,nfi,146331478,Net farm income,"$1,000",CSV
+2022,2022,feb,1,cr_all,461922027,"Cash receipts value, all commodities ","$1,000",CSV
+2022,2022,feb,1,nci,136116302,Net cash income,"$1,000",CSV
+2022,2022,feb,1,nfi,113706748,Net farm income,"$1,000",CSV
+2022,2022,sep,2,cr_all,525307093,"Cash receipts value, all commodities ","$1,000",CSV
+2022,2022,sep,2,nci,168496727,Net cash income,"$1,000",CSV
+2022,2022,sep,2,nfi,147698256,Net farm income,"$1,000",CSV
+2022,2022,dec,3,cr_all,541532285,"Cash receipts value, all commodities ","$1,000",CSV
+2022,2022,dec,3,nci,187894229,Net cash income,"$1,000",CSV
+2022,2022,dec,3,nfi,160488901,Net farm income,"$1,000",CSV
+2022,2023,feb,4,cr_all,543429429,"Cash receipts value, all commodities ","$1,000",CSV
+2022,2023,feb,4,nci,189916779,Net cash income,"$1,000",CSV
+2022,2023,feb,4,nfi,162739137,Net farm income,"$1,000",CSV
+2022,2023,aug,5,cr_all,536600492,"Cash receipts value, all commodities ","$1,000",CSV
+2022,2023,aug,5,nci,202227885,Net cash income,"$1,000",CSV
+2022,2023,aug,5,nfi,183029776,Net farm income,"$1,000",CSV
+2022,2023,nov,6,cr_all,534781203,"Cash receipts value, all commodities ","$1,000",CSV
+2022,2023,nov,6,nci,200409420,Net cash income,"$1,000",CSV
+2022,2023,nov,6,nfi,182833609,Net farm income,"$1,000",CSV
+2022,2024,feb,7,cr_all,536645076,"Cash receipts value, all commodities ","$1,000",CSV
+2022,2024,feb,7,nci,202273299,Net cash income,"$1,000",CSV
+2022,2024,feb,7,nfi,185544324,Net farm income,"$1,000",CSV
+2022,2024,sep,8,cr_all,542607619,"Cash receipts value, all commodities ","$1,000",CSV
+2022,2024,sep,8,nci,210073702,Net cash income,"$1,000",CSV
+2022,2024,sep,8,nfi,182027208,Net farm income,"$1,000",CSV
+2022,2024,dec,9,cr_all,542610690,"Cash receipts value, all commodities ","$1,000",CSV
+2022,2024,dec,9,nci,210076047,Net cash income,"$1,000",CSV
+2022,2024,dec,9,nfi,181948644,Net farm income,"$1,000",CSV
+2022,2025,feb,10,cr_all,542610690,"Cash receipts value, all commodities ","$1,000",CSV
+2022,2025,feb,10,nci,210076049,Net cash income,"$1,000",CSV
+2022,2025,feb,10,nfi,181948839,Net farm income,"$1,000",CSV
+2022,2025,sep,11,cr_all,542577498,"Cash receipts value, all commodities ","$1,000",CSV
+2022,2025,sep,11,nci,210042993,Net cash income,"$1,000",CSV
+2022,2025,sep,11,nfi,181952277,Net farm income,"$1,000",CSV
+2022,2026,feb,13,cr_all,542577498,"Cash receipts value, all commodities ","$1,000",CSV
+2022,2026,feb,13,nci,210043093,Net cash income,"$1,000",CSV
+2022,2026,feb,13,nfi,181963664,Net farm income,"$1,000",CSV
+2022,2026,sep,14,cr_all,542577498,"Cash receipts value, all commodities ","$1,000",CSV
+2022,2026,sep,14,nci,210043088,Net cash income,"$1,000",CSV
+2022,2026,sep,14,nfi,181963062,Net farm income,"$1,000",CSV
+2022,2026,dec,15,cr_all,542577498,"Cash receipts value, all commodities ","$1,000",CSV
+2022,2026,dec,15,nci,210043039,Net cash income,"$1,000",CSV
+2022,2026,dec,15,nfi,181957489,Net farm income,"$1,000",CSV
+2023,2023,feb,1,cr_all,519866611,"Cash receipts value, all commodities ","$1,000",CSV
+2023,2023,feb,1,nci,150559759,Net cash income,"$1,000",CSV
+2023,2023,feb,1,nfi,136873852,Net farm income,"$1,000",CSV
+2023,2023,aug,2,cr_all,513565566,"Cash receipts value, all commodities ","$1,000",CSV
+2023,2023,aug,2,nci,148601953,Net cash income,"$1,000",CSV
+2023,2023,aug,2,nfi,141286749,Net farm income,"$1,000",CSV
+2023,2023,nov,3,cr_all,509608151,"Cash receipts value, all commodities ","$1,000",CSV
+2023,2023,nov,3,nci,157866343,Net cash income,"$1,000",CSV
+2023,2023,nov,3,nfi,151057829,Net farm income,"$1,000",CSV
+2023,2024,feb,4,cr_all,506774403,"Cash receipts value, all commodities ","$1,000",CSV
+2023,2024,feb,4,nci,160441262,Net cash income,"$1,000",CSV
+2023,2024,feb,4,nfi,155866026,Net farm income,"$1,000",CSV
+2023,2024,sep,5,cr_all,526284316,"Cash receipts value, all commodities ","$1,000",CSV
+2023,2024,sep,5,nci,166102497,Net cash income,"$1,000",CSV
+2023,2024,sep,5,nfi,146463000,Net farm income,"$1,000",CSV
+2023,2024,dec,6,cr_all,520853800,"Cash receipts value, all commodities ","$1,000",CSV
+2023,2024,dec,6,nci,160672119,Net cash income,"$1,000",CSV
+2023,2024,dec,6,nfi,146690187,Net farm income,"$1,000",CSV
+2023,2025,feb,7,cr_all,516945817,"Cash receipts value, all commodities ","$1,000",CSV
+2023,2025,feb,7,nci,156764119,Net cash income,"$1,000",CSV
+2023,2025,feb,7,nfi,147281599,Net farm income,"$1,000",CSV
+2023,2025,sep,8,cr_all,516961474,"Cash receipts value, all commodities ","$1,000",CSV
+2023,2025,sep,8,nci,156740379,Net cash income,"$1,000",CSV
+2023,2025,sep,8,nfi,147281891,Net farm income,"$1,000",CSV
+2023,2026,feb,10,cr_all,516961474,"Cash receipts value, all commodities ","$1,000",CSV
+2023,2026,feb,10,nci,156738636,Net cash income,"$1,000",CSV
+2023,2026,feb,10,nfi,147084721,Net farm income,"$1,000",CSV
+2023,2026,sep,11,cr_all,516654200,"Cash receipts value, all commodities ","$1,000",CSV
+2023,2026,sep,11,nci,156431347,Net cash income,"$1,000",CSV
+2023,2026,sep,11,nfi,146778337,Net farm income,"$1,000",CSV
+2023,2026,dec,12,cr_all,516654200,"Cash receipts value, all commodities ","$1,000",CSV
+2023,2026,dec,12,nci,156430394,Net cash income,"$1,000",CSV
+2023,2026,dec,12,nfi,146670500,Net farm income,"$1,000",CSV
+2024,2024,feb,1,cr_all,485539121,"Cash receipts value, all commodities ","$1,000",CSV
+2024,2024,feb,1,nci,121702149,Net cash income,"$1,000",CSV
+2024,2024,feb,1,nfi,116111584,Net farm income,"$1,000",CSV
+2024,2024,sep,2,cr_all,516454739,"Cash receipts value, all commodities ","$1,000",CSV
+2024,2024,sep,2,nci,154060306,Net cash income,"$1,000",CSV
+2024,2024,sep,2,nfi,139980628,Net farm income,"$1,000",CSV
+2024,2024,dec,3,cr_all,516869290,"Cash receipts value, all commodities ","$1,000",CSV
+2024,2024,dec,3,nci,158831249,Net cash income,"$1,000",CSV
+2024,2024,dec,3,nfi,140719175,Net farm income,"$1,000",CSV
+2024,2025,feb,4,cr_all,516802531,"Cash receipts value, all commodities ","$1,000",CSV
+2024,2025,feb,4,nci,159211479,Net cash income,"$1,000",CSV
+2024,2025,feb,4,nfi,139083921,Net farm income,"$1,000",CSV
+2024,2025,sep,5,cr_all,511282472,"Cash receipts value, all commodities ","$1,000",CSV
+2024,2025,sep,5,nci,140558255,Net cash income,"$1,000",CSV
+2024,2025,sep,5,nfi,127827342,Net farm income,"$1,000",CSV
+2024,2026,feb,7,cr_all,513558951,"Cash receipts value, all commodities ","$1,000",CSV
+2024,2026,feb,7,nci,142831954,Net cash income,"$1,000",CSV
+2024,2026,feb,7,nfi,127542040,Net farm income,"$1,000",CSV
+2024,2026,sep,8,cr_all,515304486,"Cash receipts value, all commodities ","$1,000",CSV
+2024,2026,sep,8,nci,143846881,Net cash income,"$1,000",CSV
+2024,2026,sep,8,nfi,128320756,Net farm income,"$1,000",CSV
+2024,2026,dec,9,cr_all,515304486,"Cash receipts value, all commodities ","$1,000",CSV
+2024,2026,dec,9,nci,143844570,Net cash income,"$1,000",CSV
+2024,2026,dec,9,nfi,128059279,Net farm income,"$1,000",CSV
+2025,2025,feb,1,cr_all,515033759,"Cash receipts value, all commodities ","$1,000",CSV
+2025,2025,feb,1,nci,193687892,Net cash income,"$1,000",CSV
+2025,2025,feb,1,nfi,180114083,Net farm income,"$1,000",CSV
+2025,2025,sep,2,cr_all,535234199,"Cash receipts value, all commodities ","$1,000",CSV
+2025,2025,sep,2,nci,180650749,Net cash income,"$1,000",CSV
+2025,2025,sep,2,nfi,179846374,Net farm income,"$1,000",CSV
+2025,2026,feb,4,cr_all,528987912,"Cash receipts value, all commodities ","$1,000",CSV
+2025,2026,feb,4,nci,153903741,Net cash income,"$1,000",CSV
+2025,2026,feb,4,nfi,154537944,Net farm income,"$1,000",CSV
+2025,2026,sep,5,cr_all,541987513,"Cash receipts value, all commodities ","$1,000",CSV
+2025,2026,sep,5,nci,175720691,Net cash income,"$1,000",CSV
+2025,2026,sep,5,nfi,162614960,Net farm income,"$1,000",CSV
+2025,2026,dec,6,cr_all,540679711,"Cash receipts value, all commodities ","$1,000",CSV
+2025,2026,dec,6,nci,174803046,Net cash income,"$1,000",CSV
+2025,2026,dec,6,nfi,162767630,Net farm income,"$1,000",CSV
+2026,2026,feb,1,cr_all,514743855,"Cash receipts value, all commodities ","$1,000",CSV
+2026,2026,feb,1,nci,158503785,Net cash income,"$1,000",CSV
+2026,2026,feb,1,nfi,153384072,Net farm income,"$1,000",CSV
+2026,2026,sep,2,cr_all,540260641,"Cash receipts value, all commodities ","$1,000",CSV
+2026,2026,sep,2,nci,176430198,Net cash income,"$1,000",CSV
+2026,2026,sep,2,nfi,158353790,Net farm income,"$1,000",CSV
+2026,2026,dec,3,cr_all,538766866,"Cash receipts value, all commodities ","$1,000",CSV
+2026,2026,dec,3,nci,163366585,Net cash income,"$1,000",CSV
+2026,2026,dec,3,nfi,143577781,Net farm income,"$1,000",CSV
