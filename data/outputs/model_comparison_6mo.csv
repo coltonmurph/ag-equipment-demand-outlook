@@ -1,0 +1,5 @@
+model,mape,direction_accuracy
+gbm,8.713,0.602
+naive,6.714,0.625
+ridge,8.073,0.568
+ridge_purdue,7.634,0.557
