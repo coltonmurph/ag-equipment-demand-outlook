@@ -24,6 +24,13 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
+              - name: Check secrets are loaded
+        env:
+          fred_api_key: ${{ secrets.FRED_API_KEY }}
+          nass_api_key: ${{ secrets.NASS_API_KEY }}
+        run: |
+          python -c "import os; print('fred length:', len(os.getenv('fred_api_key') or '')); print('nass length:', len(os.getenv('nass_api_key') or ''))"
+
       - name: Ingest
         env:
           fred_api_key: ${{ secrets.FRED_API_KEY }}
