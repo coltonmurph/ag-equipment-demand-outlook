@@ -135,4 +135,4 @@ powerbi/           the report
 - Equipment unit data by horsepower class (AEM) and dealer sentiment
 - Point-in-time versions of every indicator
  
-See [decisions.md](DECISIONS.md) for why each choice was made.
+See [decisions.md](decisions.md) for why each choice was made.
