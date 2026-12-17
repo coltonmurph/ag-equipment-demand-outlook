@@ -1,0 +1,72 @@
+table dim_indicator
+	lineageTag: 70f08d5a-5b9a-4483-9457-c8d0fa490471
+
+	column series_id
+		dataType: string
+		lineageTag: 60012c15-6025-4784-9ca0-e239b65dc83a
+		summarizeBy: none
+		sourceColumn: series_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column indicator_name
+		dataType: string
+		lineageTag: a1c069ce-9d9e-4bb8-a0b5-2ec8f538e7e7
+		summarizeBy: none
+		sourceColumn: indicator_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column source
+		dataType: string
+		lineageTag: 1d37bd96-405f-4590-8b34-3535b890d8f5
+		summarizeBy: none
+		sourceColumn: source
+
+		annotation SummarizationSetBy = Automatic
+
+	column units
+		dataType: string
+		lineageTag: 06a79507-f1ee-4eab-bfd2-b2f42bc46be2
+		summarizeBy: none
+		sourceColumn: units
+
+		annotation SummarizationSetBy = Automatic
+
+	column frequency
+		dataType: string
+		lineageTag: c9498e98-8e2e-4338-93d0-d114f77831f8
+		summarizeBy: none
+		sourceColumn: frequency
+
+		annotation SummarizationSetBy = Automatic
+
+	column seasonally_adjusted
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 895cc2a6-a0c4-481e-b801-ab8173ef96b9
+		summarizeBy: none
+		sourceColumn: seasonally_adjusted
+
+		annotation SummarizationSetBy = Automatic
+
+	column role
+		dataType: string
+		lineageTag: 92e5b71d-a74e-4612-9444-32665ddd546d
+		summarizeBy: none
+		sourceColumn: role
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_indicator = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents("https://raw.githubusercontent.com/coltonmurph/ag-equipment-demand-outlook/main/data/outputs/dim_indicator.csv"),[Delimiter=",", Columns=7, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"series_id", type text}, {"indicator_name", type text}, {"source", type text}, {"units", type text}, {"frequency", type text}, {"seasonally_adjusted", type logical}, {"role", type text}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

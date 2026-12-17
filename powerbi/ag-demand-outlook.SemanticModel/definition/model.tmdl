@@ -1,0 +1,36 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["fact_indicator_monthly","dim_date","dim_indicator","model_monthly","forecast_outlook","scenario_grid","model_comparison_monthly","model_comparison_6mo","backtest_monthly","Measures (2)","lead_lag"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table fact_indicator_monthly
+ref table DateTableTemplate_333e474d-688d-4b67-b7c2-5dc838b3aab0
+ref table dim_date
+ref table LocalDateTable_aae025b0-a096-4a10-9be9-8045b45483eb
+ref table LocalDateTable_5688cd3c-12f5-4cf7-b6f3-6b604c7a345e
+ref table dim_indicator
+ref table model_monthly
+ref table forecast_outlook
+ref table LocalDateTable_71b5f071-e768-4c30-883a-6ea18107fe2e
+ref table scenario_grid
+ref table model_comparison_monthly
+ref table model_comparison_6mo
+ref table backtest_monthly
+ref table LocalDateTable_27346d94-e31b-4d76-a69d-029b46a5a8cd
+ref table DimCalendar
+ref table 'Measures (2)'
+ref table lead_lag
+ref table 'Farm Income Change'
+
+ref cultureInfo en-US
+

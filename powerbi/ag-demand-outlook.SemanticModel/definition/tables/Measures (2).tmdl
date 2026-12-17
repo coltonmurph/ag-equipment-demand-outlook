@@ -1,0 +1,227 @@
+table 'Measures (2)'
+	lineageTag: 4428a670-a0a0-4e6e-a356-2dc0976583bd
+
+	measure 'Real Shipments' = SUM(model_monthly[A33AVS_real])
+		lineageTag: e4419c88-8e2a-44d6-a729-010a91fc1b02
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Real Shipments YoY %' =
+			
+			VAR cur = [Real Shipments]
+			VAR prev = CALCULATE([Real Shipments], DATEADD(DimCalendar[Date], -12, MONTH))
+			RETURN DIVIDE(cur - prev, prev)
+		lineageTag: e3a6cc8e-edda-46f5-b4f5-10f3ebf3068e
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Latest Real Shipments' =
+			
+			VAR MaxDate =
+			    CALCULATE(
+			        MAX(model_monthly[date]),
+			        REMOVEFILTERS(DimCalendar),
+			        NOT ISBLANK(model_monthly[A33AVS_real])
+			    )
+			RETURN
+			    CALCULATE([Real Shipments], REMOVEFILTERS(DimCalendar), model_monthly[date] = MaxDate)
+		lineageTag: 6b3e2d1e-b399-4133-b485-f32aa6a9bede
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Latest Date' =
+			
+			CALCULATE(
+			    MAX(model_monthly[date]),
+			    REMOVEFILTERS(DimCalendar),
+			    NOT ISBLANK(model_monthly[A33AVS_real])
+			)
+		formatString: m/d/yy
+		lineageTag: 24212787-3a1e-41b1-9a91-6d08c8c222db
+
+		annotation PBI_FormatHint = {"isDateTimeCustom":true}
+
+	measure 'Latest YoY %' =
+			
+			VAR d = [Latest Date]
+			VAR cur = CALCULATE([Real Shipments], REMOVEFILTERS(DimCalendar), model_monthly[date] = d)
+			VAR prev = CALCULATE([Real Shipments], REMOVEFILTERS(DimCalendar), model_monthly[date] = EDATE(d, -12))
+			RETURN DIVIDE(cur - prev, prev)
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: a2eda030-6caf-4f17-8bfe-4c30462d55aa
+
+	measure 'Peak Real Shipments' =
+			
+			CALCULATE(MAX(model_monthly[A33AVS_real]), REMOVEFILTERS(DimCalendar))
+		lineageTag: dc47f8e5-6f72-4081-98bd-79c1682844aa
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure '% vs Peak' = DIVIDE([Latest Real Shipments], [Peak 12M Avg]) - 1
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 8a93fd4f-b9bd-4fd9-83bf-e267a02d398c
+
+	measure 'Latest Month Label' =
+			
+			VAR d =
+			    CALCULATE(
+			        MAX(model_monthly[date]),
+			        REMOVEFILTERS(DimCalendar),
+			        NOT ISBLANK(model_monthly[A33AVS_real])
+			    )
+			RETURN "As of " & FORMAT(d, "mmm yyyy")
+		lineageTag: 8ece7694-e0ae-4a4e-865e-76d34d87c657
+
+	measure 'Peak 12M Avg' =
+			
+			MAXX(
+			    CALCULATETABLE(VALUES(model_monthly[date]), REMOVEFILTERS(DimCalendar)),
+			    VAR d = model_monthly[date]
+			    RETURN
+			        CALCULATE(
+			            AVERAGE(model_monthly[A33AVS_real]),
+			            REMOVEFILTERS(model_monthly),
+			            REMOVEFILTERS(DimCalendar),
+			            DATESINPERIOD(DimCalendar[Date], d, -12, MONTH)
+			        )
+			)
+		lineageTag: 02f2f062-ee17-4225-b873-b30ea9935210
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Lead Label' =
+			
+			FORMAT(MAX(lead_lag[lag]), "0") & " mo  ·  r = " & FORMAT(MAX(lead_lag[correlation]), "0.00")
+		lineageTag: eacaa7db-34d0-4942-97b7-dd87ce463989
+
+	measure 'Indicator Value' = AVERAGE(fact_indicator_monthly[value])
+		lineageTag: d6b566a1-f0a7-47d2-8983-0bc97c610583
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Indicator Chart Title' =
+			
+			SELECTEDVALUE(dim_indicator[indicator_name], "Pick an indicator") & " vs. real shipments"
+		lineageTag: 484933a3-d596-404e-a0f4-27445a14ad29
+
+	measure Forecast = SUM(forecast_outlook[forecast])
+		lineageTag: 0803aa3c-024e-4907-9555-454f18414af9
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Forecast Low' = SUM(forecast_outlook[low])
+		lineageTag: 30527bf9-6157-4f1b-8940-004bee3d0867
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Forecast High' = SUM(forecast_outlook[high])
+		lineageTag: dacfe9a9-594a-4fa2-bf58-28f950aa653e
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Chart Window' =
+			
+			VAR d = MAX(DimCalendar[Date])
+			VAR latest = [Latest Date]
+			RETURN IF(d >= EDATE(latest, -24) && d <= EDATE(latest, 6), 1, 0)
+		formatString: 0
+		lineageTag: 207c647c-5b1b-47db-bbab-bdd58108a368
+
+	measure 'Outlook Level' = AVERAGE(forecast_outlook[forecast])
+		lineageTag: dced3b69-0ed1-4762-9ac2-8d495d27929a
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Error at 6 Months' =
+			
+			CALCULATE(MAX(forecast_outlook[mape_pct]), forecast_outlook[horizon] = 6) / 100
+		lineageTag: cee62f76-a648-4ffb-a4e9-1797d9968fbc
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Effect %' =
+			
+			LOOKUPVALUE(scenario_grid[effect_pct],
+			    scenario_grid[farm_income_growth_change_pts], [Farm Income Change Value]) / 100
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 4e9d6295-9634-4a6c-b107-766aecd64b46
+
+	measure 'Effect Smaller %' =
+			
+			LOOKUPVALUE(scenario_grid[effect_smaller_pct],
+			    scenario_grid[farm_income_growth_change_pts], [Farm Income Change Value]) / 100
+		formatString: 0.0
+		lineageTag: 842dc938-a005-4881-8bc7-47e66903353f
+
+	measure 'Effect Larger %' =
+			
+			LOOKUPVALUE(scenario_grid[effect_larger_pct],
+			    scenario_grid[farm_income_growth_change_pts], [Farm Income Change Value]) / 100
+		formatString: 0.0
+		lineageTag: d8b70be6-dbf5-487f-ba8a-0491a5509ae4
+
+	measure 'Shipments If Applied' =
+			
+			LOOKUPVALUE(scenario_grid[shipments_if_applied],
+			    scenario_grid[farm_income_growth_change_pts], [Farm Income Change Value])
+		lineageTag: dc7e4cd8-edfc-423f-97c7-f96e2d0115d1
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Effect Range Label' =
+			
+			FORMAT([Effect Smaller %], "+0.0%;-0.0%;0.0%") & " to " & FORMAT([Effect Larger %], "+0.0%;-0.0%;0.0%")
+		lineageTag: 246b1ef0-890f-4b35-a9aa-e8c21a1faf20
+
+	measure 'Change vs Outlook' = FORMAT([Shipments If Applied] - [Outlook Level], "+0.0;-0.0;0.0")
+		lineageTag: 80e1862f-2678-4ba4-93f3-b72b19cf01fe
+
+	measure 'Band Upper' =
+			
+			MAX(MAX(scenario_grid[effect_smaller_pct]), MAX(scenario_grid[effect_larger_pct]))
+		lineageTag: f8b59373-2765-4553-a24a-02ca6dd1a5f9
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Band Lower' =
+			
+			MIN(MIN(scenario_grid[effect_smaller_pct]), MIN(scenario_grid[effect_larger_pct]))
+		lineageTag: 81cb7592-6211-4aaf-84da-13b8114586b3
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Indexed to 2019' =
+			
+			VAR base =
+			    CALCULATE(
+			        AVERAGE(fact_indicator_monthly[value]),
+			        REMOVEFILTERS(DimCalendar),
+			        DimCalendar[Year] = 2019
+			    )
+			RETURN DIVIDE(AVERAGE(fact_indicator_monthly[value]), base) * 100
+		lineageTag: e76fcb1c-95e9-473d-a296-73707d7a9dcf
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Latest Indicator YoY %' =
+			
+			VAR d = CALCULATE(MAX(fact_indicator_monthly[date]), REMOVEFILTERS(DimCalendar))
+			VAR cur = CALCULATE(AVERAGE(fact_indicator_monthly[value]), REMOVEFILTERS(DimCalendar), fact_indicator_monthly[date] = d)
+			VAR prev = CALCULATE(AVERAGE(fact_indicator_monthly[value]), REMOVEFILTERS(DimCalendar), fact_indicator_monthly[date] = EDATE(d, -12))
+			RETURN DIVIDE(cur - prev, prev)
+		lineageTag: 57f541a0-0d9c-4687-8185-70254cead1ae
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition 'Measures (2)' = m
+		mode: import
+		source =
+				let
+				    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i44FAA==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [Column1 = _t]),
+				    #"Changed Type" = Table.TransformColumnTypes(Source,{{"Column1", type text}}),
+				    #"Removed Columns" = Table.RemoveColumns(#"Changed Type",{"Column1"})
+				in
+				    #"Removed Columns"
+
+	annotation PBI_ResultType = Table
+

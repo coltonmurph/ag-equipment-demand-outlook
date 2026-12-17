@@ -1,0 +1,43 @@
+relationship 7b1ddc27-dbe8-48b1-afe3-1f48edd8d53a
+	joinOnDateBehavior: datePartOnly
+	fromColumn: dim_date.date
+	toColumn: LocalDateTable_aae025b0-a096-4a10-9be9-8045b45483eb.Date
+
+relationship 3e2476f2-4b5b-4ae2-8b3d-7a36d7f3ce65
+	joinOnDateBehavior: datePartOnly
+	fromColumn: dim_date.year_month
+	toColumn: LocalDateTable_5688cd3c-12f5-4cf7-b6f3-6b604c7a345e.Date
+
+relationship AutoDetected_c2d94abf-0418-4076-b8ab-ae7f3836d9e7
+	fromColumn: fact_indicator_monthly.series_id
+	toColumn: dim_indicator.series_id
+
+relationship 3895bf1b-8589-4efc-8961-9680d8b3d02b
+	joinOnDateBehavior: datePartOnly
+	fromColumn: forecast_outlook.last_actual_date
+	toColumn: LocalDateTable_71b5f071-e768-4c30-883a-6ea18107fe2e.Date
+
+relationship 039e0002-9e39-412b-925b-10b473fdd899
+	joinOnDateBehavior: datePartOnly
+	fromColumn: backtest_monthly.origin
+	toColumn: LocalDateTable_27346d94-e31b-4d76-a69d-029b46a5a8cd.Date
+
+relationship 614120c5-4007-a7ef-b433-7dd75add9bae
+	fromColumn: fact_indicator_monthly.date
+	toColumn: DimCalendar.Date
+
+relationship 35bcca02-a3f4-07e8-5489-10f2a540cb77
+	crossFilteringBehavior: bothDirections
+	fromColumn: model_monthly.date
+	toColumn: DimCalendar.Date
+
+relationship 447d2edd-6c63-aa87-5ab9-f4480462d462
+	crossFilteringBehavior: bothDirections
+	fromColumn: lead_lag.indicator
+	toColumn: dim_indicator.series_id
+
+relationship c771e5b3-b675-ffa5-faab-a2f1acf37114
+	crossFilteringBehavior: bothDirections
+	fromColumn: forecast_outlook.date
+	toColumn: DimCalendar.Date
+

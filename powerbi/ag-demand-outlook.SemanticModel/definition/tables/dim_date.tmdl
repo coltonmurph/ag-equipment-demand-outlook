@@ -1,0 +1,137 @@
+table dim_date
+	isHidden
+	lineageTag: 2300c351-3604-488e-8064-beea88bff2cd
+
+	column date
+		dataType: dateTime
+		isHidden
+		formatString: Long Date
+		lineageTag: 2543b58e-2fb3-4e73-a62d-438e09c89ffa
+		summarizeBy: none
+		sourceColumn: date
+
+		variation Variation
+			isDefault
+			relationship: 7b1ddc27-dbe8-48b1-afe3-1f48edd8d53a
+			defaultHierarchy: LocalDateTable_aae025b0-a096-4a10-9be9-8045b45483eb.'Date Hierarchy'
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column year
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: c95388b7-1737-477e-981f-c8b56bde5faa
+		summarizeBy: sum
+		sourceColumn: year
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column month
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 9dce6cbf-6740-4942-95c8-c3ed53d26bce
+		summarizeBy: sum
+		sourceColumn: month
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column month_short
+		dataType: string
+		isHidden
+		lineageTag: 40f4586d-484c-4a5f-b9d2-313f19b5f9ed
+		summarizeBy: none
+		sourceColumn: month_short
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column month_name
+		dataType: string
+		isHidden
+		lineageTag: 18d0567f-1008-491e-9bf0-5fdb7c084d53
+		summarizeBy: none
+		sourceColumn: month_name
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column quarter
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: ff17d3d7-cb26-492a-82f3-b30d2d76e342
+		summarizeBy: sum
+		sourceColumn: quarter
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column quarter_label
+		dataType: string
+		isHidden
+		lineageTag: 1b7482b7-1025-4174-836d-b08ae270a31f
+		summarizeBy: none
+		sourceColumn: quarter_label
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column year_month
+		dataType: dateTime
+		isHidden
+		formatString: Long Date
+		lineageTag: cc8de2a0-2864-4119-be3d-e26a594caf27
+		summarizeBy: none
+		sourceColumn: year_month
+
+		variation Variation
+			isDefault
+			relationship: 3e2476f2-4b5b-4ae2-8b3d-7a36d7f3ce65
+			defaultHierarchy: LocalDateTable_5688cd3c-12f5-4cf7-b6f3-6b604c7a345e.'Date Hierarchy'
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column in_model_window
+		dataType: boolean
+		isHidden
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: c07903fc-22f2-4b87-a5a3-ecce3580564a
+		summarizeBy: none
+		sourceColumn: in_model_window
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_date = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents("https://raw.githubusercontent.com/coltonmurph/ag-equipment-demand-outlook/main/data/outputs/dim_date.csv"),[Delimiter=",", Columns=9, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"date", type date}, {"year", Int64.Type}, {"month", Int64.Type}, {"month_short", type text}, {"month_name", type text}, {"quarter", Int64.Type}, {"quarter_label", type text}, {"year_month", type date}, {"in_model_window", type logical}})
+				in
+				    #"Changed Type"
+
+	changedProperty = IsHidden
+
+	annotation PBI_ResultType = Table
+

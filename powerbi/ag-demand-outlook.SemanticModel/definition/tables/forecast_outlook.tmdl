@@ -1,0 +1,91 @@
+table forecast_outlook
+	lineageTag: 4e16b135-5719-4923-b6cb-ddf6b1a6e843
+
+	column date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 5a111eb3-17f9-4e69-9856-a3a4fafb0de1
+		summarizeBy: none
+		sourceColumn: date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column horizon
+		dataType: int64
+		formatString: 0
+		lineageTag: 0dd08af8-8d6b-4449-b067-9c096b65b399
+		summarizeBy: sum
+		sourceColumn: horizon
+
+		annotation SummarizationSetBy = Automatic
+
+	column forecast
+		dataType: double
+		lineageTag: 0b5ac605-3bd1-404f-9b3b-80cc4374289f
+		summarizeBy: sum
+		sourceColumn: forecast
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column mape_pct
+		dataType: double
+		lineageTag: 00bfa1b3-7772-4b5b-b3c9-047d54c896ae
+		summarizeBy: sum
+		sourceColumn: mape_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column low
+		dataType: double
+		lineageTag: 1f0c94fa-b71c-4b09-9f86-25eb32952c6c
+		summarizeBy: sum
+		sourceColumn: low
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column high
+		dataType: double
+		lineageTag: 1a63fa94-9079-4761-8c04-1d055a7c5b85
+		summarizeBy: sum
+		sourceColumn: high
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column last_actual_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: f410da82-5792-4f24-a55f-d961aa1d3eec
+		summarizeBy: none
+		sourceColumn: last_actual_date
+
+		variation Variation
+			isDefault
+			relationship: 3895bf1b-8589-4efc-8961-9680d8b3d02b
+			defaultHierarchy: LocalDateTable_71b5f071-e768-4c30-883a-6ea18107fe2e.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition forecast_outlook = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents("https://raw.githubusercontent.com/coltonmurph/ag-equipment-demand-outlook/main/data/outputs/forecast_outlook.csv"),[Delimiter=",", Columns=7, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"date", type date}, {"horizon", Int64.Type}, {"forecast", type number}, {"mape_pct", type number}, {"low", type number}, {"high", type number}, {"last_actual_date", type date}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

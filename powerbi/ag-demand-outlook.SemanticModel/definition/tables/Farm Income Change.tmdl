@@ -1,0 +1,26 @@
+table 'Farm Income Change'
+	lineageTag: 1528c9da-4ae0-47b5-891e-39a0ef9b6c81
+
+	measure 'Farm Income Change Value' = SELECTEDVALUE('Farm Income Change'[Farm Income Change])
+		formatString: 0
+		lineageTag: 4c3e1d23-3c5a-414d-afcb-b22b18b54b91
+
+	column 'Farm Income Change'
+		formatString: 0
+		lineageTag: f68c3dc6-e485-475d-b0f7-1bf0a56ce018
+		summarizeBy: none
+		sourceColumn: [Value]
+
+		extendedProperty ParameterMetadata =
+				{
+				  "version": 0
+				}
+
+		annotation SummarizationSetBy = User
+
+	partition 'Farm Income Change' = calculated
+		mode: import
+		source = GENERATESERIES(-30, 30, 5)
+
+	annotation PBI_Id = 7e11e9cc9a204e6aa0b5c79e2e6347bb
+

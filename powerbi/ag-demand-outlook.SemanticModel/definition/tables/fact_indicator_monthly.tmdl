@@ -1,0 +1,52 @@
+table fact_indicator_monthly
+	lineageTag: 3c38e26f-808d-47f5-a614-a6f81637df32
+
+	column date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 816161a8-33bd-47bf-8b9c-13284b6ad5f2
+		summarizeBy: none
+		sourceColumn: date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column value
+		dataType: double
+		lineageTag: 6435a8dc-ff2d-4a51-a123-132749f40a1e
+		summarizeBy: sum
+		sourceColumn: value
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column series_id
+		dataType: string
+		lineageTag: d6269dec-d961-4a06-8e0c-883119cfb27e
+		summarizeBy: none
+		sourceColumn: series_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column source
+		dataType: string
+		lineageTag: 377f4abb-9d28-49c4-b73c-0f868a120abe
+		summarizeBy: none
+		sourceColumn: source
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_indicator_monthly = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents("https://raw.githubusercontent.com/coltonmurph/ag-equipment-demand-outlook/main/data/outputs/fact_indicator_monthly.csv"),[Delimiter=",", Columns=4, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"date", type date}, {"value", type number}, {"series_id", type text}, {"source", type text}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

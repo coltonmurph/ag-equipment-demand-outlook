@@ -1,0 +1,102 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "9368e7b011cb30225bc1",
+  "position": {
+    "x": 625,
+    "y": 651.66666666666674,
+    "z": 2,
+    "height": 428.33333333333337,
+    "width": 1295,
+    "tabOrder": 2
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Why this matters for Caterpillar:",
+                    "textStyle": {
+                      "fontSize": "28pt"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "center"
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Construction and mining are Caterpillar's core markets, while farm equipment is primarily Deere's, CNH's and AGCO's. Since 2019, construction machinery has remained relatively resilient and mining machinery has recovered to 2019 levels, while farm machinery shipments have weakened, with the latest year over year change at approximately -11%. Their cycles are diverging, suggesting that ag equipment demand may be facing more sector specific pressures rather than simply following the broader industrial machinery trends.",
+                    "textStyle": {
+                      "fontSize": "18pt"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "center"
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "My interpretation:",
+                    "textStyle": {
+                      "fontSize": "18pt"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "center"
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "This divergence suggests Caterpillar's end markets may be holding up better than the ag equipment market due to weak crop margins and buyers pulling back after the 2021-2022 surge. These are  important when comparing the outlooks for the companies mentioned above.",
+                    "textStyle": {
+                      "fontSize": "18pt"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "center"
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Note: construction is new orders, while farm and mining are shipments. Orders usually lead shipments and swing more, so the construction line may overstate the gap.",
+                    "textStyle": {
+                      "fontWeight": "bold"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "center"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

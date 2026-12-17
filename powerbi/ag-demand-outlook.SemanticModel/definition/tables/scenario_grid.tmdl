@@ -1,0 +1,94 @@
+table scenario_grid
+	lineageTag: eeba3214-dda4-49c4-af50-08a452bbdf29
+
+	column farm_income_growth_change_pts
+		dataType: int64
+		formatString: 0
+		lineageTag: b203c763-99d7-4b4e-b77c-8b0a9364ae7f
+		summarizeBy: sum
+		sourceColumn: farm_income_growth_change_pts
+
+		annotation SummarizationSetBy = Automatic
+
+	column effect_pct
+		dataType: double
+		lineageTag: 9728e5cb-90b9-4c56-a5e6-9e3769663689
+		summarizeBy: sum
+		sourceColumn: effect_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column effect_smaller_pct
+		dataType: double
+		lineageTag: 42d6fab7-44bf-4b23-8a34-c1e4f3cab4a2
+		summarizeBy: sum
+		sourceColumn: effect_smaller_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column effect_larger_pct
+		dataType: double
+		lineageTag: fcda7a4f-0ac0-45ff-b152-73528121128d
+		summarizeBy: sum
+		sourceColumn: effect_larger_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column shipments_if_applied
+		dataType: double
+		lineageTag: 068eb667-aa2f-4cee-9ffe-7efd5cb61893
+		summarizeBy: sum
+		sourceColumn: shipments_if_applied
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column coef
+		dataType: double
+		lineageTag: dc0bd27e-25a9-4e16-a23a-98c20b9b2777
+		summarizeBy: sum
+		sourceColumn: coef
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column coef_low
+		dataType: double
+		lineageTag: 718512f7-846d-434c-bb0a-8b0e0d470f23
+		summarizeBy: sum
+		sourceColumn: coef_low
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column coef_high
+		dataType: double
+		lineageTag: 59c71af5-7bfb-4ecc-8c89-aac9ea433234
+		summarizeBy: sum
+		sourceColumn: coef_high
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition scenario_grid = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents("https://raw.githubusercontent.com/coltonmurph/ag-equipment-demand-outlook/main/data/outputs/scenario_grid.csv"),[Delimiter=",", Columns=8, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"farm_income_growth_change_pts", Int64.Type}, {"effect_pct", type number}, {"effect_smaller_pct", type number}, {"effect_larger_pct", type number}, {"shipments_if_applied", type number}, {"coef", type number}, {"coef_low", type number}, {"coef_high", type number}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "ag-demand-outlook"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "b4d23f54-24b5-419e-9126-a92e1447197a"
+  }
+}

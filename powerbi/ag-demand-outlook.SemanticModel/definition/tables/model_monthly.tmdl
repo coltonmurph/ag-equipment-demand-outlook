@@ -1,0 +1,162 @@
+table model_monthly
+	lineageTag: 4ce4c674-bb3e-41cf-a171-49cce21cccfa
+
+	column date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: a8422a4b-8ef3-492b-90f3-e54ef7429c73
+		summarizeBy: none
+		sourceColumn: date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column A33ATI
+		dataType: int64
+		formatString: 0
+		lineageTag: f14cc3d9-bd63-48c1-9b2f-8f70350bd49f
+		summarizeBy: sum
+		sourceColumn: A33ATI
+
+		annotation SummarizationSetBy = Automatic
+
+	column A33AVS
+		dataType: int64
+		formatString: 0
+		lineageTag: 2f88098f-7eb1-4777-a321-9df441d1d0d2
+		summarizeBy: sum
+		sourceColumn: A33AVS
+
+		annotation SummarizationSetBy = Automatic
+
+	column A33CNO
+		dataType: int64
+		formatString: 0
+		lineageTag: 32c5909e-62c6-4727-bfe0-071765cc1d0e
+		summarizeBy: sum
+		sourceColumn: A33CNO
+
+		annotation SummarizationSetBy = Automatic
+
+	column A33DVS
+		dataType: int64
+		formatString: 0
+		lineageTag: 7bd05f90-6688-40f5-a5fa-df3bfeb7145a
+		summarizeBy: sum
+		sourceColumn: A33DVS
+
+		annotation SummarizationSetBy = Automatic
+
+	column CORN
+		dataType: double
+		lineageTag: d6ce7e4d-8ebb-4242-84a1-03db898f491a
+		summarizeBy: sum
+		sourceColumn: CORN
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column MPRIME
+		dataType: double
+		lineageTag: 50d1268e-db2a-4326-9f10-38e845ca136d
+		summarizeBy: sum
+		sourceColumn: MPRIME
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column PCU333111333111P
+		dataType: double
+		lineageTag: 20ee9df5-f1d5-4d2b-b032-b0a2ef4d518a
+		summarizeBy: sum
+		sourceColumn: PCU333111333111P
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column SOYBEANS
+		dataType: double
+		lineageTag: cdfba577-2427-4efb-b10b-4bbd83d8d5f6
+		summarizeBy: sum
+		sourceColumn: SOYBEANS
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column U33AVS
+		dataType: int64
+		formatString: 0
+		lineageTag: 8860f091-6b22-4f94-a411-830be79e1616
+		summarizeBy: sum
+		sourceColumn: U33AVS
+
+		annotation SummarizationSetBy = Automatic
+
+	column barometer
+		dataType: string
+		lineageTag: 2846d56a-25b4-454f-8d34-ba8483e412a6
+		summarizeBy: none
+		sourceColumn: barometer
+
+		annotation SummarizationSetBy = Automatic
+
+	column capital_investment_index
+		dataType: string
+		lineageTag: f420c1be-196a-4b98-af3b-1d2e290c98b0
+		summarizeBy: none
+		sourceColumn: capital_investment_index
+
+		annotation SummarizationSetBy = Automatic
+
+	column current_conditions
+		dataType: string
+		lineageTag: 35f2f7a9-80c1-4662-95dc-d5d7111548c0
+		summarizeBy: none
+		sourceColumn: current_conditions
+
+		annotation SummarizationSetBy = Automatic
+
+	column future_expectations
+		dataType: string
+		lineageTag: 1373179e-ee26-4c54-8c5e-73eb13a44c5e
+		summarizeBy: none
+		sourceColumn: future_expectations
+
+		annotation SummarizationSetBy = Automatic
+
+	column net_farm_income
+		dataType: int64
+		formatString: 0
+		lineageTag: 8db0f8e5-0afb-47ad-9131-b06d81efd6a6
+		summarizeBy: sum
+		sourceColumn: net_farm_income
+
+		annotation SummarizationSetBy = Automatic
+
+	column A33AVS_real
+		dataType: double
+		lineageTag: 3a22201b-e497-4af8-9dd1-b43aef447ed7
+		summarizeBy: sum
+		sourceColumn: A33AVS_real
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition model_monthly = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents("https://raw.githubusercontent.com/coltonmurph/ag-equipment-demand-outlook/main/data/outputs/model_monthly.csv"),[Delimiter=",", Columns=16, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"date", type date}, {"A33ATI", Int64.Type}, {"A33AVS", Int64.Type}, {"A33CNO", Int64.Type}, {"A33DVS", Int64.Type}, {"CORN", type number}, {"MPRIME", type number}, {"PCU333111333111P", type number}, {"SOYBEANS", type number}, {"U33AVS", Int64.Type}, {"barometer", type text}, {"capital_investment_index", type text}, {"current_conditions", type text}, {"future_expectations", type text}, {"net_farm_income", Int64.Type}, {"A33AVS_real", type number}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

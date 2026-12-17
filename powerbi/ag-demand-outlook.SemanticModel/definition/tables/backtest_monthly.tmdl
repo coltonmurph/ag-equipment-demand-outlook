@@ -1,0 +1,98 @@
+table backtest_monthly
+	lineageTag: 75d0e746-5cf2-4c5a-8851-f9dee05ee488
+
+	column origin
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 586ca4ee-beb7-4ad8-81f6-383bc0f70fe4
+		summarizeBy: none
+		sourceColumn: origin
+
+		variation Variation
+			isDefault
+			relationship: 039e0002-9e39-412b-925b-10b473fdd899
+			defaultHierarchy: LocalDateTable_27346d94-e31b-4d76-a69d-029b46a5a8cd.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column horizon
+		dataType: int64
+		formatString: 0
+		lineageTag: dc665856-426d-4797-803d-ad3457ee32b6
+		summarizeBy: sum
+		sourceColumn: horizon
+
+		annotation SummarizationSetBy = Automatic
+
+	column model
+		dataType: string
+		lineageTag: 4d38f380-ed65-46f7-9794-dbc4b66ac242
+		summarizeBy: none
+		sourceColumn: model
+
+		annotation SummarizationSetBy = Automatic
+
+	column forecast
+		dataType: double
+		lineageTag: d43e8d41-9aa5-49f5-b2ec-b561bfa720cf
+		summarizeBy: sum
+		sourceColumn: forecast
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column actual
+		dataType: double
+		lineageTag: b661ff41-822f-4061-b64e-1ab810afddc6
+		summarizeBy: sum
+		sourceColumn: actual
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column error
+		dataType: double
+		lineageTag: 1fe7941f-701f-4525-8cf0-7184a658c4e3
+		summarizeBy: sum
+		sourceColumn: error
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column abs_error
+		dataType: double
+		lineageTag: b065c3e0-b1d8-43da-bd3a-b742fe4ef724
+		summarizeBy: sum
+		sourceColumn: abs_error
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column ape
+		dataType: double
+		lineageTag: 9c5332e8-5027-46f8-ae0d-fab97faba5b9
+		summarizeBy: sum
+		sourceColumn: ape
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition backtest_monthly = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents("https://raw.githubusercontent.com/coltonmurph/ag-equipment-demand-outlook/main/data/outputs/backtest_monthly.csv"),[Delimiter=",", Columns=8, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"origin", type date}, {"horizon", Int64.Type}, {"model", type text}, {"forecast", type number}, {"actual", type number}, {"error", type number}, {"abs_error", type number}, {"ape", type number}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

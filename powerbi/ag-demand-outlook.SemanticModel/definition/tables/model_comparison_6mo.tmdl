@@ -1,0 +1,79 @@
+table model_comparison_6mo
+	lineageTag: a89e92cf-8e66-4ef2-a1bc-77c98cc615cd
+
+	column sample
+		dataType: string
+		lineageTag: ec442745-c13f-4ca9-942c-8ad1e697955b
+		summarizeBy: none
+		sourceColumn: sample
+
+		annotation SummarizationSetBy = Automatic
+
+	column model
+		dataType: string
+		lineageTag: 9f54ec49-3a49-4a82-8aba-4f7348fdec04
+		summarizeBy: none
+		sourceColumn: model
+
+		annotation SummarizationSetBy = Automatic
+
+	column mape
+		dataType: double
+		lineageTag: 6e63d770-890e-4c83-bfef-c77e00fc65d1
+		summarizeBy: sum
+		sourceColumn: mape
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column mae
+		dataType: double
+		lineageTag: eaf3d541-17ed-4a10-90b5-610912f702ff
+		summarizeBy: sum
+		sourceColumn: mae
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column bias
+		dataType: double
+		lineageTag: 0a16a49d-14ad-43ad-9f97-3b63daaff799
+		summarizeBy: sum
+		sourceColumn: bias
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column direction_accuracy
+		dataType: double
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 3814fd0e-e934-4f2d-ac48-ebc44d279c53
+		summarizeBy: sum
+		sourceColumn: direction_accuracy
+
+		annotation SummarizationSetBy = Automatic
+
+	column n
+		dataType: int64
+		formatString: 0
+		lineageTag: 0ea878af-ae38-40e7-8beb-164b0826b552
+		summarizeBy: sum
+		sourceColumn: n
+
+		annotation SummarizationSetBy = Automatic
+
+	partition model_comparison_6mo = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents("https://raw.githubusercontent.com/coltonmurph/ag-equipment-demand-outlook/main/data/outputs/model_comparison_6mo.csv"),[Delimiter=",", Columns=7, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"sample", type text}, {"model", type text}, {"mape", type number}, {"mae", type number}, {"bias", type number}, {"direction_accuracy", type number}, {"n", Int64.Type}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

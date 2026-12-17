@@ -1,0 +1,15 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.2.0/schema.json",
+  "name": "55371250c927612d05da",
+  "displayName": "Leading Indicators",
+  "displayOption": "FitToPage",
+  "height": 1080,
+  "width": 1920,
+  "visualInteractions": [
+    {
+      "source": "13a91959853065dcd159",
+      "target": "21cbbbb3694e7c754032",
+      "type": "NoFilter"
+    }
+  ]
+}

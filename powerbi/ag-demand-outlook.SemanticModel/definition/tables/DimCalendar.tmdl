@@ -1,0 +1,84 @@
+table DimCalendar
+	lineageTag: 557c718f-78a2-4f79-9320-215a0937f689
+	dataCategory: Time
+
+	column Date
+		isKey
+		formatString: General Date
+		lineageTag: 0381b958-cfbe-47e8-af78-8184265b6928
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Date]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Year
+		formatString: 0
+		lineageTag: 58e48de9-1999-4f12-82e1-f7835977588a
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Year]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Month Num'
+		formatString: 0
+		lineageTag: 74f54fdc-4b2f-4d10-b1a3-0b1d5d89ec23
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Month Num]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Month
+		lineageTag: 16a58a84-e747-4c83-b0cf-fca6c5ae34ab
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Month]
+		sortByColumn: 'Month Num'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Year Month'
+		lineageTag: c6661d8d-6d7e-4d69-b58b-c694bd6c98e0
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Year Month]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Month Start'
+		formatString: d mmmm\, yyyy
+		lineageTag: 043c7753-5eb2-466a-9e4b-73160e71e30f
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Month Start]
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isDateTimeCustom":true}
+
+	column Quarter
+		lineageTag: 0d3d3035-e9ba-43d3-a108-325d630a8246
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Quarter]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition DimCalendar = calculated
+		mode: import
+		source =
+				
+				ADDCOLUMNS(
+				    CALENDAR(DATE(1949, 1, 1), DATE(YEAR(TODAY()) + 1, 12, 31)),
+				    "Year", YEAR([Date]),
+				    "Month Num", MONTH([Date]),
+				    "Month", FORMAT([Date], "mmm"),
+				    "Year Month", FORMAT([Date], "yyyy-mm"),
+				    "Month Start", DATE(YEAR([Date]), MONTH([Date]), 1),
+				    "Quarter", "Q" & QUARTER([Date])
+				)
+
+	annotation PBI_Id = 14b22f233b5c47f78248da6758bc1ee1
+

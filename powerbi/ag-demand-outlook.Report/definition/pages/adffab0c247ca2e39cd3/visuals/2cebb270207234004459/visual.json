@@ -1,0 +1,66 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "2cebb270207234004459",
+  "position": {
+    "x": 1262,
+    "y": 463,
+    "z": 7,
+    "height": 617,
+    "width": 658,
+    "tabOrder": 7
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "How To Read This:",
+                    "textStyle": {
+                      "fontSize": "24pt"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "center"
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Farm income growth is year over year% change in U.S. net farm income. Moving this slider to +10 means growth runs 10 points higher than expected (eg., +15% instead of + 5).",
+                    "textStyle": {
+                      "fontSize": "20pt"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "center"
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Illustrative, not a forecast. Historically, each 10 point change in farm income growth went with a 1.4% change in shipments roughly 8 months later. (95% range: 0.8 to 2.0%). It's a real relationship in the data, but it didn't improve forecast accuracy, so it's shown here as a sensitivity but not a prediction.",
+                    "textStyle": {
+                      "fontSize": "20pt"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "center"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

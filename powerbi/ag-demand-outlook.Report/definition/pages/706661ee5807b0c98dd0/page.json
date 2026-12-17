@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.2.0/schema.json",
+  "name": "706661ee5807b0c98dd0",
+  "displayName": "Forecast",
+  "displayOption": "FitToPage",
+  "height": 1080,
+  "width": 1920
+}

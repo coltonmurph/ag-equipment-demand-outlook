@@ -1,0 +1,44 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "835ff87e08c8e4a4b108",
+  "position": {
+    "x": 0,
+    "y": 0,
+    "z": 3000,
+    "height": 186.66666666666666,
+    "width": 1002.2222222222222,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "What the data says",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontSize": "20pt"
+                    }
+                  },
+                  {
+                    "value": ": Farmer sentiment (Purdue) moves first, about 14-15 months ahead, but it only goes back to 2015. Farm income and soybean prices lead by about 8 months. Inventories move with shipments, not ahead of them. The prime rate showed almost no relationship.",
+                    "textStyle": {
+                      "fontSize": "20pt"
+                    }
+                  }
+                ],
+                "indent": 1
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

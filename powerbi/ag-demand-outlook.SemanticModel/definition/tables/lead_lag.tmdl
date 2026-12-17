@@ -1,0 +1,51 @@
+table lead_lag
+	lineageTag: e6a006f4-26fe-4ae1-b2d2-e0891aa601d6
+
+	column indicator
+		dataType: string
+		lineageTag: 4e72ca5e-1cd7-4a8a-9b2e-c9302865af0c
+		summarizeBy: none
+		sourceColumn: indicator
+
+		annotation SummarizationSetBy = Automatic
+
+	column lag
+		dataType: int64
+		formatString: 0
+		lineageTag: 59bbeb8d-58a7-4cc5-8d17-cf3e7da15cba
+		summarizeBy: sum
+		sourceColumn: lag
+
+		annotation SummarizationSetBy = Automatic
+
+	column correlation
+		dataType: double
+		lineageTag: 0721617e-5b8c-4d18-983a-06ec0fcd43b9
+		summarizeBy: sum
+		sourceColumn: correlation
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column n_months
+		dataType: int64
+		formatString: 0
+		lineageTag: 31eb698c-5892-4d1d-90b0-684e911bebfc
+		summarizeBy: sum
+		sourceColumn: n_months
+
+		annotation SummarizationSetBy = Automatic
+
+	partition lead_lag = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents("https://raw.githubusercontent.com/coltonmurph/ag-equipment-demand-outlook/main/data/outputs/lead_lag.csv"),[Delimiter=",", Columns=4, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"indicator", type text}, {"lag", Int64.Type}, {"correlation", type number}, {"n_months", Int64.Type}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+
