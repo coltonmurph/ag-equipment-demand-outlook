@@ -1,0 +1,15 @@
+series_id,indicator_name,source,units,frequency,seasonally_adjusted,role
+A33ATI,Farm machinery inventories,fred,Millions of dollars,monthly,true,indicator
+A33AVS,Farm machinery shipments (SA),fred,Millions of dollars,monthly,true,target
+A33CNO,Construction machinery new orders,fred,Millions of dollars,monthly,true,cat
+A33DVS,"Mining, oil & gas machinery shipments",fred,Millions of dollars,monthly,true,cat
+CORN,Corn price received,nass,Dollars per bushel,monthly,false,indicator
+MPRIME,Bank prime loan rate,fred,Percent,monthly,false,indicator
+PCU333111333111P,Producer price index: farm machinery,fred,Index,monthly,false,deflator
+SOYBEANS,Soybean price received,nass,Dollars per bushel,monthly,false,indicator
+U33AVS,Farm machinery shipments (not SA),fred,Millions of dollars,monthly,false,indicator
+barometer,Ag Economy Barometer,purdue,Index,monthly,false,indicator
+capital_investment_index,Farm Capital Investment Index,purdue,Index,monthly,false,indicator
+current_conditions,Index of Current Conditions,purdue,Index,monthly,false,indicator
+future_expectations,Index of Future Expectations,purdue,Index,monthly,false,indicator
+net_farm_income,U.S. net farm income,ers,Thousands of dollars,annual,false,indicator

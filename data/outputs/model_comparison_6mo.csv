@@ -1,5 +1,8 @@
-model,mape,direction_accuracy
-gbm,8.713,0.602
-naive,6.714,0.625
-ridge,8.073,0.568
-ridge_purdue,7.634,0.557
+sample,model,mape,mae,bias,direction_accuracy,n
+all origins 2006+,gbm,9.463,108.819,24.344,0.586,244
+all origins 2006+,naive,8.556,102.397,3.487,0.623,244
+all origins 2006+,ridge,9.09,106.384,27.922,0.623,244
+Purdue origins 2019+,gbm,8.713,91.76,56.297,0.602,88
+Purdue origins 2019+,naive,6.714,74.201,18.334,0.625,88
+Purdue origins 2019+,ridge,8.073,85.824,55.022,0.568,88
+Purdue origins 2019+,ridge_purdue,7.633,82.933,22.063,0.557,88

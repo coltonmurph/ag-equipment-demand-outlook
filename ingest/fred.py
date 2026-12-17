@@ -4,6 +4,7 @@ import requests
 
 
 def main():
+    ok = True
     with requests.Session() as session:
         for series in fred_series:
             try:
@@ -17,5 +18,7 @@ def main():
                 print(f"{series}: {len(data['observations'])} rows, {data['observations'][0]['date']} to {data['observations'][-1]['date']}")
             except Exception as e:
                 print(f"Failed to fetch data for series {series}: {e}")
+                ok = False
+    return ok
 if __name__ == "__main__":
     main()

@@ -23,6 +23,7 @@ def convert_xlsx(xlsx_path, csv_path):
 
 
 def main():
+    ok = True
     xlsx_path = f"{raw_dir}/purdue_survey_history.xlsx"
     csv_path = f"{raw_dir}/purdue_barometer.csv"
 
@@ -41,8 +42,8 @@ def main():
             convert_xlsx(xlsx_path, csv_path)
         except Exception as e:
             print(f"Failed to fetch Purdue release {purdue_release_date}: {e}")
-
-
+            ok = False
+    return ok
 if __name__ == "__main__":
     main()
 

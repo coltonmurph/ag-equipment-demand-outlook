@@ -20,6 +20,7 @@ def download_and_extract(session, url, zip_path, extract_dir, label):
 
 
 def main():
+    ok = True
     with requests.Session() as session:
         # current release
         try:
@@ -40,7 +41,8 @@ def main():
             )
         except Exception as e:
             print(f"Failed to fetch ERS archive: {e}")
-
+            ok = False
+    return ok
 
 if __name__ == "__main__":
     main()

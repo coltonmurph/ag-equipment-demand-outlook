@@ -3,6 +3,7 @@ import json
 import requests
 
 def main():
+    ok = True
     with requests.Session() as session:
         for crop in nass_crops:
             try:
@@ -17,7 +18,7 @@ def main():
                 print(f"{crop}: {len(data['data'])} rows, {data['data'][0]['year']} to {data['data'][-1]['year']}")
             except Exception as e:
                 print(f"Failed to fetch data for crop {crop}: {e}")
-                
-                
+                ok = False
+    return ok            
 if __name__ == "__main__":
     main()
