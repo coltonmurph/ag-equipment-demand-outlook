@@ -209,9 +209,15 @@ table 'Measures (2)'
 			VAR cur = CALCULATE(AVERAGE(fact_indicator_monthly[value]), REMOVEFILTERS(DimCalendar), fact_indicator_monthly[date] = d)
 			VAR prev = CALCULATE(AVERAGE(fact_indicator_monthly[value]), REMOVEFILTERS(DimCalendar), fact_indicator_monthly[date] = EDATE(d, -12))
 			RETURN DIVIDE(cur - prev, prev)
+		formatString: 0.00%;-0.00%;0.00%
 		lineageTag: 57f541a0-0d9c-4687-8185-70254cead1ae
 
-		annotation PBI_FormatHint = {"isGeneralNumber":true}
+	measure '6-Mo Range Label' =
+			
+			VAR lo = CALCULATE(MAX(forecast_outlook[low]), forecast_outlook[horizon] = 6)
+			VAR hi = CALCULATE(MAX(forecast_outlook[high]), forecast_outlook[horizon] = 6)
+			RETURN "Likely range: $" & FORMAT(lo, "#,0") & "M – $" & FORMAT(hi, "#,0") & "M"
+		lineageTag: db6e0c07-84f0-4526-a50b-d9cf3f1445ab
 
 	partition 'Measures (2)' = m
 		mode: import

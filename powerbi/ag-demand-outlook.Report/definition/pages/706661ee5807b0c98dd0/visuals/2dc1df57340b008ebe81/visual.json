@@ -70,7 +70,7 @@
                     "Entity": "model_comparison_6mo"
                   }
                 },
-                "Property": "direction_accuracy"
+                "Property": "mape"
               }
             },
             "direction": "Ascending"

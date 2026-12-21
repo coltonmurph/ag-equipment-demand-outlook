@@ -4040,7 +4040,7 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "Expected Monthly Shipments, Next 6 Months": {
+			          "Expected Monthly Shipments, Next 6 Months ($M)": {
 			            "State": "Suggested",
 			            "Source": {
 			              "Type": "External",
@@ -10331,6 +10331,126 @@ cultureInfo en-US
 			          }
 			        }
 			      ]
+			    },
+			    "measures_2.band_upper": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Measures (2)",
+			          "ConceptualProperty": "Band Upper"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "band upper": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "upper": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "better": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "superior": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "measures_2.band_lower": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Measures (2)",
+			          "ConceptualProperty": "Band Lower"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "band lower": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "measures_2.indexed_to_2019": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Measures (2)",
+			          "ConceptualProperty": "Indexed to 2019"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "indexed to 2019": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "measures_2.latest_indicator_YoY_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Measures (2)",
+			          "ConceptualProperty": "Latest Indicator YoY %"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "latest indicator YoY %": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "latest indicator yoy percentage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        },
+			        {
+			          "latest indicator yoy pct": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "Latest Indicator YoY %_Base": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
 			    }
 			  },
 			  "Relationships": {
@@ -10865,6 +10985,138 @@ cultureInfo en-US
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "dim_indicators_have_fact_indicator_monthlies"
+			        }
+			      ]
+			    },
+			    "fact_indicator_monthly_has_measures_2_latest_indicator_YoY_": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_indicator_monthly"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_indicator_monthly": {
+			          "Target": {
+			            "Entity": "fact_indicator_monthly"
+			          }
+			        },
+			        "measures_2.latest_indicator_YoY_": {
+			          "Target": {
+			            "Entity": "measures_2.latest_indicator_YoY_"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_indicator_monthly"
+			            },
+			            "Object": {
+			              "Role": "measures_2.latest_indicator_YoY_"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_indicator_monthlies_have_latest_indicator_YoY_"
+			        }
+			      ]
+			    },
+			    "fact_indicator_monthly_has_measures_2_indexed_to_2019": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_indicator_monthly"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_indicator_monthly": {
+			          "Target": {
+			            "Entity": "fact_indicator_monthly"
+			          }
+			        },
+			        "measures_2.indexed_to_2019": {
+			          "Target": {
+			            "Entity": "measures_2.indexed_to_2019"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_indicator_monthly"
+			            },
+			            "Object": {
+			              "Role": "measures_2.indexed_to_2019"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_indicator_monthlies_have_indexed_to_2019"
+			        }
+			      ]
+			    },
+			    "scenario_grid_has_measures_2_band_lower": {
+			      "Binding": {
+			        "ConceptualEntity": "scenario_grid"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "scenario_grid": {
+			          "Target": {
+			            "Entity": "scenario_grid"
+			          }
+			        },
+			        "measures_2.band_lower": {
+			          "Target": {
+			            "Entity": "measures_2.band_lower"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "scenario_grid"
+			            },
+			            "Object": {
+			              "Role": "measures_2.band_lower"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "scenario_grids_have_band_lower"
+			        }
+			      ]
+			    },
+			    "scenario_grid_has_measures_2_band_upper": {
+			      "Binding": {
+			        "ConceptualEntity": "scenario_grid"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "scenario_grid": {
+			          "Target": {
+			            "Entity": "scenario_grid"
+			          }
+			        },
+			        "measures_2.band_upper": {
+			          "Target": {
+			            "Entity": "measures_2.band_upper"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "scenario_grid"
+			            },
+			            "Object": {
+			              "Role": "measures_2.band_upper"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "scenario_grids_have_band_upper"
 			        }
 			      ]
 			    },

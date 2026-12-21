@@ -41,7 +41,8 @@
                 }
               },
               "queryRef": "Measures (2).Latest Indicator YoY %",
-              "nativeQueryRef": "Latest Indicator YoY %"
+              "nativeQueryRef": "Latest Indicator YoY %_Base",
+              "displayName": "Latest Indicator YoY %_Base"
             }
           ]
         }
@@ -55,6 +56,19 @@
               "expr": {
                 "Literal": {
                   "Value": "'growToFit'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
                 }
               }
             }

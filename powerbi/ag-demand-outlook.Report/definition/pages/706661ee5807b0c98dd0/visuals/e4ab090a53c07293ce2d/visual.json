@@ -27,8 +27,8 @@
                 }
               },
               "queryRef": "Measures (2).Outlook Level",
-              "nativeQueryRef": "Expected Monthly Shipments, Next 6 Months",
-              "displayName": "Expected Monthly Shipments, Next 6 Months"
+              "nativeQueryRef": "Expected Monthly Shipments, Next 6 Months ($M)",
+              "displayName": "Expected Monthly Shipments, Next 6 Months ($M)"
             }
           ]
         }

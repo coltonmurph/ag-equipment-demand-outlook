@@ -23,12 +23,11 @@
                       "Entity": "Measures (2)"
                     }
                   },
-                  "Property": "Error at 6 Months"
+                  "Property": "6-Mo Range Label"
                 }
               },
-              "queryRef": "Measures (2).Error at 6 Months",
-              "nativeQueryRef": "Typical Miss at 6 Months(±)",
-              "displayName": "Typical Miss at 6 Months(±)"
+              "queryRef": "Measures (2).6-Mo Range Label",
+              "nativeQueryRef": "6-Mo Range Label"
             }
           ]
         }
@@ -48,7 +47,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "40D"
+                  "Value": "28D"
                 }
               }
             },
