@@ -4,7 +4,7 @@
  
 An automated pipeline that tracks farm-economy indicators, forecasts U.S. farm machinery shipments 6 months ahead, and feeds a 5-page Power BI dashboard. It refreshes itself every month with GitHub Actions.
  
-▶️ **[60-second dashboard walkthrough](LINK-TO-VIDEO)** · *Independent project*
+▶️ **[60-second dashboard walkthrough](https://www.loom.com/share/81a6049e46904e28baeb03284afa808e)** · *Independent project*
  
 ![Market Pulse](docs/market-pulse.png)
  
